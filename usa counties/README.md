@@ -30,6 +30,6 @@ The 2018 counties are built from the 2025 shapes: Valdez-Cordova is Chugach and 
 
 ## Projection and simplification
 
-It's projected with `../maps/geoAlbersUsaPr.js` (`geoAlbersUsa` plus a Puerto Rico inset) at `.scale(1300).translate([487.5, 305])`, as the previous map was, so the climate-risk-map overlays still line up. `geo-albers-usa-pr.mjs` loads that file for `geoproject`. American Samoa, Guam and the Northern Mariana Islands fall outside the projection and are left out, as before.
+It's projected with `../maps/geoAlbersUsaPr.js` (`geoAlbersUsa` plus a Puerto Rico inset) at `.scale(1300).translate([487.5, 305])`, as the previous map was, so the climate-risk-map overlays still line up. American Samoa, Guam and the Northern Mariana Islands fall outside the projection and are left out, as before.
 
 It's simplified with `toposimplify -p 0.25 -f`, the same settings as us-atlas's `counties-albers-10m`, which the previous map came from. So each state has about as many points as before, and the file is 721 KB, or 244 KB gzipped (the previous map: 707 KB and 239 KB). The simplifying happens before the state and nation outlines are built. `-f` drops islands smaller than 0.25 px² only if no other object uses them, and once the outlines exist every island is part of them, so none would be dropped. That left about 1,200 invisible islands in the file, using a tenth of its points.

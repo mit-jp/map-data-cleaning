@@ -1,6 +1,8 @@
 const epsilon = 1e-6
 
-function geoAlbersUsaPr() {
+// Pass d3 when there is no global one, as in geoproject:
+//   geoproject -r pr=maps/geoAlbersUsaPr.js 'pr.default(d3).scale(1300).translate([487.5, 305])'
+function geoAlbersUsaPr(d3 = globalThis.d3) {
   var cache,
       cacheStream,
       lower48 = d3.geoAlbers(), lower48Point,
@@ -95,3 +97,5 @@ function multiplex(streams) {
     polygonEnd() { for (const s of streams) s.polygonEnd(); }
   };
 }
+
+if (typeof module !== 'undefined') module.exports = geoAlbersUsaPr

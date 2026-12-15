@@ -34,7 +34,7 @@ end
 
 set projection 'pr.default(d3).scale(1300).translate([487.5, 305])'
 function project --inherit-variable here --inherit-variable projection
-    geoproject -n -r pr=$here/geo-albers-usa-pr.mjs $projection
+    geoproject -n -r pr=$here/../maps/geoAlbersUsaPr.js $projection
 end
 
 # American Samoa, Guam and the Northern Mariana Islands are outside the projection.
