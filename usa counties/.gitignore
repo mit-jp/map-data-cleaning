@@ -1,0 +1,3 @@
+# Census downloads and intermediate files: convert.fish recreates them.
+source/
+temp/
