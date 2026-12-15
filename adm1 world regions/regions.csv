@@ -1,0 +1,3663 @@
+fid,gid_1,name,country
+1,AFG.1_1,Badakhshan,Afghanistan
+2,AFG.2_1,Badghis,Afghanistan
+3,AFG.3_1,Baghlan,Afghanistan
+4,AFG.4_1,Balkh,Afghanistan
+5,AFG.5_1,Bamyan,Afghanistan
+6,AFG.6_1,Daykundi,Afghanistan
+7,AFG.7_1,Farah,Afghanistan
+8,AFG.8_1,Faryab,Afghanistan
+9,AFG.9_1,Ghazni,Afghanistan
+10,AFG.10_1,Ghor,Afghanistan
+11,AFG.11_1,Hilmand,Afghanistan
+12,AFG.12_1,Hirat,Afghanistan
+13,AFG.13_1,Jawzjan,Afghanistan
+14,AFG.14_1,Kabul,Afghanistan
+15,AFG.15_1,Kandahar,Afghanistan
+16,AFG.16_1,Kapisa,Afghanistan
+17,AFG.17_1,Khost,Afghanistan
+18,AFG.18_1,Kunar,Afghanistan
+19,AFG.19_1,Kunduz,Afghanistan
+20,AFG.20_1,Laghman,Afghanistan
+21,AFG.21_1,Logar,Afghanistan
+22,AFG.22_1,Nangarhar,Afghanistan
+23,AFG.23_1,Nimroz,Afghanistan
+24,AFG.24_1,Nuristan,Afghanistan
+25,AFG.25_1,Paktika,Afghanistan
+26,AFG.26_1,Paktya,Afghanistan
+27,AFG.27_1,Panjshir,Afghanistan
+28,AFG.28_1,Parwan,Afghanistan
+29,AFG.29_1,Samangan,Afghanistan
+30,AFG.30_1,Sari Pul,Afghanistan
+31,AFG.31_1,Takhar,Afghanistan
+32,AFG.32_1,Uruzgan,Afghanistan
+33,AFG.33_1,Wardak,Afghanistan
+34,AFG.34_1,Zabul,Afghanistan
+35,AGO.1_1,Bengo,Angola
+36,AGO.2_1,Benguela,Angola
+37,AGO.3_1,Bié,Angola
+38,AGO.4_1,Cabinda,Angola
+39,AGO.5_1,Cuando Cubango,Angola
+40,AGO.6_1,Cuanza Norte,Angola
+41,AGO.7_1,Cuanza Sul,Angola
+42,AGO.8_1,Cunene,Angola
+43,AGO.9_1,Huambo,Angola
+44,AGO.10_1,Huíla,Angola
+45,AGO.11_1,Luanda,Angola
+46,AGO.12_1,Lunda Norte,Angola
+47,AGO.13_1,Lunda Sul,Angola
+48,AGO.14_1,Malanje,Angola
+49,AGO.15_1,Moxico,Angola
+50,AGO.16_1,Namibe,Angola
+51,AGO.17_1,Uíge,Angola
+52,AGO.18_1,Zaire,Angola
+53,AIA.1_1,Blowing Point,Anguilla
+54,AIA.15_1,Dog Island,Anguilla
+55,AIA.2_1,East End,Anguilla
+56,AIA.3_1,George Hill,Anguilla
+57,AIA.4_1,Island Harbour,Anguilla
+58,AIA.5_1,North Hill,Anguilla
+59,AIA.6_1,North Side,Anguilla
+60,AIA.16_1,Pricly Pear Cays,Anguilla
+61,AIA.7_1,Sandy Ground,Anguilla
+62,AIA.8_1,Sandy Hill,Anguilla
+63,AIA.17_1,Scrub Island,Anguilla
+64,AIA.18_1,Sombrero Island,Anguilla
+65,AIA.9_1,South Hill,Anguilla
+66,AIA.10_1,Stoney Ground,Anguilla
+67,AIA.11_1,The Farrington,Anguilla
+68,AIA.12_1,The Quarter,Anguilla
+69,AIA.13_1,The Valley,Anguilla
+70,AIA.14_1,West End,Anguilla
+71,ALA.1_2,Archipelago,Åland
+72,ALA.2_2,Countryside,Åland
+73,ALA.3_2,Mariehamn,Åland
+74,ALB.1_1,Berat,Albania
+75,ALB.2_1,Dibër,Albania
+76,ALB.3_1,Durrës,Albania
+77,ALB.4_1,Elbasan,Albania
+78,ALB.5_1,Fier,Albania
+79,ALB.6_1,Gjirokastër,Albania
+80,ALB.7_1,Korçë,Albania
+81,ALB.8_1,Kukës,Albania
+82,ALB.9_1,Lezhë,Albania
+83,ALB.10_1,Shkodër,Albania
+84,ALB.11_1,Tiranë,Albania
+85,ALB.12_1,Vlorë,Albania
+86,AND.1_1,Andorra la Vella,Andorra
+87,AND.2_1,Canillo,Andorra
+88,AND.3_1,Encamp,Andorra
+89,AND.4_1,Escaldes-Engordany,Andorra
+90,AND.5_1,La Massana,Andorra
+91,AND.6_1,Ordino,Andorra
+92,AND.7_1,Sant Julià de Lòria,Andorra
+93,ARE.1_1,Abu Dhabi,United Arab Emirates
+94,ARE.2_1,Ajman,United Arab Emirates
+95,ARE.3_1,Dubai,United Arab Emirates
+96,ARE.4_1,Fujairah,United Arab Emirates
+97,ARE.5_1,Ras Al-Khaimah,United Arab Emirates
+98,ARE.6_1,Sharjah,United Arab Emirates
+99,ARE.7_1,Umm al-Qaywayn,United Arab Emirates
+100,ARG.1_1,Buenos Aires,Argentina
+101,ARG.2_1,Catamarca,Argentina
+102,ARG.3_1,Chaco,Argentina
+103,ARG.4_1,Chubut,Argentina
+104,ARG.5_1,Ciudad de Buenos Aires,Argentina
+105,ARG.6_1,Córdoba,Argentina
+106,ARG.7_1,Corrientes,Argentina
+107,ARG.8_1,Entre Ríos,Argentina
+108,ARG.9_1,Formosa,Argentina
+109,ARG.10_1,Jujuy,Argentina
+110,ARG.11_1,La Pampa,Argentina
+111,ARG.12_1,La Rioja,Argentina
+112,ARG.13_1,Mendoza,Argentina
+113,ARG.14_1,Misiones,Argentina
+114,ARG.15_1,Neuquén,Argentina
+115,ARG.16_1,Río Negro,Argentina
+116,ARG.17_1,Salta,Argentina
+117,ARG.18_1,San Juan,Argentina
+118,ARG.19_1,San Luis,Argentina
+119,ARG.20_1,Santa Cruz,Argentina
+120,ARG.21_1,Santa Fe,Argentina
+121,ARG.22_1,Santiago del Estero,Argentina
+122,ARG.23_1,Tierra del Fuego,Argentina
+123,ARG.24_1,Tucumán,Argentina
+124,ARM.1_1,Aragatsotn,Armenia
+125,ARM.2_1,Ararat,Armenia
+126,ARM.3_1,Armavir,Armenia
+127,ARM.4_1,Erevan,Armenia
+128,ARM.5_1,Gegharkunik,Armenia
+129,ARM.6_1,Kotayk,Armenia
+130,ARM.7_1,Lori,Armenia
+131,ARM.8_1,Shirak,Armenia
+132,ARM.9_1,Syunik,Armenia
+133,ARM.10_1,Tavush,Armenia
+134,ARM.11_1,Vayots Dzor,Armenia
+135,ASM.1_1,Eastern,American Samoa
+136,ASM.2_1,Manu'a,American Samoa
+137,ASM.3_1,Unorganized,American Samoa
+138,ASM.4_1,Western,American Samoa
+139,ATF.1_1,Îles Crozet,French Southern Territories
+140,ATF.2_1,Îles Éparses,French Southern Territories
+141,ATF.3_1,Îles Saint Paul et Amsterdam,French Southern Territories
+142,ATF.4_1,Kerguelen,French Southern Territories
+143,ATG.1_1,Barbuda,Antigua and Barbuda
+144,ATG.2_1,Redonda,Antigua and Barbuda
+145,ATG.3_1,Saint George,Antigua and Barbuda
+146,ATG.4_1,Saint John,Antigua and Barbuda
+147,ATG.5_1,Saint Mary,Antigua and Barbuda
+148,ATG.6_1,Saint Paul,Antigua and Barbuda
+149,ATG.7_1,Saint Peter,Antigua and Barbuda
+150,ATG.8_1,Saint Philip,Antigua and Barbuda
+151,AUS.1_1,Ashmore and Cartier Islands,Australia
+152,AUS.2_1,Australian Capital Territory,Australia
+153,AUS.3_1,Coral Sea Islands Territory,Australia
+154,AUS.4_1,Jervis Bay Territory,Australia
+155,AUS.5_1,New South Wales,Australia
+156,AUS.6_1,Northern Territory,Australia
+157,AUS.7_1,Queensland,Australia
+158,AUS.8_1,South Australia,Australia
+159,AUS.9_1,Tasmania,Australia
+160,AUS.10_1,Victoria,Australia
+161,AUS.11_1,Western Australia,Australia
+162,AUT.1_1,Burgenland,Austria
+163,AUT.2_1,Kärnten,Austria
+164,AUT.3_1,Niederösterreich,Austria
+165,AUT.4_1,Oberösterreich,Austria
+166,AUT.5_1,Salzburg,Austria
+167,AUT.6_1,Steiermark,Austria
+168,AUT.7_1,Tirol,Austria
+169,AUT.8_1,Vorarlberg,Austria
+170,AUT.9_1,Wien,Austria
+171,AZE.1_1,Absheron,Azerbaijan
+172,AZE.2_1,Aran,Azerbaijan
+173,AZE.3_1,Daglig-Shirvan,Azerbaijan
+174,AZE.4_1,Ganja-Qazakh,Azerbaijan
+175,AZE.5_1,Kalbajar-Lachin,Azerbaijan
+176,AZE.6_1,Lankaran,Azerbaijan
+177,AZE.7_1,Nakhchivan,Azerbaijan
+178,AZE.8_1,Quba-Khachmaz,Azerbaijan
+179,AZE.9_1,Shaki-Zaqatala,Azerbaijan
+180,AZE.10_1,Yukhari-Karabakh,Azerbaijan
+181,BDI.1_1,Bubanza,Burundi
+182,BDI.2_1,Bujumbura Mairie,Burundi
+183,BDI.3_1,Bujumbura Rural,Burundi
+184,BDI.4_1,Bururi,Burundi
+185,BDI.5_1,Cankuzo,Burundi
+186,BDI.6_1,Cibitoke,Burundi
+187,BDI.7_1,Gitega,Burundi
+188,BDI.8_1,Karuzi,Burundi
+189,BDI.9_1,Kayanza,Burundi
+190,BDI.10_1,Kirundo,Burundi
+191,BDI.11_1,Makamba,Burundi
+192,BDI.12_1,Muramvya,Burundi
+193,BDI.13_1,Muyinga,Burundi
+194,BDI.14_1,Mwaro,Burundi
+195,BDI.15_1,Ngozi,Burundi
+196,BDI.16_1,Rutana,Burundi
+197,BDI.17_1,Ruyigi,Burundi
+198,BEL.1_1,Bruxelles,Belgium
+199,BEL.2_1,Vlaanderen,Belgium
+200,BEL.3_1,Wallonie,Belgium
+201,BEN.1_1,Alibori,Benin
+202,BEN.2_1,Atakora,Benin
+203,BEN.3_1,Atlantique,Benin
+204,BEN.4_1,Borgou,Benin
+205,BEN.5_1,Collines,Benin
+206,BEN.6_1,Donga,Benin
+207,BEN.7_1,Kouffo,Benin
+208,BEN.8_1,Littoral,Benin
+209,BEN.9_1,Mono,Benin
+210,BEN.10_1,Ouémé,Benin
+211,BEN.11_1,Plateau,Benin
+212,BEN.12_1,Zou,Benin
+213,BES.1_1,Bonaire,"Bonaire, Sint Eustatius and Saba"
+214,BES.2_1,Saba,"Bonaire, Sint Eustatius and Saba"
+215,BES.3_1,Sint Eustatius,"Bonaire, Sint Eustatius and Saba"
+216,BFA.1_1,Boucle du Mouhoun,Burkina Faso
+217,BFA.2_1,Cascades,Burkina Faso
+218,BFA.7_1,Centre,Burkina Faso
+219,BFA.3_1,Centre-Est,Burkina Faso
+220,BFA.4_1,Centre-Nord,Burkina Faso
+221,BFA.5_1,Centre-Ouest,Burkina Faso
+222,BFA.6_1,Centre-Sud,Burkina Faso
+223,BFA.8_1,Est,Burkina Faso
+224,BFA.9_1,Haut-Bassins,Burkina Faso
+225,BFA.10_1,Nord,Burkina Faso
+226,BFA.11_1,Plateau-Central,Burkina Faso
+227,BFA.12_1,Sahel,Burkina Faso
+228,BFA.13_1,Sud-Ouest,Burkina Faso
+229,BGD.1_1,Barisal,Bangladesh
+230,BGD.2_1,Chittagong,Bangladesh
+231,BGD.3_1,Dhaka,Bangladesh
+232,BGD.4_1,Khulna,Bangladesh
+233,BGD.8_1,Mymensingh,Bangladesh
+234,BGD.5_1,Rajshahi,Bangladesh
+235,BGD.6_1,Rangpur,Bangladesh
+236,BGD.7_1,Sylhet,Bangladesh
+237,BGR.1_1,Blagoevgrad,Bulgaria
+238,BGR.2_1,Burgas,Bulgaria
+239,BGR.3_1,Dobrich,Bulgaria
+240,BGR.4_1,Gabrovo,Bulgaria
+241,BGR.5_1,Grad Sofiya,Bulgaria
+242,BGR.6_1,Haskovo,Bulgaria
+243,BGR.7_1,Kardzhali,Bulgaria
+244,BGR.8_1,Kyustendil,Bulgaria
+245,BGR.9_1,Lovech,Bulgaria
+246,BGR.10_1,Montana,Bulgaria
+247,BGR.11_1,Pazardzhik,Bulgaria
+248,BGR.12_1,Pernik,Bulgaria
+249,BGR.13_1,Pleven,Bulgaria
+250,BGR.14_1,Plovdiv,Bulgaria
+251,BGR.15_1,Razgrad,Bulgaria
+252,BGR.16_1,Ruse,Bulgaria
+253,BGR.17_1,Shumen,Bulgaria
+254,BGR.18_1,Silistra,Bulgaria
+255,BGR.19_1,Sliven,Bulgaria
+256,BGR.20_1,Smolyan,Bulgaria
+257,BGR.21_1,Sofia,Bulgaria
+258,BGR.22_1,Stara Zagora,Bulgaria
+259,BGR.23_1,Targovishte,Bulgaria
+260,BGR.24_1,Varna,Bulgaria
+261,BGR.25_1,Veliko Tarnovo,Bulgaria
+262,BGR.26_1,Vidin,Bulgaria
+263,BGR.27_1,Vratsa,Bulgaria
+264,BGR.28_1,Yambol,Bulgaria
+265,BHR.1_1,Capital,Bahrain
+266,BHR.3_1,Muharraq,Bahrain
+267,BHR.4_1,Northern,Bahrain
+268,BHR.5_1,Southern,Bahrain
+269,BHS.1_1,Acklins,Bahamas
+270,BHS.2_1,Berry Islands,Bahamas
+271,BHS.3_1,Biminis,Bahamas
+272,BHS.4_1,Black Point,Bahamas
+273,BHS.5_1,Cat Island,Bahamas
+274,BHS.6_1,Central Abaco,Bahamas
+275,BHS.7_1,Central Andros,Bahamas
+276,BHS.8_1,Central Eleuthera,Bahamas
+277,BHS.9_1,City of Freeport,Bahamas
+278,BHS.10_1,Crooked Island,Bahamas
+279,BHS.11_1,East Grand Bahama,Bahamas
+280,BHS.12_1,Exuma,Bahamas
+281,BHS.13_1,Grand Cay,Bahamas
+282,BHS.14_1,Harbour Island,Bahamas
+283,BHS.15_1,Hope Town,Bahamas
+284,BHS.16_1,Inagua,Bahamas
+285,BHS.17_1,Long Island,Bahamas
+286,BHS.18_1,Mangrove Cay,Bahamas
+287,BHS.19_1,Mayaguana,Bahamas
+288,BHS.20_1,Moore's Island,Bahamas
+289,BHS.21_1,New Providence,Bahamas
+290,BHS.22_1,North Abaco,Bahamas
+291,BHS.23_1,North Andros,Bahamas
+292,BHS.24_1,North Eleuthera,Bahamas
+293,BHS.25_1,Ragged Island,Bahamas
+294,BHS.26_1,Rum Cay,Bahamas
+295,BHS.27_1,San Salvador,Bahamas
+296,BHS.28_1,South Abaco,Bahamas
+297,BHS.29_1,South Andros,Bahamas
+298,BHS.30_1,South Eleuthera,Bahamas
+299,BHS.31_1,Spanish Wells,Bahamas
+300,BHS.32_1,West Grand Bahama,Bahamas
+301,BIH.1_1,Brčko,Bosnia and Herzegovina
+302,BIH.2_1,Federacija Bosna i Hercegovina,Bosnia and Herzegovina
+303,BIH.3_1,Repuplika Srpska,Bosnia and Herzegovina
+304,BLM.1_1,Au Vent,Saint-Barthélemy
+305,BLM.2_1,Sous le Vent,Saint-Barthélemy
+306,BLR.1_1,Brest,Belarus
+307,BLR.2_1,Gomel,Belarus
+308,BLR.3_1,Grodno,Belarus
+309,BLR.5_1,Minsk (Oblast),Belarus
+310,BLR.7_1,Minsk (City),Belarus
+311,BLR.4_1,Mogilev,Belarus
+312,BLR.6_1,Vitebsk,Belarus
+313,BLZ.1_1,Belize,Belize
+314,BLZ.2_1,Cayo,Belize
+315,BLZ.3_1,Corozal,Belize
+316,BLZ.4_1,Orange Walk,Belize
+317,BLZ.5_1,Stann Creek,Belize
+318,BLZ.6_1,Toledo,Belize
+319,BMU.1_1,Devonshire,Bermuda
+320,BMU.2_1,Hamilton,Bermuda
+321,BMU.3_1,Hamilton Municipality,Bermuda
+322,BMU.4_1,Paget,Bermuda
+323,BMU.5_1,Pembroke,Bermuda
+324,BMU.6_1,Saint George's,Bermuda
+325,BMU.7_1,Saint George municipality,Bermuda
+326,BMU.8_1,Sandys,Bermuda
+327,BMU.9_1,Smiths,Bermuda
+328,BMU.10_1,Southampton,Bermuda
+329,BMU.11_1,Warwick,Bermuda
+330,BOL.3_1,Beni,Bolivia
+331,BOL.1_1,Chuquisaca,Bolivia
+332,BOL.2_1,Cochabamba,Bolivia
+333,BOL.4_1,La Paz,Bolivia
+334,BOL.5_1,Oruro,Bolivia
+335,BOL.6_1,Pando,Bolivia
+336,BOL.7_1,Potosí,Bolivia
+337,BOL.8_1,Santa Cruz,Bolivia
+338,BOL.9_1,Tarija,Bolivia
+339,BRA.1_1,Acre,Brazil
+340,BRA.2_1,Alagoas,Brazil
+341,BRA.3_1,Amapá,Brazil
+342,BRA.4_1,Amazonas,Brazil
+343,BRA.5_1,Bahia,Brazil
+344,BRA.6_1,Ceará,Brazil
+345,BRA.7_1,Distrito Federal,Brazil
+346,BRA.8_1,Espírito Santo,Brazil
+347,BRA.9_1,Goiás,Brazil
+348,BRA.10_1,Maranhão,Brazil
+349,BRA.12_1,Mato Grosso,Brazil
+350,BRA.11_1,Mato Grosso do Sul,Brazil
+351,BRA.13_1,Minas Gerais,Brazil
+352,BRA.14_1,Pará,Brazil
+353,BRA.15_1,Paraíba,Brazil
+354,BRA.16_1,Paraná,Brazil
+355,BRA.17_1,Pernambuco,Brazil
+356,BRA.18_1,Piauí,Brazil
+357,BRA.19_1,Rio de Janeiro,Brazil
+358,BRA.20_1,Rio Grande do Norte,Brazil
+359,BRA.21_1,Rio Grande do Sul,Brazil
+360,BRA.22_1,Rondônia,Brazil
+361,BRA.23_1,Roraima,Brazil
+362,BRA.24_1,Santa Catarina,Brazil
+363,BRA.25_1,São Paulo,Brazil
+364,BRA.26_1,Sergipe,Brazil
+365,BRA.27_1,Tocantins,Brazil
+366,BRB.1_1,Christ Church,Barbados
+367,BRB.2_1,Saint Andrew,Barbados
+368,BRB.3_1,Saint George,Barbados
+369,BRB.4_1,Saint James,Barbados
+370,BRB.5_1,Saint John,Barbados
+371,BRB.6_1,Saint Joseph,Barbados
+372,BRB.7_1,Saint Lucy,Barbados
+373,BRB.8_1,Saint Michael,Barbados
+374,BRB.9_1,Saint Peter,Barbados
+375,BRB.10_1,Saint Philip,Barbados
+376,BRB.11_1,Saint Thomas,Barbados
+377,BRN.1_1,Belait,Brunei
+378,BRN.2_1,Brunei and Muara,Brunei
+379,BRN.3_1,Temburong,Brunei
+380,BRN.4_1,Tutong,Brunei
+381,BTN.1_1,Bumthang,Bhutan
+382,BTN.2_1,Chhukha,Bhutan
+383,BTN.3_1,Dagana,Bhutan
+384,BTN.4_1,Gasa,Bhutan
+385,BTN.5_1,Haa,Bhutan
+386,BTN.6_1,Lhuentse,Bhutan
+387,BTN.7_1,Monggar,Bhutan
+388,BTN.8_1,Paro,Bhutan
+389,BTN.9_1,Pema Gatshel,Bhutan
+390,BTN.10_1,Punakha,Bhutan
+391,BTN.11_1,Samdrup Jongkhar,Bhutan
+392,BTN.12_1,Samtse,Bhutan
+393,BTN.13_1,Sarpang,Bhutan
+394,BTN.14_1,Thimphu,Bhutan
+395,BTN.19_1,Trashi Yangtse,Bhutan
+396,BTN.15_1,Trashigang,Bhutan
+397,BTN.16_1,Trongsa,Bhutan
+398,BTN.17_1,Tsirang,Bhutan
+399,BTN.18_1,Wangdue Phodrang,Bhutan
+400,BTN.20_1,Zhemgang,Bhutan
+401,BWA.1_1,Central,Botswana
+402,BWA.2_1,Chobe,Botswana
+403,BWA.3_1,Francistown,Botswana
+404,BWA.4_1,Gaborone,Botswana
+405,BWA.5_1,Ghanzi,Botswana
+406,BWA.6_1,Jwaneng,Botswana
+407,BWA.7_1,Kgalagadi,Botswana
+408,BWA.8_1,Kgatleng,Botswana
+409,BWA.9_1,Kweneng,Botswana
+410,BWA.10_1,Lobatse,Botswana
+411,BWA.11_1,North-East,Botswana
+412,BWA.12_1,North-West,Botswana
+413,BWA.13_1,Selibe Phikwe,Botswana
+414,BWA.14_1,South-East,Botswana
+415,BWA.15_1,Southern,Botswana
+416,BWA.16_1,Sowa,Botswana
+417,CAF.1_1,Bamingui-Bangoran,Central African Republic
+418,CAF.2_1,Bangui,Central African Republic
+419,CAF.3_1,Basse-Kotto,Central African Republic
+420,CAF.4_1,Haut-Mbomou,Central African Republic
+421,CAF.5_1,Haute-Kotto,Central African Republic
+422,CAF.6_1,Kémo,Central African Republic
+423,CAF.7_1,Lobaye,Central African Republic
+424,CAF.8_1,Mambéré-Kadéï,Central African Republic
+425,CAF.9_1,Mbomou,Central African Republic
+426,CAF.10_1,Nana-Grébizi,Central African Republic
+427,CAF.11_1,Nana-Mambéré,Central African Republic
+428,CAF.12_1,Ombella-M'Poko,Central African Republic
+429,CAF.13_1,Ouaka,Central African Republic
+430,CAF.15_1,Ouham,Central African Republic
+431,CAF.14_1,Ouham-Pendé,Central African Republic
+432,CAF.16_1,Sangha-Mbaéré,Central African Republic
+433,CAF.17_1,Vakaga,Central African Republic
+434,CAN.1_1,Alberta,Canada
+435,CAN.2_1,British Columbia,Canada
+436,CAN.3_1,Manitoba,Canada
+437,CAN.4_1,New Brunswick,Canada
+438,CAN.5_1,Newfoundland and Labrador,Canada
+439,CAN.6_1,Northwest Territories,Canada
+440,CAN.7_1,Nova Scotia,Canada
+441,CAN.8_1,Nunavut,Canada
+442,CAN.9_1,Ontario,Canada
+443,CAN.10_1,Prince Edward Island,Canada
+444,CAN.11_1,Québec,Canada
+445,CAN.12_1,Saskatchewan,Canada
+446,CAN.13_1,Yukon,Canada
+447,CHE.1_1,Aargau,Switzerland
+448,CHE.2_1,Appenzell Ausserrhoden,Switzerland
+449,CHE.3_1,Appenzell Innerrhoden,Switzerland
+450,CHE.4_1,Basel-Landschaft,Switzerland
+451,CHE.5_1,Basel-Stadt,Switzerland
+452,CHE.6_1,Bern,Switzerland
+453,CHE.7_1,Fribourg,Switzerland
+454,CHE.8_1,Genève,Switzerland
+455,CHE.9_1,Glarus,Switzerland
+456,CHE.10_1,Graubünden,Switzerland
+457,CHE.11_1,Jura,Switzerland
+458,CHE.12_1,Lucerne,Switzerland
+459,CHE.13_1,Neuchâtel,Switzerland
+460,CHE.14_1,Nidwalden,Switzerland
+461,CHE.15_1,Obwalden,Switzerland
+462,CHE.16_1,Sankt Gallen,Switzerland
+463,CHE.17_1,Schaffhausen,Switzerland
+464,CHE.18_1,Schwyz,Switzerland
+465,CHE.19_1,Solothurn,Switzerland
+466,CHE.20_1,Thurgau,Switzerland
+467,CHE.21_1,Ticino,Switzerland
+468,CHE.22_1,Uri,Switzerland
+469,CHE.23_1,Valais,Switzerland
+470,CHE.24_1,Vaud,Switzerland
+471,CHE.25_1,Zug,Switzerland
+472,CHE.26_1,Zürich,Switzerland
+473,CHL.2_1,Antofagasta,Chile
+474,CHL.3_1,Araucanía,Chile
+475,CHL.4_1,Arica y Parinacota,Chile
+476,CHL.5_1,Atacama,Chile
+477,CHL.1_1,Aysén del General Carlos Ibáñez del Campo,Chile
+478,CHL.6_1,Bío-Bío,Chile
+479,CHL.7_1,Coquimbo,Chile
+480,CHL.8_1,Libertador General Bernardo O'Higgins,Chile
+481,CHL.9_1,Los Lagos,Chile
+482,CHL.10_1,Los Ríos,Chile
+483,CHL.11_1,Magallanes y Antártica Chilena,Chile
+484,CHL.12_1,Maule,Chile
+485,CHL.13_1,Ñuble,Chile
+486,CHL.14_1,Santiago Metropolitan,Chile
+487,CHL.15_1,Tarapacá,Chile
+488,CHL.16_1,Valparaíso,Chile
+489,CHN.1_1,Anhui,China
+490,CHN.2_1,Beijing,China
+491,CHN.3_1,Chongqing,China
+492,CHN.4_1,Fujian,China
+493,CHN.5_1,Gansu,China
+494,CHN.6_1,Guangdong,China
+495,CHN.7_1,Guangxi,China
+496,CHN.8_1,Guizhou,China
+497,CHN.9_1,Hainan,China
+498,CHN.10_1,Hebei,China
+499,CHN.11_1,Heilongjiang,China
+500,CHN.12_1,Henan,China
+501,CHN.HKG,Hong Kong,China
+502,CHN.13_1,Hubei,China
+503,CHN.14_1,Hunan,China
+504,CHN.15_1,Jiangsu,China
+505,CHN.16_1,Jiangxi,China
+506,CHN.17_1,Jilin,China
+507,CHN.18_1,Liaoning,China
+508,CHN.MAC,Macau,China
+509,CHN.19_1,Nei Mongol,China
+510,CHN.20_1,Ningxia Hui,China
+511,CHN.21_1,Qinghai,China
+512,CHN.22_1,Shaanxi,China
+513,CHN.23_1,Shandong,China
+514,CHN.24_1,Shanghai,China
+515,CHN.25_1,Shanxi,China
+516,CHN.26_1,Sichuan,China
+517,CHN.27_1,Tianjin,China
+518,CHN.28_1,Xinjiang Uygur,China
+519,Z02.28_1,Xinjiang Uygur (disputed area Z02),China
+520,Z03.28_1,Xinjiang Uygur (disputed area Z03),China
+521,CHN.29_1,Xizang,China
+522,Z03.29_1,Xizang (disputed area Z03),China
+523,Z08.29_1,Xizang (disputed area Z08),China
+524,CHN.30_1,Yunnan,China
+525,CHN.31_1,Zhejiang,China
+526,CIV.1_1,Abidjan,Côte d'Ivoire
+527,CIV.2_1,Bas-Sassandra,Côte d'Ivoire
+528,CIV.3_1,Comoé,Côte d'Ivoire
+529,CIV.4_1,Denguélé,Côte d'Ivoire
+530,CIV.5_1,Gôh-Djiboua,Côte d'Ivoire
+531,CIV.6_1,Lacs,Côte d'Ivoire
+532,CIV.7_1,Lagunes,Côte d'Ivoire
+533,CIV.8_1,Montagnes,Côte d'Ivoire
+534,CIV.9_1,Sassandra-Marahoué,Côte d'Ivoire
+535,CIV.10_1,Savanes,Côte d'Ivoire
+536,CIV.11_1,Vallée du Bandama,Côte d'Ivoire
+537,CIV.12_1,Woroba,Côte d'Ivoire
+538,CIV.13_1,Yamoussoukro,Côte d'Ivoire
+539,CIV.14_1,Zanzan,Côte d'Ivoire
+540,CMR.1_1,Adamaoua,Cameroon
+541,CMR.2_1,Centre,Cameroon
+542,CMR.3_1,Est,Cameroon
+543,CMR.4_1,Extrême-Nord,Cameroon
+544,CMR.5_1,Littoral,Cameroon
+545,CMR.7_1,Nord,Cameroon
+546,CMR.6_1,Nord-Ouest,Cameroon
+547,CMR.8_1,Ouest,Cameroon
+548,CMR.10_1,Sud,Cameroon
+549,CMR.9_1,Sud-Ouest,Cameroon
+550,COD.1_1,Bas-Uele,Democratic Republic of the Congo
+551,COD.2_1,Équateur,Democratic Republic of the Congo
+552,COD.3_1,Haut-Katanga,Democratic Republic of the Congo
+553,COD.4_1,Haut-Lomami,Democratic Republic of the Congo
+554,COD.5_1,Haut-Uele,Democratic Republic of the Congo
+555,COD.6_1,Ituri,Democratic Republic of the Congo
+556,COD.9_1,Kasaï,Democratic Republic of the Congo
+557,COD.7_1,Kasaï-Central,Democratic Republic of the Congo
+558,COD.8_1,Kasaï-Oriental,Democratic Republic of the Congo
+559,COD.10_1,Kinshasa,Democratic Republic of the Congo
+560,COD.11_1,Kongo-Central,Democratic Republic of the Congo
+561,COD.12_1,Kwango,Democratic Republic of the Congo
+562,COD.13_1,Kwilu,Democratic Republic of the Congo
+563,COD.14_1,Lomami,Democratic Republic of the Congo
+564,COD.15_1,Lualaba,Democratic Republic of the Congo
+565,COD.16_1,Mai-Ndombe,Democratic Republic of the Congo
+566,COD.17_1,Maniema,Democratic Republic of the Congo
+567,COD.18_1,Mongala,Democratic Republic of the Congo
+568,COD.19_1,Nord-Kivu,Democratic Republic of the Congo
+569,COD.20_1,Nord-Ubangi,Democratic Republic of the Congo
+570,COD.21_1,Sankuru,Democratic Republic of the Congo
+571,COD.22_1,Sud-Kivu,Democratic Republic of the Congo
+572,COD.23_1,Sud-Ubangi,Democratic Republic of the Congo
+573,COD.24_1,Tanganyika,Democratic Republic of the Congo
+574,COD.25_1,Tshopo,Democratic Republic of the Congo
+575,COD.26_1,Tshuapa,Democratic Republic of the Congo
+576,COG.1_1,Bouenza,Republic of the Congo
+577,COG.2_1,Brazzaville,Republic of the Congo
+578,COG.4_1,Cuvette,Republic of the Congo
+579,COG.3_1,Cuvette-Ouest,Republic of the Congo
+580,COG.5_1,Kouilou,Republic of the Congo
+581,COG.6_1,Lékoumou,Republic of the Congo
+582,COG.7_1,Likouala,Republic of the Congo
+583,COG.8_1,Niari,Republic of the Congo
+584,COG.9_1,Plateaux,Republic of the Congo
+585,COG.10_1,Pointe Noire,Republic of the Congo
+586,COG.11_1,Pool,Republic of the Congo
+587,COG.12_1,Sangha,Republic of the Congo
+588,COK.1_1,Aitutaki,Cook Islands
+589,COK.2_1,Atiu,Cook Islands
+590,COK.3_1,Mangaia,Cook Islands
+591,COK.4_1,Manihiki,Cook Islands
+592,COK.5_1,Mauke,Cook Islands
+593,COK.6_1,Mitiaro,Cook Islands
+594,COK.7_1,Palmerston,Cook Islands
+595,COK.8_1,Penhryn,Cook Islands
+596,COK.9_1,Pukapuka,Cook Islands
+597,COK.10_1,Rakahanga,Cook Islands
+598,COK.11_1,Rarotonga,Cook Islands
+599,COL.1_2,Amazonas,Colombia
+600,COL.2_2,Antioquia,Colombia
+601,COL.3_2,Arauca,Colombia
+602,COL.4_2,Atlántico,Colombia
+603,COL.5_2,Bogotá D.C.,Colombia
+604,COL.6_2,Bolívar,Colombia
+605,COL.7_2,Boyacá,Colombia
+606,COL.8_2,Caldas,Colombia
+607,COL.9_2,Caquetá,Colombia
+608,COL.10_2,Casanare,Colombia
+609,COL.11_2,Cauca,Colombia
+610,COL.12_2,Cesar,Colombia
+611,COL.13_2,Chocó,Colombia
+612,COL.14_2,Córdoba,Colombia
+613,COL.15_2,Cundinamarca,Colombia
+614,COL.16_2,Guainía,Colombia
+615,COL.17_2,Guaviare,Colombia
+616,COL.18_2,Huila,Colombia
+617,COL.19_2,La Guajira,Colombia
+618,COL.20_2,Magdalena,Colombia
+619,COL.21_2,Meta,Colombia
+620,COL.22_2,Nariño,Colombia
+621,COL.23_2,Norte de Santander,Colombia
+622,COL.24_2,Putumayo,Colombia
+623,COL.25_2,Quindío,Colombia
+624,COL.26_2,Risaralda,Colombia
+625,COL.27_1,San Andrés y Providencia,Colombia
+626,COL.28_2,Santander,Colombia
+627,COL.29_2,Sucre,Colombia
+628,COL.30_2,Tolima,Colombia
+629,COL.31_2,Valle del Cauca,Colombia
+630,COL.32_2,Vaupés,Colombia
+631,COL.33_2,Vichada,Colombia
+632,COM.3_1,Mwali,Comoros
+633,COM.2_1,Njazídja,Comoros
+634,COM.1_1,Nzwani,Comoros
+635,CPV.1_1,Boa Vista,Cabo Verde
+636,CPV.2_1,Brava,Cabo Verde
+637,CPV.3_1,Maio,Cabo Verde
+638,CPV.4_1,Mosteiros,Cabo Verde
+639,CPV.5_1,Paúl,Cabo Verde
+640,CPV.6_1,Porto Novo,Cabo Verde
+641,CPV.7_1,Praia,Cabo Verde
+642,CPV.8_1,Ribeira Brava,Cabo Verde
+643,CPV.9_1,Ribeira Grande,Cabo Verde
+644,CPV.10_1,Ribeira Grande de Santiago,Cabo Verde
+645,CPV.11_1,Sal,Cabo Verde
+646,CPV.12_1,Santa Catarina,Cabo Verde
+647,CPV.13_1,Santa Catarina do Fogo,Cabo Verde
+648,CPV.14_1,Santa Cruz,Cabo Verde
+649,CPV.15_1,São Domingos,Cabo Verde
+650,CPV.16_1,São Filipe,Cabo Verde
+651,CPV.17_1,São Lourenço dos Órgãos,Cabo Verde
+652,CPV.18_1,São Miguel,Cabo Verde
+653,CPV.19_1,São Salvador do Mundo,Cabo Verde
+654,CPV.20_1,São Vicente,Cabo Verde
+655,CPV.21_1,Tarrafal,Cabo Verde
+656,CPV.22_1,Tarrafal de São Nicolau,Cabo Verde
+657,CRI.1_1,Alajuela,Costa Rica
+658,CRI.2_1,Cartago,Costa Rica
+659,CRI.3_1,Guanacaste,Costa Rica
+660,CRI.4_1,Heredia,Costa Rica
+661,CRI.5_1,Limón,Costa Rica
+662,CRI.6_1,Puntarenas,Costa Rica
+663,CRI.7_1,San José,Costa Rica
+664,CUB.1_1,Camagüey,Cuba
+665,CUB.2_1,Ciego de Ávila,Cuba
+666,CUB.3_1,Cienfuegos,Cuba
+667,CUB.4_1,Ciudad de la Habana,Cuba
+668,CUB.5_1,Granma,Cuba
+669,CUB.6_1,Guantánamo,Cuba
+670,CUB.7_1,Holguín,Cuba
+671,CUB.8_1,Isla de la Juventud,Cuba
+672,CUB.9_1,La Habana,Cuba
+673,CUB.10_1,Las Tunas,Cuba
+674,CUB.11_1,Matanzas,Cuba
+675,CUB.12_1,Mayabeque,Cuba
+676,CUB.13_1,Pinar del Río,Cuba
+677,CUB.14_1,Sancti Spíritus,Cuba
+678,CUB.15_1,Santiago de Cuba,Cuba
+679,CUB.16_1,Villa Clara,Cuba
+680,CYM.1_1,Bodden Town,Cayman Islands
+681,CYM.3_1,East End,Cayman Islands
+682,CYM.4_1,George Town,Cayman Islands
+683,CYM.6_1,North Side,Cayman Islands
+684,CYM.8_1,Sister Islands,Cayman Islands
+685,CYM.7_1,West Bay,Cayman Islands
+686,CYP.1_1,Famagusta,Cyprus
+687,CYP.2_1,Larnaca,Cyprus
+688,CYP.3_1,Limassol,Cyprus
+689,CYP.4_1,Nicosia,Cyprus
+690,CYP.5_1,Paphos,Cyprus
+691,CZE.1_1,Jihočeský,Czechia
+692,CZE.2_1,Jihomoravský,Czechia
+693,CZE.3_1,Karlovarský,Czechia
+694,CZE.4_1,Kraj Vysočina,Czechia
+695,CZE.5_1,Královéhradecký,Czechia
+696,CZE.6_1,Liberecký,Czechia
+697,CZE.7_1,Moravskoslezský,Czechia
+698,CZE.8_1,Olomoucký,Czechia
+699,CZE.9_1,Pardubický,Czechia
+700,CZE.10_1,Plzeňský,Czechia
+701,CZE.11_1,Prague,Czechia
+702,CZE.12_1,Středočeský,Czechia
+703,CZE.13_1,Ústecký,Czechia
+704,CZE.14_1,Zlínský,Czechia
+705,DEU.1_1,Baden-Württemberg,Germany
+706,DEU.2_1,Bayern,Germany
+707,DEU.3_1,Berlin,Germany
+708,DEU.4_1,Brandenburg,Germany
+709,DEU.5_1,Bremen,Germany
+710,DEU.6_1,Hamburg,Germany
+711,DEU.7_1,Hessen,Germany
+712,DEU.8_1,Mecklenburg-Vorpommern,Germany
+713,DEU.9_1,Niedersachsen,Germany
+714,DEU.10_1,Nordrhein-Westfalen,Germany
+715,DEU.11_1,Rheinland-Pfalz,Germany
+716,DEU.12_1,Saarland,Germany
+717,DEU.14_1,Sachsen,Germany
+718,DEU.13_1,Sachsen-Anhalt,Germany
+719,DEU.15_1,Schleswig-Holstein,Germany
+720,DEU.16_1,Thüringen,Germany
+721,DJI.1_2,Ali Sabieh,Djibouti
+722,DJI.6_1,Arta,Djibouti
+723,DJI.2_1,Dikhil,Djibouti
+724,DJI.3_1,Djiboutii,Djibouti
+725,DJI.4_1,Obock,Djibouti
+726,DJI.5_1,Tadjoura,Djibouti
+727,DMA.1_1,Saint Andrew,Dominica
+728,DMA.2_1,Saint David,Dominica
+729,DMA.3_1,Saint George,Dominica
+730,DMA.4_1,Saint John,Dominica
+731,DMA.5_1,Saint Joseph,Dominica
+732,DMA.6_1,Saint Luke,Dominica
+733,DMA.7_1,Saint Mark,Dominica
+734,DMA.8_1,Saint Patrick,Dominica
+735,DMA.9_1,Saint Paul,Dominica
+736,DMA.10_1,Saint Peter,Dominica
+737,DNK.1_1,Hovedstaden,Denmark
+738,DNK.2_1,Midtjylland,Denmark
+739,DNK.3_1,Nordjylland,Denmark
+740,DNK.4_1,Sjælland,Denmark
+741,DNK.5_1,Syddanmark,Denmark
+742,DOM.1_1,Azua,Dominican Republic
+743,DOM.2_1,Bahoruco,Dominican Republic
+744,DOM.3_1,Barahona,Dominican Republic
+745,DOM.4_1,Dajabón,Dominican Republic
+746,DOM.5_1,Distrito Nacional,Dominican Republic
+747,DOM.6_1,Duarte,Dominican Republic
+748,DOM.7_1,El Seybo,Dominican Republic
+749,DOM.8_1,Espaillat,Dominican Republic
+750,DOM.9_1,Hato Mayor,Dominican Republic
+751,DOM.10_1,Independencia,Dominican Republic
+752,DOM.11_1,La Altagracia,Dominican Republic
+753,DOM.12_1,La Estrelleta,Dominican Republic
+754,DOM.13_1,La Romana,Dominican Republic
+755,DOM.14_1,La Vega,Dominican Republic
+756,DOM.15_1,María Trinidad Sánchez,Dominican Republic
+757,DOM.16_1,Monseñor Nouel,Dominican Republic
+758,DOM.17_1,Monte Cristi,Dominican Republic
+759,DOM.18_1,Monte Plata,Dominican Republic
+760,DOM.19_1,Pedernales,Dominican Republic
+761,DOM.20_1,Peravia,Dominican Republic
+762,DOM.21_1,Puerto Plata,Dominican Republic
+763,DOM.22_1,Salcedo,Dominican Republic
+764,DOM.23_1,Samaná,Dominican Republic
+765,DOM.24_1,San Cristóbal,Dominican Republic
+766,DOM.25_1,San José de Ocoa,Dominican Republic
+767,DOM.26_1,San Juan,Dominican Republic
+768,DOM.27_1,San Pedro de Macorís,Dominican Republic
+769,DOM.28_1,Sánchez Ramírez,Dominican Republic
+770,DOM.30_1,Santiago,Dominican Republic
+771,DOM.29_1,Santiago Rodríguez,Dominican Republic
+772,DOM.31_1,Santo Domingo,Dominican Republic
+773,DOM.32_1,Valverde,Dominican Republic
+774,DZA.1_1,Adrar,Algeria
+775,DZA.2_1,Aïn Defla,Algeria
+776,DZA.3_1,Aïn Témouchent,Algeria
+777,DZA.4_1,Alger,Algeria
+778,DZA.5_1,Annaba,Algeria
+779,DZA.6_1,Batna,Algeria
+780,DZA.7_1,Béchar,Algeria
+781,DZA.8_1,Béjaïa,Algeria
+782,DZA.9_1,Biskra,Algeria
+783,DZA.10_1,Blida,Algeria
+784,DZA.11_1,Bordj Bou Arréridj,Algeria
+785,DZA.12_1,Bouira,Algeria
+786,DZA.13_1,Boumerdès,Algeria
+787,DZA.14_1,Chlef,Algeria
+788,DZA.15_1,Constantine,Algeria
+789,DZA.16_1,Djelfa,Algeria
+790,DZA.17_1,El Bayadh,Algeria
+791,DZA.18_1,El Oued,Algeria
+792,DZA.19_1,El Tarf,Algeria
+793,DZA.20_1,Ghardaïa,Algeria
+794,DZA.21_1,Guelma,Algeria
+795,DZA.22_1,Illizi,Algeria
+796,DZA.23_1,Jijel,Algeria
+797,DZA.24_1,Khenchela,Algeria
+798,DZA.25_1,Laghouat,Algeria
+799,DZA.26_1,M'Sila,Algeria
+800,DZA.27_1,Mascara,Algeria
+801,DZA.28_1,Médéa,Algeria
+802,DZA.29_1,Mila,Algeria
+803,DZA.30_1,Mostaganem,Algeria
+804,DZA.31_1,Naâma,Algeria
+805,DZA.32_1,Oran,Algeria
+806,DZA.33_1,Ouargla,Algeria
+807,DZA.34_1,Oum el Bouaghi,Algeria
+808,DZA.35_1,Relizane,Algeria
+809,DZA.36_1,Saïda,Algeria
+810,DZA.37_1,Sétif,Algeria
+811,DZA.38_1,Sidi Bel Abbès,Algeria
+812,DZA.39_1,Skikda,Algeria
+813,DZA.40_1,Souk Ahras,Algeria
+814,DZA.41_1,Tamanghasset,Algeria
+815,DZA.42_1,Tébessa,Algeria
+816,DZA.43_1,Tiaret,Algeria
+817,DZA.44_1,Tindouf,Algeria
+818,DZA.45_1,Tipaza,Algeria
+819,DZA.46_1,Tissemsilt,Algeria
+820,DZA.47_1,Tizi Ouzou,Algeria
+821,DZA.48_1,Tlemcen,Algeria
+822,ECU.1_1,Azuay,Ecuador
+823,ECU.2_1,Bolivar,Ecuador
+824,ECU.3_1,Cañar,Ecuador
+825,ECU.4_1,Carchi,Ecuador
+826,ECU.5_1,Chimborazo,Ecuador
+827,ECU.6_1,Cotopaxi,Ecuador
+828,ECU.7_1,El Oro,Ecuador
+829,ECU.8_1,Esmeraldas,Ecuador
+830,ECU.9_1,Galápagos,Ecuador
+831,ECU.10_1,Guayas,Ecuador
+832,ECU.11_1,Imbabura,Ecuador
+833,ECU.12_1,Loja,Ecuador
+834,ECU.13_1,Los Rios,Ecuador
+835,ECU.14_1,Manabi,Ecuador
+836,ECU.15_1,Morona Santiago,Ecuador
+837,ECU.16_1,Napo,Ecuador
+838,ECU.17_1,Orellana,Ecuador
+839,ECU.18_1,Pastaza,Ecuador
+840,ECU.19_1,Pichincha,Ecuador
+841,ECU.20_1,Santa Elena,Ecuador
+842,ECU.21_1,Santo Domingo de los Tsachilas,Ecuador
+843,ECU.22_1,Sucumbios,Ecuador
+844,ECU.23_1,Tungurahua,Ecuador
+845,ECU.24_1,Zamora Chinchipe,Ecuador
+846,EGY.1_1,Ad Daqahliyah,Egypt
+847,EGY.2_1,Al Bahr al Ahmar,Egypt
+848,EGY.3_1,Al Buhayrah,Egypt
+849,EGY.4_1,Al Fayyum,Egypt
+850,EGY.5_1,Al Gharbiyah,Egypt
+851,EGY.6_1,Al Iskandariyah,Egypt
+852,EGY.7_1,Al Isma`iliyah,Egypt
+853,EGY.8_1,Al Jizah,Egypt
+854,EGY.9_1,Al Minufiyah,Egypt
+855,EGY.10_1,Al Minya,Egypt
+856,EGY.11_1,Al Qahirah,Egypt
+857,EGY.12_1,Al Qalyubiyah,Egypt
+858,EGY.13_1,Al Uqsur,Egypt
+859,EGY.14_1,Al Wadi al Jadid,Egypt
+860,EGY.15_1,As Suways,Egypt
+861,EGY.16_1,Ash Sharqiyah,Egypt
+862,EGY.17_1,Aswan,Egypt
+863,EGY.18_1,Asyut,Egypt
+864,EGY.19_1,Bani Suwayf,Egypt
+865,EGY.20_1,Bur Sa`id,Egypt
+866,EGY.21_1,Dumyat,Egypt
+867,EGY.22_1,Janub Sina',Egypt
+868,EGY.23_1,Kafr ash Shaykh,Egypt
+869,EGY.24_1,Matrouh,Egypt
+870,EGY.25_1,Qina,Egypt
+871,EGY.26_1,Shamal Sina',Egypt
+872,EGY.27_1,Suhaj,Egypt
+873,ERI.6_1,Anseba,Eritrea
+874,ERI.5_1,Debub,Eritrea
+875,ERI.3_1,Debubawi Keyih Bahri,Eritrea
+876,ERI.4_1,Gash Barka,Eritrea
+877,ERI.1_1,Maekel,Eritrea
+878,ERI.2_1,Semenawi Keyih Bahri,Eritrea
+879,ESH.1_1,Boujdour,Western Sahara
+880,ESH.2_1,Es Semara,Western Sahara
+881,ESH.3_1,Laayoune,Western Sahara
+882,ESH.4_1,Oued el Dahab,Western Sahara
+883,ESP.1_1,Andalucía,Spain
+884,ESP.2_1,Aragón,Spain
+885,ESP.3_1,Cantabria,Spain
+886,ESP.4_1,Castilla-La Mancha,Spain
+887,ESP.5_1,Castilla y León,Spain
+888,ESP.6_1,Cataluña,Spain
+889,ESP.7_1,Ceuta y Melilla,Spain
+890,ESP.8_1,Comunidad de Madrid,Spain
+891,ESP.9_1,Comunidad Foral de Navarra,Spain
+892,ESP.10_1,Comunidad Valenciana,Spain
+893,ESP.11_1,Extremadura,Spain
+894,ESP.12_1,Galicia,Spain
+895,ESP.13_1,Islas Baleares,Spain
+896,ESP.14_1,Islas Canarias,Spain
+897,ESP.15_1,La Rioja,Spain
+898,ESP.16_1,País Vasco,Spain
+899,ESP.17_1,Principado de Asturias,Spain
+900,ESP.18_1,Región de Murcia,Spain
+901,EST.1_1,Harju,Estonia
+902,EST.2_1,Hiiu,Estonia
+903,EST.3_1,Ida-Viru,Estonia
+904,EST.4_1,Järva,Estonia
+905,EST.5_1,Jõgeva,Estonia
+906,EST.7_1,Lääne,Estonia
+907,EST.6_1,Lääne-Viru,Estonia
+908,EST.8_1,Pärnu,Estonia
+909,EST.9_1,Peipsi,Estonia
+910,EST.10_1,Põlva,Estonia
+911,EST.11_1,Rapla,Estonia
+912,EST.12_1,Saare,Estonia
+913,EST.13_1,Tartu,Estonia
+914,EST.14_1,Valga,Estonia
+915,EST.15_1,Viljandi,Estonia
+916,EST.16_1,Võru,Estonia
+917,ETH.1_1,Addis Abeba,Ethiopia
+918,ETH.2_1,Afar,Ethiopia
+919,ETH.3_1,Amhara,Ethiopia
+920,ETH.4_1,Benshangul-Gumaz,Ethiopia
+921,ETH.5_1,Dire Dawa,Ethiopia
+922,ETH.6_1,Gambela Peoples,Ethiopia
+923,ETH.7_1,Harari People,Ethiopia
+924,ETH.8_1,Oromia,Ethiopia
+925,ETH.9_1,Somali,Ethiopia
+926,ETH.10_1,"Southern Nations, Nationalities and Peoples",Ethiopia
+927,ETH.11_1,Tigray,Ethiopia
+928,FIN.1_1,Eastern Finland,Finland
+929,FIN.2_1,Lapland,Finland
+930,FIN.3_1,Oulu,Finland
+931,FIN.4_1,Southern Finland,Finland
+932,FIN.5_1,Western Finland,Finland
+933,FJI.1_1,Central,Fiji
+934,FJI.2_1,Eastern,Fiji
+935,FJI.3_1,Northern,Fiji
+936,FJI.4_1,Rotuma,Fiji
+937,FJI.5_1,Western,Fiji
+938,FRA.1_1,Auvergne-Rhône-Alpes,France
+939,FRA.2_1,Bourgogne-Franche-Comté,France
+940,FRA.3_1,Bretagne,France
+941,FRA.4_1,Centre-Val de Loire,France
+942,FRA.5_1,Corse,France
+943,FRA.6_1,Grand Est,France
+944,FRA.7_1,Hauts-de-France,France
+945,FRA.8_1,Île-de-France,France
+946,FRA.9_1,Normandie,France
+947,FRA.10_1,Nouvelle-Aquitaine,France
+948,FRA.11_1,Occitanie,France
+949,FRA.12_1,Pays de la Loire,France
+950,FRA.13_1,Provence-Alpes-Côte d'Azur,France
+951,FRO.1_1,Eysturoyar,Faroe Islands
+952,FRO.2_1,Norderøerne,Faroe Islands
+953,FRO.3_1,Sandoyar,Faroe Islands
+954,FRO.4_1,Streymoyar,Faroe Islands
+955,FRO.5_1,Suðuroyar,Faroe Islands
+956,FRO.6_1,Vågø,Faroe Islands
+957,FSM.1_1,Chuuk,Micronesia
+958,FSM.2_1,Kosrae,Micronesia
+959,FSM.3_1,Pohnpei,Micronesia
+960,FSM.4_1,Yap,Micronesia
+961,GAB.1_1,Estuaire,Gabon
+962,GAB.2_1,Haut-Ogooué,Gabon
+963,GAB.3_1,Moyen-Ogooué,Gabon
+964,GAB.4_1,Ngounié,Gabon
+965,GAB.5_1,Nyanga,Gabon
+966,GAB.6_1,Ogooué-Ivindo,Gabon
+967,GAB.7_1,Ogooué-Lolo,Gabon
+968,GAB.8_1,Ogooué-Maritime,Gabon
+969,GAB.9_1,Wouleu-Ntem,Gabon
+970,GBR.2_1,Northern Ireland,United Kingdom
+971,GBR.3_1,Scotland,United Kingdom
+972,GBR.4_1,Wales,United Kingdom
+973,GBR.1_1,England,United Kingdom
+974,NA,Unnamed region,
+975,GEO.1_1,Abkhazia,Georgia
+976,GEO.2_1,Ajaria,Georgia
+977,GEO.3_1,Guria,Georgia
+978,GEO.4_1,Imereti,Georgia
+979,GEO.5_1,Kakheti,Georgia
+980,GEO.6_1,Kvemo Kartli,Georgia
+981,GEO.7_1,Mtskheta-Mtianeti,Georgia
+982,GEO.8_1,Racha-Lechkhumi-Kvemo Svaneti,Georgia
+983,GEO.9_1,Samegrelo-Zemo Svaneti,Georgia
+984,GEO.10_1,Samtskhe-Javakheti,Georgia
+985,GEO.11_1,Shida Kartli,Georgia
+986,GEO.12_1,Tbilisi,Georgia
+987,GGY.1_1,Alderney,Guernsey
+988,GGY.3_1,Castel,Guernsey
+989,GGY.4_1,Forest,Guernsey
+990,GGY.7_1,Saint Andrew,Guernsey
+991,GGY.8_1,Saint Martin,Guernsey
+992,GGY.9_1,Saint Peter Port,Guernsey
+993,GGY.10_1,Saint Pierre du Bois,Guernsey
+994,GGY.11_1,Saint Sampson,Guernsey
+995,GGY.12_1,Saint Saviour,Guernsey
+996,GGY.13_1,Sark,Guernsey
+997,GGY.14_1,Torteval,Guernsey
+998,GGY.15_1,Vale,Guernsey
+999,GHA1_2,Ahafo,Ghana
+1000,GHA2_2,Ashanti,Ghana
+1001,GHA3_2,Bono,Ghana
+1002,GHA4_2,Bono East,Ghana
+1003,GHA5_2,Central,Ghana
+1004,GHA6_2,Eastern,Ghana
+1005,GHA7_2,Greater Accra,Ghana
+1006,GHA8_2,North East,Ghana
+1007,GHA9_2,Northern,Ghana
+1008,GHA10_2,Oti,Ghana
+1009,GHA11_2,Savannah,Ghana
+1010,GHA12_2,Upper East,Ghana
+1011,GHA13_2,Upper West,Ghana
+1012,GHA14_2,Volta,Ghana
+1013,GHA15_2,Western,Ghana
+1014,GHA16_2,Western North,Ghana
+1015,GIN.1_1,Boké,Guinea
+1016,GIN.2_1,Conakry,Guinea
+1017,GIN.3_1,Faranah,Guinea
+1018,GIN.4_1,Kankan,Guinea
+1019,GIN.5_1,Kindia,Guinea
+1020,GIN.6_1,Labé,Guinea
+1021,GIN.7_1,Mamou,Guinea
+1022,GIN.8_1,Nzérékoré,Guinea
+1023,GLP.1_1,Basse-Terre,Guadeloupe
+1024,GLP.2_1,Pointe-à-Pitre,Guadeloupe
+1025,GMB.1_1,Banjul,Gambia
+1026,GMB.2_1,Lower River,Gambia
+1027,GMB.3_1,Maccarthy Island,Gambia
+1028,GMB.4_1,North Bank,Gambia
+1029,GMB.5_1,Upper River,Gambia
+1030,GMB.6_1,Western,Gambia
+1031,GNB.1_1,Bafatá,Guinea-Bissau
+1032,GNB.2_1,Biombo,Guinea-Bissau
+1033,GNB.3_1,Bissau,Guinea-Bissau
+1034,GNB.4_1,Bolama,Guinea-Bissau
+1035,GNB.5_1,Cacheu,Guinea-Bissau
+1036,GNB.6_1,Gabú,Guinea-Bissau
+1037,GNB.7_1,Oio,Guinea-Bissau
+1038,GNB.8_1,Quinara,Guinea-Bissau
+1039,GNB.9_1,Tombali,Guinea-Bissau
+1040,GNQ.1_1,Annobón,Equatorial Guinea
+1041,GNQ.2_1,Bioko Norte,Equatorial Guinea
+1042,GNQ.3_1,Bioko Sur,Equatorial Guinea
+1043,GNQ.4_1,Centro Sur,Equatorial Guinea
+1044,GNQ.5_1,Kié-Ntem,Equatorial Guinea
+1045,GNQ.6_1,Litoral,Equatorial Guinea
+1046,GNQ.7_1,Wele-Nzas,Equatorial Guinea
+1047,GRC.1_1,Aegean,Greece
+1048,GRC.2_1,Athos,Greece
+1049,GRC.3_1,Attica,Greece
+1050,GRC.4_1,Crete,Greece
+1051,GRC.5_1,Epirus and Western Macedonia,Greece
+1052,GRC.6_1,Macedonia and Thrace,Greece
+1053,GRC.7_1,"Peloponnese, Western Greece and the Ionian",Greece
+1054,GRC.8_1,Thessaly and Central Greece,Greece
+1055,GRD.1_1,Carriacou,Grenada
+1056,GRD.2_1,Saint Andrew,Grenada
+1057,GRD.3_1,Saint David,Grenada
+1058,GRD.4_1,Saint George,Grenada
+1059,GRD.5_1,Saint John,Grenada
+1060,GRD.6_1,Saint Mark,Grenada
+1061,GRD.7_1,Saint Patrick,Grenada
+1062,GRL.1_1,Kujalleq,Greenland
+1063,GRL.2_1,Northeast Greenland National Park,Greenland
+1064,GRL.3_1,Qaasuitsup,Greenland
+1065,GRL.4_1,Qeqqata,Greenland
+1066,GRL.5_1,Sermersooq,Greenland
+1067,GTM.1_1,Alta Verapaz,Guatemala
+1068,GTM.2_1,Baja Verapaz,Guatemala
+1069,GTM.3_1,Chimaltenango,Guatemala
+1070,GTM.4_1,Chiquimula,Guatemala
+1071,GTM.5_1,El Progreso,Guatemala
+1072,GTM.6_1,Escuintla,Guatemala
+1073,GTM.7_1,Guatemala,Guatemala
+1074,GTM.8_1,Huehuetenango,Guatemala
+1075,GTM.9_1,Izabal,Guatemala
+1076,GTM.10_1,Jalapa,Guatemala
+1077,GTM.11_1,Jutiapa,Guatemala
+1078,GTM.12_1,Petén,Guatemala
+1079,GTM.13_1,Quezaltenango,Guatemala
+1080,GTM.14_1,Quiché,Guatemala
+1081,GTM.15_1,Retalhuleu,Guatemala
+1082,GTM.16_1,Sacatepéquez,Guatemala
+1083,GTM.17_1,San Marcos,Guatemala
+1084,GTM.18_1,Santa Rosa,Guatemala
+1085,GTM.19_1,Sololá,Guatemala
+1086,GTM.20_1,Suchitepéquez,Guatemala
+1087,GTM.21_1,Totonicapán,Guatemala
+1088,GTM.22_1,Zacapa,Guatemala
+1089,GUF.1_1,Cayenne,French Guiana
+1090,GUF.2_1,Saint-Laurent-du-Maroni,French Guiana
+1091,GUM.1_1,Agana Heights,Guam
+1092,GUM.2_1,Agat,Guam
+1093,GUM.3_1,Asan,Guam
+1094,GUM.4_1,Barrigada,Guam
+1095,GUM.5_1,Chalan-Pago-Ordot,Guam
+1096,GUM.6_1,Dededo,Guam
+1097,GUM.7_1,Hagåtña,Guam
+1098,GUM.8_1,Inarajan,Guam
+1099,GUM.9_1,Mangilao,Guam
+1100,GUM.10_1,Merizo,Guam
+1101,GUM.11_1,Mongmong-Toto-Maite,Guam
+1102,GUM.12_1,Piti,Guam
+1103,GUM.13_1,Santa Rita,Guam
+1104,GUM.14_1,Sinajana,Guam
+1105,GUM.15_1,Talofofo,Guam
+1106,GUM.16_1,Tamuning,Guam
+1107,GUM.17_1,Umatac,Guam
+1108,GUM.18_1,Yigo,Guam
+1109,GUM.19_1,Yona,Guam
+1110,GUY.1_1,Barima-Waini,Guyana
+1111,GUY.2_1,Cuyuni-Mazaruni,Guyana
+1112,GUY.3_1,Demerara-Mahaica,Guyana
+1113,GUY.4_1,East Berbice-Corentyne,Guyana
+1114,GUY.5_1,Essequibo Islands-West Demerara,Guyana
+1115,GUY.6_1,Mahaica-Berbice,Guyana
+1116,GUY.7_1,Pomeroon-Supenaam,Guyana
+1117,GUY.8_1,Potaro-Siparuni,Guyana
+1118,GUY.9_1,Upper Demerara-Berbice,Guyana
+1119,GUY.10_1,Upper Takutu-Upper Essequibo,Guyana
+1120,HND.1_1,Atlántida,Honduras
+1121,HND.2_1,Choluteca,Honduras
+1122,HND.3_1,Colón,Honduras
+1123,HND.4_1,Comayagua,Honduras
+1124,HND.5_1,Copán,Honduras
+1125,HND.6_1,Cortés,Honduras
+1126,HND.7_1,El Paraíso,Honduras
+1127,HND.8_1,Francisco Morazán,Honduras
+1128,HND.9_1,Gracias a Dios,Honduras
+1129,HND.10_1,Intibucá,Honduras
+1130,HND.11_1,Islas de la Bahía,Honduras
+1131,HND.12_1,La Paz,Honduras
+1132,HND.13_1,Lempira,Honduras
+1133,HND.14_1,Ocotepeque,Honduras
+1134,HND.15_1,Olancho,Honduras
+1135,HND.16_1,Santa Bárbara,Honduras
+1136,HND.17_1,Valle,Honduras
+1137,HND.18_1,Yoro,Honduras
+1138,HRV.1_1,Bjelovarska-Bilogorska,Croatia
+1139,HRV.2_1,Brodsko-Posavska,Croatia
+1140,HRV.3_1,Dubrovacko-Neretvanska,Croatia
+1141,HRV.4_1,Grad Zagreb,Croatia
+1142,HRV.5_1,Istarska,Croatia
+1143,HRV.6_1,Karlovacka,Croatia
+1144,HRV.7_1,Koprivničko-Križevačka,Croatia
+1145,HRV.8_1,Krapinsko-Zagorska,Croatia
+1146,HRV.9_1,Licko-Senjska,Croatia
+1147,HRV.10_1,Medimurska,Croatia
+1148,HRV.11_1,Osjecko-Baranjska,Croatia
+1149,HRV.12_1,Požeško-Slavonska,Croatia
+1150,HRV.13_1,Primorsko-Goranska,Croatia
+1151,HRV.14_1,Šibensko-Kninska,Croatia
+1152,HRV.15_1,Sisacko-Moslavacka,Croatia
+1153,HRV.16_1,Splitsko-Dalmatinska,Croatia
+1154,HRV.17_1,Varaždinska,Croatia
+1155,HRV.18_1,Viroviticko-Podravska,Croatia
+1156,HRV.19_1,Vukovarsko-Srijemska,Croatia
+1157,HRV.20_1,Zadarska,Croatia
+1158,HRV.21_1,Zagrebačka,Croatia
+1159,HTI.1_1,Centre,Haiti
+1160,HTI.2_1,Grand'Anse,Haiti
+1161,HTI.3_1,L'Artibonite,Haiti
+1162,HTI.4_1,Nippes,Haiti
+1163,HTI.7_1,Nord,Haiti
+1164,HTI.5_1,Nord-Est,Haiti
+1165,HTI.6_1,Nord-Ouest,Haiti
+1166,HTI.8_1,Ouest,Haiti
+1167,HTI.10_1,Sud,Haiti
+1168,HTI.9_1,Sud-Est,Haiti
+1169,HUN.1_1,Bács-Kiskun,Hungary
+1170,HUN.2_1,Baranya,Hungary
+1171,HUN.3_1,Békés,Hungary
+1172,HUN.4_1,Borsod-Abaúj-Zemplén,Hungary
+1173,HUN.5_1,Budapest,Hungary
+1174,HUN.6_1,Csongrád,Hungary
+1175,HUN.7_1,Fejér,Hungary
+1176,HUN.8_1,Gyor-Moson-Sopron,Hungary
+1177,HUN.9_1,Hajdú-Bihar,Hungary
+1178,HUN.10_1,Heves,Hungary
+1179,HUN.11_1,Jász-Nagykun-Szolnok,Hungary
+1180,HUN.12_1,Komárom-Esztergom,Hungary
+1181,HUN.13_1,Nógrád,Hungary
+1182,HUN.14_1,Pest,Hungary
+1183,HUN.15_1,Somogy,Hungary
+1184,HUN.16_1,Szabolcs-Szatmár-Bereg,Hungary
+1185,HUN.17_1,Tolna,Hungary
+1186,HUN.18_1,Vas,Hungary
+1187,HUN.19_1,Veszprém,Hungary
+1188,HUN.20_1,Zala,Hungary
+1189,IDN.1_1,Aceh,Indonesia
+1190,IDN.2_1,Bali,Indonesia
+1191,IDN.3_1,Bangka Belitung,Indonesia
+1192,IDN.4_1,Banten,Indonesia
+1193,IDN.5_1,Bengkulu,Indonesia
+1194,IDN.6_1,Gorontalo,Indonesia
+1195,IDN.7_1,Jakarta Raya,Indonesia
+1196,IDN.8_1,Jambi,Indonesia
+1197,IDN.9_1,Jawa Barat,Indonesia
+1198,IDN.10_1,Jawa Tengah,Indonesia
+1199,IDN.11_1,Jawa Timur,Indonesia
+1200,IDN.12_1,Kalimantan Barat,Indonesia
+1201,IDN.13_1,Kalimantan Selatan,Indonesia
+1202,IDN.14_1,Kalimantan Tengah,Indonesia
+1203,IDN.34_1,Kalimantan Timur,Indonesia
+1204,IDN.35_1,Kalimantan Utara,Indonesia
+1205,IDN.16_1,Kepulauan Riau,Indonesia
+1206,IDN.17_1,Lampung,Indonesia
+1207,IDN.19_1,Maluku,Indonesia
+1208,IDN.18_1,Maluku Utara,Indonesia
+1209,IDN.20_1,Nusa Tenggara Barat,Indonesia
+1210,IDN.21_1,Nusa Tenggara Timur,Indonesia
+1211,IDN.23_1,Papua,Indonesia
+1212,IDN.22_1,Papua Barat,Indonesia
+1213,IDN.24_1,Riau,Indonesia
+1214,IDN.25_1,Sulawesi Barat,Indonesia
+1215,IDN.26_1,Sulawesi Selatan,Indonesia
+1216,IDN.27_1,Sulawesi Tengah,Indonesia
+1217,IDN.28_1,Sulawesi Tenggara,Indonesia
+1218,IDN.29_1,Sulawesi Utara,Indonesia
+1219,IDN.30_1,Sumatera Barat,Indonesia
+1220,IDN.31_1,Sumatera Selatan,Indonesia
+1221,IDN.32_1,Sumatera Utara,Indonesia
+1222,IDN.33_1,Yogyakarta,Indonesia
+1223,IMN.1_2,Andreas,Isle of Man
+1224,IMN.2_2,Arbory & Rushen,Isle of Man
+1225,IMN.3_2,Ballaugh,Isle of Man
+1226,IMN.4_2,Braddan,Isle of Man
+1227,IMN.5_2,Bride,Isle of Man
+1228,IMN.6_2,Castletown,Isle of Man
+1229,IMN.7_2,Douglas,Isle of Man
+1230,IMN.8_2,Garff,Isle of Man
+1231,IMN.9_2,German,Isle of Man
+1232,IMN.10_2,Jurby,Isle of Man
+1233,IMN.11_2,Lezayre,Isle of Man
+1234,IMN.12_2,Malew,Isle of Man
+1235,IMN.13_2,Marown,Isle of Man
+1236,IMN.14_2,Michael,Isle of Man
+1237,IMN.15_2,Onchan,Isle of Man
+1238,IMN.16_2,Patrick,Isle of Man
+1239,IMN.17_2,Peel,Isle of Man
+1240,IMN.18_2,Port Erin,Isle of Man
+1241,IMN.19_2,Port Saint Mary,Isle of Man
+1242,IMN.20_2,Ramsey,Isle of Man
+1243,IMN.21_2,Santon,Isle of Man
+1244,IND.1_1,Andaman and Nicobar,India
+1245,IND.2_1,Andhra Pradesh,India
+1246,IND.3_1,Arunachal Pradesh,India
+1247,Z07.3_1,Arunachal Pradesh (disputed area Z07),India
+1248,IND.4_1,Assam,India
+1249,IND.5_1,Bihar,India
+1250,IND.6_1,Chandigarh,India
+1251,IND.7_1,Chhattisgarh,India
+1252,IND.8_1,Dadra and Nagar Haveli,India
+1253,IND.9_1,Daman and Diu,India
+1254,IND.10_1,Goa,India
+1255,IND.11_1,Gujarat,India
+1256,IND.12_1,Haryana,India
+1257,IND.13_1,Himachal Pradesh,India
+1258,Z04.13_1,Himachal Pradesh (disputed area Z04),India
+1259,Z09.13_1,Himachal Pradesh (disputed area Z09),India
+1260,Z01.14_1,Jammu and Kashmir (disputed area Z01),India
+1261,IND.15_1,Jharkhand,India
+1262,IND.16_1,Karnataka,India
+1263,IND.17_1,Kerala,India
+1264,IND.18_1,Lakshadweep,India
+1265,IND.19_1,Madhya Pradesh,India
+1266,IND.20_1,Maharashtra,India
+1267,IND.21_1,Manipur,India
+1268,IND.22_1,Meghalaya,India
+1269,IND.23_1,Mizoram,India
+1270,IND.24_1,Nagaland,India
+1271,IND.25_1,NCT of Delhi,India
+1272,IND.26_1,Odisha,India
+1273,IND.27_1,Puducherry,India
+1274,IND.28_1,Punjab,India
+1275,IND.29_1,Rajasthan,India
+1276,IND.30_1,Sikkim,India
+1277,IND.31_1,Tamil Nadu,India
+1278,IND.32_1,Telangana,India
+1279,IND.33_1,Tripura,India
+1280,IND.34_1,Uttar Pradesh,India
+1281,IND.35_1,Uttarakhand,India
+1282,Z05.35_1,Uttarakhand (disputed area Z05),India
+1283,Z09.35_1,Uttarakhand (disputed area Z09),India
+1284,IND.36_1,West Bengal,India
+1285,IRL.1_1,Carlow,Ireland
+1286,IRL.2_1,Cavan,Ireland
+1287,IRL.3_1,Clare,Ireland
+1288,IRL.5_1,Donegal,Ireland
+1289,IRL.6_1,Dublin,Ireland
+1290,IRL.7_1,Galway,Ireland
+1291,IRL.8_1,Kerry,Ireland
+1292,IRL.9_1,Kildare,Ireland
+1293,IRL.10_1,Kilkenny,Ireland
+1294,IRL.11_1,Laois,Ireland
+1295,IRL.12_1,Leitrim,Ireland
+1296,IRL.13_1,Limerick,Ireland
+1297,IRL.14_1,Longford,Ireland
+1298,IRL.15_1,Louth,Ireland
+1299,IRL.16_1,Mayo,Ireland
+1300,IRL.17_1,Meath,Ireland
+1301,IRL.18_1,Monaghan,Ireland
+1302,IRL.19_1,Offaly,Ireland
+1303,IRL.20_1,Roscommon,Ireland
+1304,IRL.21_1,Sligo,Ireland
+1305,IRL.22_1,Tipperary,Ireland
+1306,IRL.23_1,Waterford,Ireland
+1307,IRL.24_1,Westmeath,Ireland
+1308,IRL.25_1,Wexford,Ireland
+1309,IRL.26_1,Wicklow,Ireland
+1310,IRL.4_1,Cork,Ireland
+1311,IRN.1_1,Alborz,Iran
+1312,IRN.2_1,Ardebil,Iran
+1313,IRN.3_1,Bushehr,Iran
+1314,IRN.4_1,Chahar Mahall and Bakhtiari,Iran
+1315,IRN.5_1,East Azarbaijan,Iran
+1316,IRN.6_1,Esfahan,Iran
+1317,IRN.7_1,Fars,Iran
+1318,IRN.8_1,Gilan,Iran
+1319,IRN.9_1,Golestan,Iran
+1320,IRN.10_1,Hamadan,Iran
+1321,IRN.11_1,Hormozgan,Iran
+1322,IRN.12_1,Ilam,Iran
+1323,IRN.13_1,Kerman,Iran
+1324,IRN.14_1,Kermanshah,Iran
+1325,IRN.15_1,Khuzestan,Iran
+1326,IRN.16_1,Kohgiluyeh and Buyer Ahmad,Iran
+1327,IRN.17_1,Kordestan,Iran
+1328,IRN.18_1,Lorestan,Iran
+1329,IRN.19_1,Markazi,Iran
+1330,IRN.20_1,Mazandaran,Iran
+1331,IRN.21_1,North Khorasan,Iran
+1332,IRN.22_1,Qazvin,Iran
+1333,IRN.23_1,Qom,Iran
+1334,IRN.24_1,Razavi Khorasan,Iran
+1335,IRN.25_1,Semnan,Iran
+1336,IRN.26_1,Sistan and Baluchestan,Iran
+1337,IRN.27_1,South Khorasan,Iran
+1338,IRN.28_1,Tehran,Iran
+1339,IRN.29_1,West Azarbaijan,Iran
+1340,IRN.30_1,Yazd,Iran
+1341,IRN.31_1,Zanjan,Iran
+1342,IRQ.1_1,Al-Anbar,Iraq
+1343,IRQ.2_1,Al-Basrah,Iraq
+1344,IRQ.3_1,Al-Muthannia,Iraq
+1345,IRQ.4_1,Al-Qadisiyah,Iraq
+1346,IRQ.5_1,An-Najaf,Iraq
+1347,IRQ.6_1,Arbil,Iraq
+1348,IRQ.7_1,As-Sulaymaniyah,Iraq
+1349,IRQ.8_1,At-Ta'mim,Iraq
+1350,IRQ.9_1,Babil,Iraq
+1351,IRQ.10_1,Baghdad,Iraq
+1352,IRQ.11_1,Dhi-Qar,Iraq
+1353,IRQ.12_1,Dihok,Iraq
+1354,IRQ.13_1,Diyala,Iraq
+1355,IRQ.14_1,Karbala',Iraq
+1356,IRQ.15_1,Maysan,Iraq
+1357,IRQ.16_1,Ninawa,Iraq
+1358,IRQ.17_1,Sala ad-Din,Iraq
+1359,IRQ.18_1,Wasit,Iraq
+1360,ISL.1_1,Austurland,Iceland
+1361,ISL.3_1,Höfuðborgarsvæði,Iceland
+1362,ISL.2_1,Norðurland eystra,Iceland
+1363,ISL.4_1,Norðurland vestra,Iceland
+1364,ISL.5_1,Suðurland,Iceland
+1365,ISL.6_1,Suðurnes,Iceland
+1366,ISL.7_1,Vestfirðir,Iceland
+1367,ISL.8_1,Vesturland,Iceland
+1368,ISR.1_1,Golan,Israel
+1369,ISR.2_1,HaDarom,Israel
+1370,ISR.3_1,Haifa,Israel
+1371,ISR.4_1,HaMerkaz,Israel
+1372,ISR.5_1,HaZafon,Israel
+1373,ISR.6_1,Jerusalem,Israel
+1374,ISR.7_1,Tel Aviv,Israel
+1375,ITA.1_1,Abruzzo,Italy
+1376,ITA.2_1,Apulia,Italy
+1377,ITA.3_1,Basilicata,Italy
+1378,ITA.4_1,Calabria,Italy
+1379,ITA.5_1,Campania,Italy
+1380,ITA.6_1,Emilia-Romagna,Italy
+1381,ITA.7_1,Friuli-Venezia Giulia,Italy
+1382,ITA.8_1,Lazio,Italy
+1383,ITA.9_1,Liguria,Italy
+1384,ITA.10_1,Lombardia,Italy
+1385,ITA.11_1,Marche,Italy
+1386,ITA.12_1,Molise,Italy
+1387,ITA.13_1,Piemonte,Italy
+1388,ITA.14_1,Sardegna,Italy
+1389,ITA.15_1,Sicily,Italy
+1390,ITA.16_1,Toscana,Italy
+1391,ITA.17_1,Trentino-Alto Adige,Italy
+1392,ITA.18_1,Umbria,Italy
+1393,ITA.19_1,Valle d'Aosta,Italy
+1394,ITA.20_1,Veneto,Italy
+1395,JAM.1_1,Clarendon,Jamaica
+1396,JAM.2_1,Hanover,Jamaica
+1397,JAM.3_1,Kingston,Jamaica
+1398,JAM.4_1,Manchester,Jamaica
+1399,JAM.5_1,Portland,Jamaica
+1400,JAM.6_1,Saint Andrew,Jamaica
+1401,JAM.7_1,Saint Ann,Jamaica
+1402,JAM.8_1,Saint Catherine,Jamaica
+1403,JAM.9_1,Saint Elizabeth,Jamaica
+1404,JAM.10_1,Saint James,Jamaica
+1405,JAM.11_1,Saint Mary,Jamaica
+1406,JAM.12_1,Saint Thomas,Jamaica
+1407,JAM.13_1,Trelawny,Jamaica
+1408,JAM.14_1,Westmoreland,Jamaica
+1409,JEY.1_1,Grouville,Jersey
+1410,JEY.2_1,Saint Berlade,Jersey
+1411,JEY.3_1,Saint Clement,Jersey
+1412,JEY.4_1,Saint Helier,Jersey
+1413,JEY.5_1,Saint John,Jersey
+1414,JEY.6_1,Saint Lawrence,Jersey
+1415,JEY.7_1,Saint Martin,Jersey
+1416,JEY.8_1,Saint Mary,Jersey
+1417,JEY.9_1,Saint Ouen,Jersey
+1418,JEY.10_1,Saint Peter,Jersey
+1419,JEY.11_1,Saint Saviour,Jersey
+1420,JEY.12_1,Trinity,Jersey
+1421,JOR.1_1,Ajlun,Jordan
+1422,JOR.2_1,Amman,Jordan
+1423,JOR.3_1,Aqaba,Jordan
+1424,JOR.4_1,Balqa,Jordan
+1425,JOR.5_1,Irbid,Jordan
+1426,JOR.6_1,Jarash,Jordan
+1427,JOR.7_1,Karak,Jordan
+1428,JOR.8_1,Ma`an,Jordan
+1429,JOR.9_1,Madaba,Jordan
+1430,JOR.10_1,Mafraq,Jordan
+1431,JOR.11_1,Tafilah,Jordan
+1432,JOR.12_1,Zarqa,Jordan
+1433,JPN.1_1,Aichi,Japan
+1434,JPN.2_1,Akita,Japan
+1435,JPN.3_1,Aomori,Japan
+1436,JPN.4_1,Chiba,Japan
+1437,JPN.5_1,Ehime,Japan
+1438,JPN.6_1,Fukui,Japan
+1439,JPN.7_1,Fukuoka,Japan
+1440,JPN.8_1,Fukushima,Japan
+1441,JPN.9_1,Gifu,Japan
+1442,JPN.10_1,Gunma,Japan
+1443,JPN.11_1,Hiroshima,Japan
+1444,JPN.12_1,Hokkaido,Japan
+1445,JPN.13_1,Hyōgo,Japan
+1446,JPN.14_1,Ibaraki,Japan
+1447,JPN.15_1,Ishikawa,Japan
+1448,JPN.16_1,Iwate,Japan
+1449,JPN.17_1,Kagawa,Japan
+1450,JPN.18_1,Kagoshima,Japan
+1451,JPN.19_1,Kanagawa,Japan
+1452,JPN.20_1,Kochi,Japan
+1453,JPN.21_1,Kumamoto,Japan
+1454,JPN.22_1,Kyoto,Japan
+1455,JPN.23_1,Mie,Japan
+1456,JPN.24_1,Miyagi,Japan
+1457,JPN.25_1,Miyazaki,Japan
+1458,JPN.26_1,Nagano,Japan
+1459,JPN.27_1,Naoasaki,Japan
+1460,JPN.28_1,Nara,Japan
+1461,JPN.29_1,Niigata,Japan
+1462,JPN.30_1,Oita,Japan
+1463,JPN.31_1,Okayama,Japan
+1464,JPN.32_1,Okinawa,Japan
+1465,JPN.33_1,Osaka,Japan
+1466,JPN.34_1,Saga,Japan
+1467,JPN.35_1,Saitama,Japan
+1468,JPN.36_1,Shiga,Japan
+1469,JPN.37_1,Shimane,Japan
+1470,JPN.38_1,Shizuoka,Japan
+1471,JPN.39_1,Tochigi,Japan
+1472,JPN.40_1,Tokushima,Japan
+1473,JPN.41_1,Tokyo,Japan
+1474,JPN.42_1,Tottori,Japan
+1475,JPN.43_1,Toyama,Japan
+1476,JPN.44_1,Wakayama,Japan
+1477,JPN.45_1,Yamagata,Japan
+1478,JPN.46_1,Yamaguchi,Japan
+1479,JPN.47_1,Yamanashi,Japan
+1480,KAZ.1_1,Almaty,Kazakhstan
+1481,KAZ.2_1,Aqmola,Kazakhstan
+1482,KAZ.3_1,Aqtöbe,Kazakhstan
+1483,KAZ.4_1,Atyrau,Kazakhstan
+1484,KAZ.5_1,East Kazakhstan,Kazakhstan
+1485,KAZ.6_1,Mangghystau,Kazakhstan
+1486,KAZ.7_1,North Kazakhstan,Kazakhstan
+1487,KAZ.8_1,Pavlodar,Kazakhstan
+1488,KAZ.9_1,Qaraghandy,Kazakhstan
+1489,KAZ.10_1,Qostanay,Kazakhstan
+1490,KAZ.11_1,Qyzylorda,Kazakhstan
+1491,KAZ.12_1,South Kazakhstan,Kazakhstan
+1492,KAZ.13_1,West Kazakhstan,Kazakhstan
+1493,KAZ.14_1,Zhambyl,Kazakhstan
+1494,KEN.1_1,Baringo,Kenya
+1495,KEN.2_1,Bomet,Kenya
+1496,KEN.3_1,Bungoma,Kenya
+1497,KEN.4_1,Busia,Kenya
+1498,KEN.5_1,Elgeyo-Marakwet,Kenya
+1499,KEN.6_1,Embu,Kenya
+1500,KEN.7_1,Garissa,Kenya
+1501,KEN.8_1,Homa Bay,Kenya
+1502,KEN.9_1,Isiolo,Kenya
+1503,KEN.10_1,Kajiado,Kenya
+1504,KEN.11_1,Kakamega,Kenya
+1505,KEN.12_1,Kericho,Kenya
+1506,KEN.13_1,Kiambu,Kenya
+1507,KEN.14_1,Kilifi,Kenya
+1508,KEN.15_1,Kirinyaga,Kenya
+1509,KEN.16_1,Kisii,Kenya
+1510,KEN.17_1,Kisumu,Kenya
+1511,KEN.18_1,Kitui,Kenya
+1512,KEN.19_1,Kwale,Kenya
+1513,KEN.20_1,Laikipia,Kenya
+1514,KEN.21_1,Lamu,Kenya
+1515,KEN.22_1,Machakos,Kenya
+1516,KEN.23_1,Makueni,Kenya
+1517,KEN.24_1,Mandera,Kenya
+1518,KEN.25_1,Marsabit,Kenya
+1519,KEN.26_1,Meru,Kenya
+1520,KEN.27_1,Migori,Kenya
+1521,KEN.28_1,Mombasa,Kenya
+1522,KEN.29_1,Murang'a,Kenya
+1523,KEN.30_1,Nairobi,Kenya
+1524,KEN.31_1,Nakuru,Kenya
+1525,KEN.32_1,Nandi,Kenya
+1526,KEN.33_1,Narok,Kenya
+1527,KEN.34_1,Nyamira,Kenya
+1528,KEN.35_1,Nyandarua,Kenya
+1529,KEN.36_1,Nyeri,Kenya
+1530,KEN.37_1,Samburu,Kenya
+1531,KEN.38_1,Siaya,Kenya
+1532,KEN.39_1,Taita Taveta,Kenya
+1533,KEN.40_1,Tana River,Kenya
+1534,KEN.41_1,Tharaka-Nithi,Kenya
+1535,KEN.42_1,Trans Nzoia,Kenya
+1536,KEN.43_1,Turkana,Kenya
+1537,KEN.44_1,Uasin Gishu,Kenya
+1538,KEN.45_1,Vihiga,Kenya
+1539,KEN.46_1,Wajir,Kenya
+1540,KEN.47_1,West Pokot,Kenya
+1541,KGZ.1_1,Batken,Kyrgyzstan
+1542,KGZ.2_1,Biškek,Kyrgyzstan
+1543,KGZ.3_1,Chüy,Kyrgyzstan
+1544,KGZ.4_1,Jalal-Abad,Kyrgyzstan
+1545,KGZ.5_1,Naryn,Kyrgyzstan
+1546,KGZ.7_1,Osh,Kyrgyzstan
+1547,KGZ.6_1,Osh (city),Kyrgyzstan
+1548,KGZ.8_1,Talas,Kyrgyzstan
+1549,KGZ.9_1,Ysyk-Köl,Kyrgyzstan
+1550,KHM.1_1,Bântéay Méanchey,Cambodia
+1551,KHM.2_1,Batdâmbâng,Cambodia
+1552,KHM.3_1,Kâmpóng Cham,Cambodia
+1553,KHM.4_1,Kâmpóng Chhnang,Cambodia
+1554,KHM.5_1,Kâmpóng Spœ,Cambodia
+1555,KHM.6_1,Kâmpóng Thum,Cambodia
+1556,KHM.7_1,Kâmpôt,Cambodia
+1557,KHM.8_1,Kândal,Cambodia
+1558,KHM.9_1,Kaôh Kong,Cambodia
+1559,KHM.10_1,Kep,Cambodia
+1560,KHM.11_1,Krâchéh,Cambodia
+1561,KHM.12_1,Krong Pailin,Cambodia
+1562,KHM.13_1,Krong Preah Sihanouk,Cambodia
+1563,KHM.14_1,Môndól Kiri,Cambodia
+1564,KHM.15_1,Otdar Mean Chey,Cambodia
+1565,KHM.16_1,Phnom Penh,Cambodia
+1566,KHM.17_1,Pouthisat,Cambodia
+1567,KHM.18_1,Preah Vihéar,Cambodia
+1568,KHM.19_1,Prey Vêng,Cambodia
+1569,KHM.20_1,Rôtânôkiri,Cambodia
+1570,KHM.21_1,Siemréab,Cambodia
+1571,KHM.22_1,Stœng Trêng,Cambodia
+1572,KHM.23_1,Svay Rieng,Cambodia
+1573,KHM.24_1,Takêv,Cambodia
+1574,KHM.25_1,Tbong Khmum,Cambodia
+1575,KNA.1_1,Christ Church Nichola Town,Saint Kitts and Nevis
+1576,KNA.2_1,Saint Anne Sandy Point,Saint Kitts and Nevis
+1577,KNA.3_1,Saint George Basseterre,Saint Kitts and Nevis
+1578,KNA.4_1,Saint George Gingerland,Saint Kitts and Nevis
+1579,KNA.5_1,Saint James Windward,Saint Kitts and Nevis
+1580,KNA.6_1,Saint John Capisterre,Saint Kitts and Nevis
+1581,KNA.7_1,Saint John Figtree,Saint Kitts and Nevis
+1582,KNA.8_1,Saint Mary Cayon,Saint Kitts and Nevis
+1583,KNA.9_1,Saint Paul Capisterre,Saint Kitts and Nevis
+1584,KNA.10_1,Saint Paul Charlestown,Saint Kitts and Nevis
+1585,KNA.11_1,Saint Peter Basseterre,Saint Kitts and Nevis
+1586,KNA.12_1,Saint Thomas Lowland,Saint Kitts and Nevis
+1587,KNA.13_1,Saint Thomas Middle Island,Saint Kitts and Nevis
+1588,KNA.14_1,Trinity Palmetto Point,Saint Kitts and Nevis
+1589,KOR.1_1,Busan,South Korea
+1590,KOR.2_1,Chungcheongbuk-do,South Korea
+1591,KOR.3_1,Chungcheongnam-do,South Korea
+1592,KOR.4_1,Daegu,South Korea
+1593,KOR.5_1,Daejeon,South Korea
+1594,KOR.6_1,Gangwon-do,South Korea
+1595,KOR.7_1,Gwangju,South Korea
+1596,KOR.8_1,Gyeonggi-do,South Korea
+1597,KOR.9_1,Gyeongsangbuk-do,South Korea
+1598,KOR.10_1,Gyeongsangnam-do,South Korea
+1599,KOR.11_1,Incheon,South Korea
+1600,KOR.12_1,Jeju,South Korea
+1601,KOR.13_1,Jeollabuk-do,South Korea
+1602,KOR.14_1,Jeollanam-do,South Korea
+1603,KOR.15_1,Sejong,South Korea
+1604,KOR.16_1,Seoul,South Korea
+1605,KOR.17_1,Ulsan,South Korea
+1606,KWT.1_1,Al Ahmadi,Kuwait
+1607,KWT.2_1,Al Farwaniyah,Kuwait
+1608,KWT.3_1,Al Jahrah,Kuwait
+1609,KWT.4_1,Al Kuwayt,Kuwait
+1610,KWT.5_1,Hawalli,Kuwait
+1611,KWT.6_1,Mubarak Al-Kabeer,Kuwait
+1612,LAO.1_1,Attapu,Laos
+1613,LAO.2_1,Bokeo,Laos
+1614,LAO.3_1,Bolikhamxai,Laos
+1615,LAO.4_1,Champasak,Laos
+1616,LAO.5_1,Houaphan,Laos
+1617,LAO.6_1,Khammouan,Laos
+1618,LAO.7_1,Louang Namtha,Laos
+1619,LAO.8_1,Louangphrabang,Laos
+1620,LAO.9_1,Oudômxai,Laos
+1621,LAO.10_1,Phôngsali,Laos
+1622,LAO.11_1,Saravan,Laos
+1623,LAO.12_1,Savannakhét,Laos
+1624,LAO.14_1,Vientiane,Laos
+1625,LAO.13_1,Vientiane [prefecture],Laos
+1626,LAO.15_1,Xaignabouri,Laos
+1627,LAO.16_1,Xaisômboun,Laos
+1628,LAO.17_1,Xékong,Laos
+1629,LAO.18_1,Xiangkhoang,Laos
+1630,LBN.1_1,Akkar,Lebanon
+1631,LBN.2_1,Baalbak - Hermel,Lebanon
+1632,LBN.3_1,Beirut,Lebanon
+1633,LBN.4_1,Bekaa,Lebanon
+1634,LBN.5_1,Mount Lebanon,Lebanon
+1635,LBN.6_1,Nabatiyeh,Lebanon
+1636,LBN.7_1,North,Lebanon
+1637,LBN.8_1,South,Lebanon
+1638,LBR.1_1,Bomi,Liberia
+1639,LBR.2_1,Bong,Liberia
+1640,LBR.3_1,Gbapolu,Liberia
+1641,LBR.5_1,Grand Bassa,Liberia
+1642,LBR.4_1,Grand Cape Mount,Liberia
+1643,LBR.6_1,Grand Gedeh,Liberia
+1644,LBR.7_1,Grand Kru,Liberia
+1645,LBR.8_1,Lofa,Liberia
+1646,LBR.9_1,Margibi,Liberia
+1647,LBR.10_1,Maryland,Liberia
+1648,LBR.11_1,Montserrado,Liberia
+1649,LBR.12_1,Nimba,Liberia
+1650,LBR.14_1,River Gee,Liberia
+1651,LBR.13_1,Rivercess,Liberia
+1652,LBR.15_1,Sinoe,Liberia
+1653,LBY.1_1,Al Butnan,Libya
+1654,LBY.2_1,Al Jabal al Akhdar,Libya
+1655,LBY.3_1,Al Jabal al Gharbi,Libya
+1656,LBY.4_1,Al Jifarah,Libya
+1657,LBY.5_1,Al Jufrah,Libya
+1658,LBY.6_1,Al Kufrah,Libya
+1659,LBY.7_1,Al Marj,Libya
+1660,LBY.8_1,Al Marqab,Libya
+1661,LBY.9_1,Al Wahat,Libya
+1662,LBY.10_1,An Nuqat al Khams,Libya
+1663,LBY.11_1,Az Zawiyah,Libya
+1664,LBY.12_1,Benghazi,Libya
+1665,LBY.13_1,Darnah,Libya
+1666,LBY.14_1,Ghat,Libya
+1667,LBY.15_1,Misratah,Libya
+1668,LBY.16_1,Murzuq,Libya
+1669,LBY.17_1,Nalut,Libya
+1670,LBY.18_1,Sabha,Libya
+1671,LBY.19_1,Surt,Libya
+1672,LBY.20_1,Tripoli,Libya
+1673,LBY.21_1,Wadi al Hayat,Libya
+1674,LBY.22_1,Wadi ash Shati',Libya
+1675,LCA.1_1,Anse-la-Raye,Saint Lucia
+1676,LCA.2_1,Canaries,Saint Lucia
+1677,LCA.3_1,Castries,Saint Lucia
+1678,LCA.4_1,Choiseul,Saint Lucia
+1679,LCA.5_1,Dennery,Saint Lucia
+1680,LCA.6_1,Gros Islet,Saint Lucia
+1681,LCA.7_1,Laborie,Saint Lucia
+1682,LCA.8_1,Micoud,Saint Lucia
+1683,LCA.9_1,Soufrière,Saint Lucia
+1684,LCA.10_1,Vieux Fort,Saint Lucia
+1685,LIE.1_1,Balzers,Liechtenstein
+1686,LIE.2_1,Eschen,Liechtenstein
+1687,LIE.3_1,Gamprin,Liechtenstein
+1688,LIE.4_1,Mauren,Liechtenstein
+1689,LIE.5_1,Planken,Liechtenstein
+1690,LIE.6_1,Ruggell,Liechtenstein
+1691,LIE.7_1,Schaan,Liechtenstein
+1692,LIE.8_1,Schellenberg,Liechtenstein
+1693,LIE.9_1,Triesen,Liechtenstein
+1694,LIE.10_1,Triesenberg,Liechtenstein
+1695,LIE.11_1,Valduz,Liechtenstein
+1696,LKA.1_1,Ampara,Sri Lanka
+1697,LKA.2_1,Anuradhapura,Sri Lanka
+1698,LKA.3_1,Badulla,Sri Lanka
+1699,LKA.4_1,Batticaloa,Sri Lanka
+1700,LKA.5_1,Colombo,Sri Lanka
+1701,LKA.6_1,Galle,Sri Lanka
+1702,LKA.7_1,Gampaha,Sri Lanka
+1703,LKA.8_1,Hambantota,Sri Lanka
+1704,LKA.9_1,Jaffna,Sri Lanka
+1705,LKA.10_1,Kalutara,Sri Lanka
+1706,LKA.11_1,Kandy,Sri Lanka
+1707,LKA.12_1,Kegalle,Sri Lanka
+1708,LKA.13_1,Kilinochchi,Sri Lanka
+1709,LKA.14_1,Kurunegala,Sri Lanka
+1710,LKA.15_1,Mannar,Sri Lanka
+1711,LKA.16_1,Matale,Sri Lanka
+1712,LKA.17_1,Matara,Sri Lanka
+1713,LKA.18_1,Moneragala,Sri Lanka
+1714,LKA.19_1,Mullaitivu,Sri Lanka
+1715,LKA.20_1,Nuwara Eliya,Sri Lanka
+1716,LKA.21_1,Polonnaruwa,Sri Lanka
+1717,LKA.22_1,Puttalam,Sri Lanka
+1718,LKA.23_1,Ratnapura,Sri Lanka
+1719,LKA.24_1,Trincomalee,Sri Lanka
+1720,LKA.25_1,Vavuniya,Sri Lanka
+1721,LSO.1_1,Berea,Lesotho
+1722,LSO.2_1,Butha-Buthe,Lesotho
+1723,LSO.3_1,Leribe,Lesotho
+1724,LSO.4_1,Mafeteng,Lesotho
+1725,LSO.5_1,Maseru,Lesotho
+1726,LSO.6_1,Mohale's Hoek,Lesotho
+1727,LSO.7_1,Mokhotlong,Lesotho
+1728,LSO.8_1,Qacha's Nek,Lesotho
+1729,LSO.9_1,Quthing,Lesotho
+1730,LSO.10_1,Thaba-Tseka,Lesotho
+1731,LTU.1_1,Alytaus,Lithuania
+1732,LTU.2_1,Kauno,Lithuania
+1733,LTU.3_1,Klaipedos,Lithuania
+1734,LTU.4_1,Marijampoles,Lithuania
+1735,LTU.5_1,Panevezio,Lithuania
+1736,LTU.6_1,Šiauliai,Lithuania
+1737,LTU.7_1,Taurages,Lithuania
+1738,LTU.8_1,Telšiai,Lithuania
+1739,LTU.9_1,Utenos,Lithuania
+1740,LTU.10_1,Vilniaus,Lithuania
+1741,LUX.1_1,Diekirch,Luxembourg
+1742,LUX.2_1,Grevenmacher,Luxembourg
+1743,LUX.3_1,Luxembourg,Luxembourg
+1744,LVA.1_1,Kurzeme,Latvia
+1745,LVA.2_1,Latgale,Latvia
+1746,LVA.3_1,Riga,Latvia
+1747,LVA.4_1,Vidzeme,Latvia
+1748,LVA.5_1,Zemgale,Latvia
+1749,MAR.1_1,Chaouia - Ouardigha,Morocco
+1750,MAR.2_1,Doukkala - Abda,Morocco
+1751,MAR.3_1,Fès - Boulemane,Morocco
+1752,MAR.4_1,Gharb - Chrarda - Béni Hssen,Morocco
+1753,MAR.5_1,Grand Casablanca,Morocco
+1754,MAR.6_1,Guelmim - Es-Semara,Morocco
+1755,MAR.7_1,Laâyoune - Boujdour - Sakia El Hamra,Morocco
+1756,MAR.8_1,Marrakech - Tensift - Al Haouz,Morocco
+1757,MAR.9_1,Meknès - Tafilalet,Morocco
+1758,MAR.10_1,Oriental,Morocco
+1759,MAR.11_1,Rabat - Salé - Zemmour - Zaer,Morocco
+1760,MAR.12_1,Souss - Massa - Draâ,Morocco
+1761,MAR.13_1,Tadla - Azilal,Morocco
+1762,MAR.14_1,Tanger - Tétouan,Morocco
+1763,MAR.15_1,Taza - Al Hoceima - Taounate,Morocco
+1764,MDA.1_1,Anenii Noi,Moldova
+1765,MDA.2_1,Bălţi,Moldova
+1766,MDA.3_1,Basarabeasca,Moldova
+1767,MDA.4_1,Bender,Moldova
+1768,MDA.5_1,Briceni,Moldova
+1769,MDA.6_1,Cahul,Moldova
+1770,MDA.7_1,Calarasi,Moldova
+1771,MDA.8_1,Cantemir,Moldova
+1772,MDA.9_1,Causeni,Moldova
+1773,MDA.10_1,Chişinău,Moldova
+1774,MDA.11_1,Cimişlia,Moldova
+1775,MDA.12_1,Criuleni,Moldova
+1776,MDA.13_1,Donduseni,Moldova
+1777,MDA.14_1,Drochia,Moldova
+1778,MDA.15_1,Dubăsari,Moldova
+1779,MDA.16_1,Edineţ,Moldova
+1780,MDA.17_1,Făleşti,Moldova
+1781,MDA.18_1,Floreşti,Moldova
+1782,MDA.19_1,Găgăuzia,Moldova
+1783,MDA.20_1,Glodeni,Moldova
+1784,MDA.21_1,Hîncesti,Moldova
+1785,MDA.22_1,Ialoveni,Moldova
+1786,MDA.23_1,Leova,Moldova
+1787,MDA.24_1,Nisporeni,Moldova
+1788,MDA.25_1,Ocniţa,Moldova
+1789,MDA.26_1,Orhei,Moldova
+1790,MDA.27_1,Rezina,Moldova
+1791,MDA.28_1,Rîşcani,Moldova
+1792,MDA.29_1,Sîngerei,Moldova
+1793,MDA.30_1,Şoldăneşti,Moldova
+1794,MDA.31_1,Soroca,Moldova
+1795,MDA.32_1,Ştefan Voda,Moldova
+1796,MDA.33_1,Străşeni,Moldova
+1797,MDA.34_1,Taraclia,Moldova
+1798,MDA.35_1,Teleneşti,Moldova
+1799,MDA.36_1,Transnistria,Moldova
+1800,MDA.37_1,Ungheni,Moldova
+1801,MDG.1_1,Antananarivo,Madagascar
+1802,MDG.2_1,Antsiranana,Madagascar
+1803,MDG.3_1,Fianarantsoa,Madagascar
+1804,MDG.4_1,Mahajanga,Madagascar
+1805,MDG.5_1,Toamasina,Madagascar
+1806,MDG.6_1,Toliary,Madagascar
+1807,MEX.1_1,Aguascalientes,México
+1808,MEX.3_1,Baja California,México
+1809,MEX.2_1,Baja California Sur,México
+1810,MEX.4_1,Campeche,México
+1811,MEX.5_1,Chiapas,México
+1812,MEX.6_1,Chihuahua,México
+1813,MEX.7_1,Coahuila,México
+1814,MEX.8_1,Colima,México
+1815,MEX.9_1,Distrito Federal,México
+1816,MEX.10_1,Durango,México
+1817,MEX.11_1,Guanajuato,México
+1818,MEX.12_1,Guerrero,México
+1819,MEX.13_1,Hidalgo,México
+1820,MEX.14_1,Jalisco,México
+1821,MEX.15_1,México,México
+1822,MEX.16_1,Michoacán,México
+1823,MEX.17_1,Morelos,México
+1824,MEX.18_1,Nayarit,México
+1825,MEX.19_1,Nuevo León,México
+1826,MEX.20_1,Oaxaca,México
+1827,MEX.21_1,Puebla,México
+1828,MEX.22_1,Querétaro,México
+1829,MEX.23_1,Quintana Roo,México
+1830,MEX.24_1,San Luis Potosí,México
+1831,MEX.25_1,Sinaloa,México
+1832,MEX.26_1,Sonora,México
+1833,MEX.27_1,Tabasco,México
+1834,MEX.28_1,Tamaulipas,México
+1835,MEX.29_1,Tlaxcala,México
+1836,MEX.30_1,Veracruz,México
+1837,MEX.31_1,Yucatán,México
+1838,MEX.32_1,Zacatecas,México
+1839,MHL.1_1,Ailinglaplap,Marshall Islands
+1840,MHL.2_1,Ailuk,Marshall Islands
+1841,MHL.3_1,Arno,Marshall Islands
+1842,MHL.4_1,Aur,Marshall Islands
+1843,MHL.5_1,Ebon,Marshall Islands
+1844,MHL.6_1,Enewetok,Marshall Islands
+1845,MHL.7_1,Jabat,Marshall Islands
+1846,MHL.8_1,Jaluit,Marshall Islands
+1847,MHL.9_1,Kwajalein,Marshall Islands
+1848,MHL.10_1,Lae,Marshall Islands
+1849,MHL.11_1,Lib,Marshall Islands
+1850,MHL.12_1,Likiep,Marshall Islands
+1851,MHL.13_1,Majuro,Marshall Islands
+1852,MHL.14_1,Maloelap,Marshall Islands
+1853,MHL.15_1,Mejit,Marshall Islands
+1854,MHL.16_1,Mili,Marshall Islands
+1855,MHL.17_1,Namorik,Marshall Islands
+1856,MHL.18_1,Namu,Marshall Islands
+1857,MHL.20_1,Ujae,Marshall Islands
+1858,MHL.21_1,Utirik,Marshall Islands
+1859,MHL.22_1,Wotho,Marshall Islands
+1860,MHL.23_1,Wotje,Marshall Islands
+1861,MHL.19_1,Unnamed region (MHL.19_1),Marshall Islands
+1862,MKD.1_1,Aerodrom,North Macedonia
+1863,MKD.2_1,Aracinovo,North Macedonia
+1864,MKD.3_1,Berovo,North Macedonia
+1865,MKD.4_1,Bitola,North Macedonia
+1866,MKD.5_1,Bogdanci,North Macedonia
+1867,MKD.6_1,Bogovinje,North Macedonia
+1868,MKD.7_1,Bosilovo,North Macedonia
+1869,MKD.8_1,Brvenica,North Macedonia
+1870,MKD.9_1,Butel,North Macedonia
+1871,MKD.10_1,Čair,North Macedonia
+1872,MKD.11_1,Čaška,North Macedonia
+1873,MKD.12_1,Centar,North Macedonia
+1874,MKD.13_1,Centar župa,North Macedonia
+1875,MKD.14_1,Češinovo-Obleševo,North Macedonia
+1876,MKD.15_1,Čučer Sandevo,North Macedonia
+1877,MKD.16_1,Debar,North Macedonia
+1878,MKD.17_1,Debarca,North Macedonia
+1879,MKD.18_1,Delčevo,North Macedonia
+1880,MKD.19_1,Demir Hisar,North Macedonia
+1881,MKD.20_1,Demir Kapija,North Macedonia
+1882,MKD.21_1,Dolneni,North Macedonia
+1883,MKD.23_1,Gazi Baba,North Macedonia
+1884,MKD.24_1,Gevgelija,North Macedonia
+1885,MKD.25_1,Gjorče Petrov,North Macedonia
+1886,MKD.26_1,Gostivar,North Macedonia
+1887,MKD.27_1,Gradsko,North Macedonia
+1888,MKD.28_1,Ilinden,North Macedonia
+1889,MKD.29_1,Jegunovtse,North Macedonia
+1890,MKD.30_1,Karbinci,North Macedonia
+1891,MKD.31_1,Karpoš,North Macedonia
+1892,MKD.32_1,Kavadartsi,North Macedonia
+1893,MKD.33_1,Kičevo,North Macedonia
+1894,MKD.34_1,Kisela Voda,North Macedonia
+1895,MKD.35_1,Kočani,North Macedonia
+1896,MKD.36_1,Konče,North Macedonia
+1897,MKD.37_1,Kratovo,North Macedonia
+1898,MKD.38_1,Kriva Palanka,North Macedonia
+1899,MKD.39_1,Krivogaštani,North Macedonia
+1900,MKD.40_1,Kruševo,North Macedonia
+1901,MKD.41_1,Kumanovo,North Macedonia
+1902,MKD.42_1,Lake Ohrid,North Macedonia
+1903,MKD.43_1,Lipkovo,North Macedonia
+1904,MKD.44_1,Lozovo,North Macedonia
+1905,MKD.45_1,Makedonska Kamenica,North Macedonia
+1906,MKD.46_1,Makedonski Brod,North Macedonia
+1907,MKD.47_1,Mavrovo and Rostuša,North Macedonia
+1908,MKD.48_1,Mogila,North Macedonia
+1909,MKD.49_1,Negotino,North Macedonia
+1910,MKD.50_1,Novatsi,North Macedonia
+1911,MKD.51_1,Novo Selo,North Macedonia
+1912,MKD.52_1,Ohrid,North Macedonia
+1913,MKD.54_1,Pehčevo,North Macedonia
+1914,MKD.55_1,Petrovec,North Macedonia
+1915,MKD.56_1,Plasnica,North Macedonia
+1916,MKD.57_1,Prilep,North Macedonia
+1917,MKD.58_1,Probištip,North Macedonia
+1918,MKD.59_1,Radoviš,North Macedonia
+1919,MKD.60_1,Rankovce,North Macedonia
+1920,MKD.61_1,Resen,North Macedonia
+1921,MKD.62_1,Rosoman,North Macedonia
+1922,MKD.63_1,Saraj,North Macedonia
+1923,MKD.64_1,Sopište,North Macedonia
+1924,MKD.65_1,Star Dojran,North Macedonia
+1925,MKD.66_1,Staro Nagoričane,North Macedonia
+1926,MKD.67_1,Štip,North Macedonia
+1927,MKD.68_1,Struga,North Macedonia
+1928,MKD.69_1,Strumitsa,North Macedonia
+1929,MKD.70_1,Studeničani,North Macedonia
+1930,MKD.71_1,Šuto Orizari,North Macedonia
+1931,MKD.72_1,Sveti Nikole,North Macedonia
+1932,MKD.73_1,Tearce,North Macedonia
+1933,MKD.74_1,Tetovo,North Macedonia
+1934,MKD.75_1,Valandovo,North Macedonia
+1935,MKD.76_1,Vasilevo,North Macedonia
+1936,MKD.77_1,Veles,North Macedonia
+1937,MKD.78_1,Vevčani,North Macedonia
+1938,MKD.79_1,Vinitsa,North Macedonia
+1939,MKD.81_1,Vrapčište,North Macedonia
+1940,MKD.83_1,Zelenikovo,North Macedonia
+1941,MKD.84_1,Želino,North Macedonia
+1942,MKD.85_1,Zrnovci,North Macedonia
+1943,MLI.1_1,Bamako,Mali
+1944,MLI.2_1,Gao,Mali
+1945,MLI.3_1,Kayes,Mali
+1946,MLI.4_1,Kidal,Mali
+1947,MLI.5_1,Koulikoro,Mali
+1948,MLI.6_1,Mopti,Mali
+1949,MLI.7_1,Ségou,Mali
+1950,MLI.8_1,Sikasso,Mali
+1951,MLI.9_1,Timbuktu,Mali
+1952,MLT.1_1,Ċentrali,Malta
+1953,MLT.2_1,Għawdex,Malta
+1954,MLT.3_1,Nofsinhar,Malta
+1955,MLT.4_1,Tramuntana,Malta
+1956,MLT.5_1,Xlokk,Malta
+1957,MMR.1_1,Ayeyarwady,Myanmar
+1958,MMR.2_1,Bago,Myanmar
+1959,MMR.3_1,Chin,Myanmar
+1960,MMR.4_1,Kachin,Myanmar
+1961,MMR.5_1,Kayah,Myanmar
+1962,MMR.6_1,Kayin,Myanmar
+1963,MMR.7_1,Magway,Myanmar
+1964,MMR.8_1,Mandalay,Myanmar
+1965,MMR.9_1,Mon,Myanmar
+1966,MMR.10_1,Naypyitaw,Myanmar
+1967,MMR.11_1,Rakhine,Myanmar
+1968,MMR.12_1,Sagaing,Myanmar
+1969,MMR.13_1,Shan,Myanmar
+1970,MMR.14_1,Tanintharyi,Myanmar
+1971,MMR.15_1,Yangon,Myanmar
+1972,MNE.1_1,Andrijevica,Montenegro
+1973,MNE.2_1,Bar,Montenegro
+1974,MNE.3_1,Berane,Montenegro
+1975,MNE.4_1,Bijelo Polje,Montenegro
+1976,MNE.5_1,Budva,Montenegro
+1977,MNE.6_1,Cetinje,Montenegro
+1978,MNE.7_1,Danilovgrad,Montenegro
+1979,MNE.8_1,Herceg Novi,Montenegro
+1980,MNE.9_1,Kolašin,Montenegro
+1981,MNE.10_1,Kotor,Montenegro
+1982,MNE.11_1,Mojkovac,Montenegro
+1983,MNE.12_1,Nikšic,Montenegro
+1984,MNE.13_1,Plav,Montenegro
+1985,MNE.14_1,Pljevlja,Montenegro
+1986,MNE.15_1,Plužine,Montenegro
+1987,MNE.16_1,Podgorica,Montenegro
+1988,MNE.17_1,Rožaje,Montenegro
+1989,MNE.18_1,Šavnik,Montenegro
+1990,MNE.19_1,Tivat,Montenegro
+1991,MNE.20_1,Ulcinj,Montenegro
+1992,MNE.21_1,Žabljak,Montenegro
+1993,MNG.1_1,Arhangay,Mongolia
+1994,MNG.2_1,Bayan-Ölgiy,Mongolia
+1995,MNG.3_1,Bayanhongor,Mongolia
+1996,MNG.4_1,Bulgan,Mongolia
+1997,MNG.5_1,Darhan-Uul,Mongolia
+1998,MNG.6_1,Dornod,Mongolia
+1999,MNG.7_1,Dornogovi,Mongolia
+2000,MNG.8_1,Dundgovi,Mongolia
+2001,MNG.9_1,Dzavhan,Mongolia
+2002,MNG.10_1,Govi-Altay,Mongolia
+2003,MNG.11_1,Govisümber,Mongolia
+2004,MNG.12_1,Hentiy,Mongolia
+2005,MNG.13_1,Hovd,Mongolia
+2006,MNG.14_1,Hövsgöl,Mongolia
+2007,MNG.15_1,Ömnögovi,Mongolia
+2008,MNG.16_1,Orhon,Mongolia
+2009,MNG.17_1,Övörhangay,Mongolia
+2010,MNG.18_1,Selenge,Mongolia
+2011,MNG.19_1,Sühbaatar,Mongolia
+2012,MNG.20_1,Töv,Mongolia
+2013,MNG.21_1,Ulaanbaatar,Mongolia
+2014,MNG.22_1,Uvs,Mongolia
+2015,MNP.1_1,Northern Islands,Northern Mariana Islands
+2016,MNP.2_1,Rota,Northern Mariana Islands
+2017,MNP.3_1,Saipan,Northern Mariana Islands
+2018,MNP.4_1,Tinian,Northern Mariana Islands
+2019,MOZ.1_1,Cabo Delgado,Mozambique
+2020,MOZ.2_1,Gaza,Mozambique
+2021,MOZ.3_1,Inhambane,Mozambique
+2022,MOZ.4_1,Manica,Mozambique
+2023,MOZ.6_1,Maputo,Mozambique
+2024,MOZ.5_1,Maputo City,Mozambique
+2025,MOZ.7_1,Nampula,Mozambique
+2026,MOZ.8_1,Nassa,Mozambique
+2027,MOZ.9_1,Sofala,Mozambique
+2028,MOZ.10_1,Tete,Mozambique
+2029,MOZ.11_1,Zambezia,Mozambique
+2030,MRT.1_1,Adrar,Mauritania
+2031,MRT.2_1,Assaba,Mauritania
+2032,MRT.3_1,Brakna,Mauritania
+2033,MRT.4_1,Dakhlet Nouadhibou,Mauritania
+2034,MRT.5_1,Gorgol,Mauritania
+2035,MRT.6_1,Guidimaka,Mauritania
+2036,MRT.7_1,Hodh ech Chargui,Mauritania
+2037,MRT.8_1,Hodh el Gharbi,Mauritania
+2038,MRT.9_1,Inchiri,Mauritania
+2039,MRT.10_1,Nouakchott,Mauritania
+2040,MRT.11_1,Tagant,Mauritania
+2041,MRT.12_1,Tiris Zemmour,Mauritania
+2042,MRT.13_1,Trarza,Mauritania
+2043,MSR.1_1,Saint Anthon,Montserrat
+2044,MSR.2_1,Saint Georges,Montserrat
+2045,MSR.3_1,Saint Peter,Montserrat
+2046,MTQ.1_1,Fort-de-France,Martinique
+2047,MTQ.2_1,Le Marin,Martinique
+2048,MTQ.3_1,Le Trinité,Martinique
+2049,MTQ.4_1,Saint-Pierre,Martinique
+2050,MUS.1_1,Agalega Islands,Mauritius
+2051,MUS.2_1,Black River,Mauritius
+2052,MUS.3_1,Flacq,Mauritius
+2053,MUS.4_1,Grand Port,Mauritius
+2054,MUS.5_1,Moka,Mauritius
+2055,MUS.6_1,Pamplemousses,Mauritius
+2056,MUS.7_1,Plaines Wilhems,Mauritius
+2057,MUS.8_1,Port Louis,Mauritius
+2058,MUS.9_1,Rivière du Rempart,Mauritius
+2059,MUS.10_1,Rodriguez,Mauritius
+2060,MUS.11_1,Saint Brandon,Mauritius
+2061,MUS.12_1,Savanne,Mauritius
+2062,MWI.1_1,Balaka,Malawi
+2063,MWI.2_1,Blantyre,Malawi
+2064,MWI.3_1,Chikwawa,Malawi
+2065,MWI.4_1,Chiradzulu,Malawi
+2066,MWI.5_1,Chitipa,Malawi
+2067,MWI.6_1,Dedza,Malawi
+2068,MWI.7_1,Dowa,Malawi
+2069,MWI.8_1,Karonga,Malawi
+2070,MWI.9_1,Kasungu,Malawi
+2071,MWI.10_1,Likoma,Malawi
+2072,MWI.11_1,Lilongwe,Malawi
+2073,MWI.12_1,Machinga,Malawi
+2074,MWI.13_1,Mangochi,Malawi
+2075,MWI.14_1,Mchinji,Malawi
+2076,MWI.15_1,Mulanje,Malawi
+2077,MWI.16_1,Mwanza,Malawi
+2078,MWI.17_1,Mzimba,Malawi
+2079,MWI.18_1,Neno,Malawi
+2080,MWI.19_1,Nkhata Bay,Malawi
+2081,MWI.20_1,Nkhotakota,Malawi
+2082,MWI.21_1,Nsanje,Malawi
+2083,MWI.22_1,Ntcheu,Malawi
+2084,MWI.23_1,Ntchisi,Malawi
+2085,MWI.24_1,Phalombe,Malawi
+2086,MWI.25_1,Rumphi,Malawi
+2087,MWI.26_1,Salima,Malawi
+2088,MWI.27_1,Thyolo,Malawi
+2089,MWI.28_1,Zomba,Malawi
+2090,MYS.1_1,Johor,Malaysia
+2091,MYS.2_1,Kedah,Malaysia
+2092,MYS.3_1,Kelantan,Malaysia
+2093,MYS.4_1,Kuala Lumpur,Malaysia
+2094,MYS.5_1,Labuan,Malaysia
+2095,MYS.6_1,Melaka,Malaysia
+2096,MYS.7_1,Negeri Sembilan,Malaysia
+2097,MYS.8_1,Pahang,Malaysia
+2098,MYS.9_1,Perak,Malaysia
+2099,MYS.10_1,Perlis,Malaysia
+2100,MYS.11_1,Pulau Pinang,Malaysia
+2101,MYS.12_1,Putrajaya,Malaysia
+2102,MYS.13_1,Sabah,Malaysia
+2103,MYS.14_1,Sarawak,Malaysia
+2104,MYS.15_1,Selangor,Malaysia
+2105,MYS.16_1,Trengganu,Malaysia
+2106,MYT.1_1,Acoua,Mayotte
+2107,MYT.2_1,Bandraboua,Mayotte
+2108,MYT.3_1,Bandrele,Mayotte
+2109,MYT.4_1,Boueni,Mayotte
+2110,MYT.5_1,Chiconi,Mayotte
+2111,MYT.6_1,Chirongui,Mayotte
+2112,MYT.7_1,Dembeni,Mayotte
+2113,MYT.8_1,Dzaoudzi,Mayotte
+2114,MYT.9_1,Kani-Keli,Mayotte
+2115,MYT.10_1,Koungou,Mayotte
+2116,MYT.11_1,M'tsangamouji,Mayotte
+2117,MYT.12_1,Mamoudzou,Mayotte
+2118,MYT.13_1,Mtsamboro,Mayotte
+2119,MYT.14_1,Ouangani,Mayotte
+2120,MYT.15_1,Pamandzi,Mayotte
+2121,MYT.16_1,Sada,Mayotte
+2122,MYT.17_1,Tsingoni,Mayotte
+2123,NAM.1_1,!Karas,Namibia
+2124,NAM.2_1,Erongo,Namibia
+2125,NAM.3_1,Hardap,Namibia
+2126,NAM.4_1,Kavango,Namibia
+2127,NAM.5_1,Khomas,Namibia
+2128,NAM.6_1,Kunene,Namibia
+2129,NAM.7_1,Ohangwena,Namibia
+2130,NAM.8_1,Omaheke,Namibia
+2131,NAM.9_1,Omusati,Namibia
+2132,NAM.10_1,Oshana,Namibia
+2133,NAM.11_1,Oshikoto,Namibia
+2134,NAM.12_1,Otjozondjupa,Namibia
+2135,NAM.13_1,Zambezi,Namibia
+2136,NCL.1_1,Îles Loyauté,New Caledonia
+2137,NCL.2_1,Nord,New Caledonia
+2138,NCL.3_1,Sud,New Caledonia
+2139,NER.1_1,Agadez,Niger
+2140,NER.2_1,Diffa,Niger
+2141,NER.3_1,Dosso,Niger
+2142,NER.4_1,Maradi,Niger
+2143,NER.5_1,Niamey,Niger
+2144,NER.6_1,Tahoua,Niger
+2145,NER.7_1,Tillabéry,Niger
+2146,NER.8_1,Zinder,Niger
+2147,NGA.1_1,Abia,Nigeria
+2148,NGA.2_1,Adamawa,Nigeria
+2149,NGA.3_1,Akwa Ibom,Nigeria
+2150,NGA.4_1,Anambra,Nigeria
+2151,NGA.5_1,Bauchi,Nigeria
+2152,NGA.6_1,Bayelsa,Nigeria
+2153,NGA.7_1,Benue,Nigeria
+2154,NGA.8_1,Borno,Nigeria
+2155,NGA.9_1,Cross River,Nigeria
+2156,NGA.10_1,Delta,Nigeria
+2157,NGA.11_1,Ebonyi,Nigeria
+2158,NGA.12_1,Edo,Nigeria
+2159,NGA.13_1,Ekiti,Nigeria
+2160,NGA.14_1,Enugu,Nigeria
+2161,NGA.15_1,Federal Capital Territory,Nigeria
+2162,NGA.16_1,Gombe,Nigeria
+2163,NGA.17_1,Imo,Nigeria
+2164,NGA.18_1,Jigawa,Nigeria
+2165,NGA.19_1,Kaduna,Nigeria
+2166,NGA.20_1,Kano,Nigeria
+2167,NGA.21_1,Katsina,Nigeria
+2168,NGA.22_1,Kebbi,Nigeria
+2169,NGA.23_1,Kogi,Nigeria
+2170,NGA.24_1,Kwara,Nigeria
+2171,NGA.25_1,Lagos,Nigeria
+2172,NGA.26_1,Nasarawa,Nigeria
+2173,NGA.27_1,Niger,Nigeria
+2174,NGA.28_1,Ogun,Nigeria
+2175,NGA.29_1,Ondo,Nigeria
+2176,NGA.30_1,Osun,Nigeria
+2177,NGA.31_1,Oyo,Nigeria
+2178,NGA.32_1,Plateau,Nigeria
+2179,NGA.33_1,Rivers,Nigeria
+2180,NGA.34_1,Sokoto,Nigeria
+2181,NGA.35_1,Taraba,Nigeria
+2182,NGA.36_1,Yobe,Nigeria
+2183,NGA.37_1,Zamfara,Nigeria
+2184,NIC.1_1,Atlántico Norte,Nicaragua
+2185,NIC.2_1,Atlántico Sur,Nicaragua
+2186,NIC.3_1,Boaco,Nicaragua
+2187,NIC.4_1,Carazo,Nicaragua
+2188,NIC.5_1,Chinandega,Nicaragua
+2189,NIC.6_1,Chontales,Nicaragua
+2190,NIC.7_1,Estelí,Nicaragua
+2191,NIC.8_1,Granada,Nicaragua
+2192,NIC.9_1,Jinotega,Nicaragua
+2193,NIC.10_1,Lago Nicaragua,Nicaragua
+2194,NIC.11_1,León,Nicaragua
+2195,NIC.12_1,Madriz,Nicaragua
+2196,NIC.13_1,Managua,Nicaragua
+2197,NIC.14_1,Masaya,Nicaragua
+2198,NIC.15_1,Matagalpa,Nicaragua
+2199,NIC.16_1,Nueva Segovia,Nicaragua
+2200,NIC.17_1,Río San Juan,Nicaragua
+2201,NIC.18_1,Rivas,Nicaragua
+2202,NLD.1_1,Drenthe,Netherlands
+2203,NLD.2_1,Flevoland,Netherlands
+2204,NLD.3_1,Fryslân,Netherlands
+2205,NLD.4_1,Gelderland,Netherlands
+2206,NLD.5_1,Groningen,Netherlands
+2207,NLD.6_1,IJsselmeer,Netherlands
+2208,NLD.7_1,Limburg,Netherlands
+2209,NLD.8_1,Noord-Brabant,Netherlands
+2210,NLD.9_1,Noord-Holland,Netherlands
+2211,NLD.10_1,Overijssel,Netherlands
+2212,NLD.11_1,Utrecht,Netherlands
+2213,NLD.12_1,Zeeland,Netherlands
+2214,NLD.13_1,Zeeuwse meren,Netherlands
+2215,NLD.14_1,Unnamed region (NLD.14_1),Netherlands
+2216,NOR.1_1,Akershus,Norway
+2217,NOR.2_1,Ãstfold,Norway
+2218,NOR.3_1,Aust-Agder,Norway
+2219,NOR.4_1,Buskerud,Norway
+2220,NOR.5_1,Finnmark,Norway
+2221,NOR.6_1,Hedmark,Norway
+2222,NOR.7_1,Hordaland,Norway
+2223,NOR.8_1,Møre og Romsdal,Norway
+2224,NOR.9_1,Nord-Trøndelag,Norway
+2225,NOR.10_1,Nordland,Norway
+2226,NOR.11_1,Oppland,Norway
+2227,NOR.12_1,Oslo,Norway
+2228,NOR.13_1,Rogaland,Norway
+2229,NOR.14_1,Sogn og Fjordane,Norway
+2230,NOR.15_1,Sør-Trøndelag,Norway
+2231,NOR.16_1,Telemark,Norway
+2232,NOR.17_1,Troms,Norway
+2233,NOR.18_1,Vest-Agder,Norway
+2234,NOR.19_1,Vestfold,Norway
+2235,NPL.1_1,Central,Nepal
+2236,NPL.2_1,East,Nepal
+2237,NPL.3_1,Far-Western,Nepal
+2238,NPL.4_1,Mid-Western,Nepal
+2239,NPL.5_1,West,Nepal
+2240,NRU.1_1,Aiwo,Nauru
+2241,NRU.2_1,Anabar,Nauru
+2242,NRU.3_1,Anetan,Nauru
+2243,NRU.4_1,Anibare,Nauru
+2244,NRU.5_1,Baiti,Nauru
+2245,NRU.6_1,Boe,Nauru
+2246,NRU.7_1,Buada,Nauru
+2247,NRU.8_1,Denigomodu,Nauru
+2248,NRU.9_1,Ewa,Nauru
+2249,NRU.10_1,Ijuw,Nauru
+2250,NRU.11_1,Meneng,Nauru
+2251,NRU.12_1,Nibok,Nauru
+2252,NRU.13_1,Uaboe,Nauru
+2253,NRU.14_1,Yaren,Nauru
+2254,NZL.1_1,Auckland,New Zealand
+2255,NZL.2_1,Bay of Plenty,New Zealand
+2256,NZL.3_1,Canterbury,New Zealand
+2257,NZL.4_1,Chatham Islands,New Zealand
+2258,NZL.5_1,Gisborne,New Zealand
+2259,NZL.6_1,Hawke's Bay,New Zealand
+2260,NZL.7_1,Manawatu-Wanganui,New Zealand
+2261,NZL.8_1,Marlborough,New Zealand
+2262,NZL.9_1,Nelson,New Zealand
+2263,NZL.10_1,Northern Islands,New Zealand
+2264,NZL.11_1,Northland,New Zealand
+2265,NZL.12_1,Otago,New Zealand
+2266,NZL.13_1,Southern Islands,New Zealand
+2267,NZL.14_1,Southland,New Zealand
+2268,NZL.15_1,Taranaki,New Zealand
+2269,NZL.16_1,Tasman,New Zealand
+2270,NZL.17_1,Waikato,New Zealand
+2271,NZL.18_1,Wellington,New Zealand
+2272,NZL.19_1,West Coast,New Zealand
+2273,OMN.1_1,Ad Dakhliyah,Oman
+2274,OMN.2_1,Al Batinah North,Oman
+2275,OMN.3_1,Al Batinah South,Oman
+2276,OMN.4_1,Al Buraymi,Oman
+2277,OMN.5_1,Al Dhahira,Oman
+2278,OMN.6_1,Al Wusta,Oman
+2279,OMN.7_1,Ash Sharqiyah North,Oman
+2280,OMN.8_1,Ash Sharqiyah South,Oman
+2281,OMN.9_1,Dhofar,Oman
+2282,OMN.10_1,Musandam,Oman
+2283,OMN.11_1,Muscat,Oman
+2284,Z06.1_1,Azad Kashmir (disputed area Z06),Pakistan
+2285,PAK.2_1,Balochistan,Pakistan
+2286,PAK.3_1,Federally Administered Tribal Areas,Pakistan
+2287,Z06.6_1,Gilgit-Baltistan (disputed area Z06),Pakistan
+2288,PAK.4_1,Islamabad,Pakistan
+2289,PAK.5_1,Khyber-Pakhtunkhwa,Pakistan
+2290,PAK.7_1,Punjab,Pakistan
+2291,PAK.8_1,Sindh,Pakistan
+2292,PAN.1_1,Bocas del Toro,Panama
+2293,PAN.2_1,Chiriquí,Panama
+2294,PAN.3_1,Coclé,Panama
+2295,PAN.4_1,Colón,Panama
+2296,PAN.5_1,Darién,Panama
+2297,PAN.6_1,Emberá,Panama
+2298,PAN.7_1,Herrera,Panama
+2299,PAN.8_1,Kuna Yala,Panama
+2300,PAN.9_1,Los Santos,Panama
+2301,PAN.10_1,Ngöbe Buglé,Panama
+2302,PAN.12_1,Panamá,Panama
+2303,PAN.11_1,Panamá Oeste,Panama
+2304,PAN.13_1,Veraguas,Panama
+2305,PER.1_1,Amazonas,Peru
+2306,PER.2_1,Ancash,Peru
+2307,PER.3_1,Apurímac,Peru
+2308,PER.4_1,Arequipa,Peru
+2309,PER.5_1,Ayacucho,Peru
+2310,PER.6_1,Cajamarca,Peru
+2311,PER.7_1,Callao,Peru
+2312,PER.8_1,Cusco,Peru
+2313,PER.9_1,Huancavelica,Peru
+2314,PER.10_1,Huánuco,Peru
+2315,PER.11_1,Ica,Peru
+2316,PER.12_1,Junín,Peru
+2317,PER.13_1,La Libertad,Peru
+2318,PER.14_1,Lambayeque,Peru
+2319,PER.16_1,Lima,Peru
+2320,PER.15_1,Lima Province,Peru
+2321,PER.17_1,Loreto,Peru
+2322,PER.18_1,Madre de Dios,Peru
+2323,PER.19_1,Moquegua,Peru
+2324,PER.20_1,Pasco,Peru
+2325,PER.21_1,Piura,Peru
+2326,PER.22_1,Puno,Peru
+2327,PER.23_1,San Martín,Peru
+2328,PER.24_1,Tacna,Peru
+2329,PER.25_1,Tumbes,Peru
+2330,PER.26_1,Ucayali,Peru
+2331,PHL.1_1,Abra,Philippines
+2332,PHL.2_1,Agusan del Norte,Philippines
+2333,PHL.3_1,Agusan del Sur,Philippines
+2334,PHL.4_1,Aklan,Philippines
+2335,PHL.5_1,Albay,Philippines
+2336,PHL.6_1,Antique,Philippines
+2337,PHL.7_1,Apayao,Philippines
+2338,PHL.8_1,Aurora,Philippines
+2339,PHL.9_1,Basilan,Philippines
+2340,PHL.10_1,Bataan,Philippines
+2341,PHL.11_1,Batanes,Philippines
+2342,PHL.12_1,Batangas,Philippines
+2343,PHL.13_1,Benguet,Philippines
+2344,PHL.14_1,Biliran,Philippines
+2345,PHL.15_1,Bohol,Philippines
+2346,PHL.16_1,Bukidnon,Philippines
+2347,PHL.17_1,Bulacan,Philippines
+2348,PHL.18_1,Cagayan,Philippines
+2349,PHL.19_1,Camarines Norte,Philippines
+2350,PHL.20_1,Camarines Sur,Philippines
+2351,PHL.21_1,Camiguin,Philippines
+2352,PHL.22_1,Capiz,Philippines
+2353,PHL.23_1,Catanduanes,Philippines
+2354,PHL.24_1,Cavite,Philippines
+2355,PHL.25_1,Cebu,Philippines
+2356,PHL.26_1,Compostela Valley,Philippines
+2357,PHL.27_1,Davao del Norte,Philippines
+2358,PHL.28_1,Davao del Sur,Philippines
+2359,PHL.29_1,Davao Oriental,Philippines
+2360,PHL.30_1,Dinagat Islands,Philippines
+2361,PHL.31_1,Eastern Samar,Philippines
+2362,PHL.32_1,Guimaras,Philippines
+2363,PHL.33_1,Ifugao,Philippines
+2364,PHL.34_1,Ilocos Norte,Philippines
+2365,PHL.35_1,Ilocos Sur,Philippines
+2366,PHL.36_1,Iloilo,Philippines
+2367,PHL.37_1,Isabela,Philippines
+2368,PHL.38_1,Kalinga,Philippines
+2369,PHL.39_1,La Union,Philippines
+2370,PHL.40_1,Laguna,Philippines
+2371,PHL.41_1,Lanao del Norte,Philippines
+2372,PHL.42_1,Lanao del Sur,Philippines
+2373,PHL.43_1,Leyte,Philippines
+2374,PHL.44_1,Maguindanao,Philippines
+2375,PHL.45_1,Marinduque,Philippines
+2376,PHL.46_1,Masbate,Philippines
+2377,PHL.47_1,Metropolitan Manila,Philippines
+2378,PHL.48_1,Misamis Occidental,Philippines
+2379,PHL.49_1,Misamis Oriental,Philippines
+2380,PHL.50_1,Mountain Province,Philippines
+2381,PHL.51_1,Negros Occidental,Philippines
+2382,PHL.52_1,Negros Oriental,Philippines
+2383,PHL.53_1,North Cotabato,Philippines
+2384,PHL.54_1,Northern Samar,Philippines
+2385,PHL.55_1,Nueva Ecija,Philippines
+2386,PHL.56_1,Nueva Vizcaya,Philippines
+2387,PHL.57_1,Occidental Mindoro,Philippines
+2388,PHL.58_1,Oriental Mindoro,Philippines
+2389,PHL.59_1,Palawan,Philippines
+2390,PHL.60_1,Pampanga,Philippines
+2391,PHL.61_1,Pangasinan,Philippines
+2392,PHL.62_1,Quezon,Philippines
+2393,PHL.63_1,Quirino,Philippines
+2394,PHL.64_1,Rizal,Philippines
+2395,PHL.65_1,Romblon,Philippines
+2396,PHL.66_1,Samar,Philippines
+2397,PHL.67_1,Sarangani,Philippines
+2398,PHL.68_1,Siquijor,Philippines
+2399,PHL.69_1,Sorsogon,Philippines
+2400,PHL.70_1,South Cotabato,Philippines
+2401,PHL.71_1,Southern Leyte,Philippines
+2402,PHL.72_1,Sultan Kudarat,Philippines
+2403,PHL.73_1,Sulu,Philippines
+2404,PHL.74_1,Surigao del Norte,Philippines
+2405,PHL.75_1,Surigao del Sur,Philippines
+2406,PHL.76_1,Tarlac,Philippines
+2407,PHL.77_1,Tawi-Tawi,Philippines
+2408,PHL.78_1,Zambales,Philippines
+2409,PHL.79_1,Zamboanga del Norte,Philippines
+2410,PHL.80_1,Zamboanga del Sur,Philippines
+2411,PHL.81_1,Zamboanga Sibugay,Philippines
+2412,PLW.1_1,Aimeliik,Palau
+2413,PLW.2_1,Airai,Palau
+2414,PLW.3_1,Angaur,Palau
+2415,PLW.4_1,Hatohobei,Palau
+2416,PLW.5_1,Kayangel,Palau
+2417,PLW.6_1,Koror,Palau
+2418,PLW.7_1,Melekeok,Palau
+2419,PLW.8_1,Ngaraard,Palau
+2420,PLW.9_1,Ngarchelong,Palau
+2421,PLW.10_1,Ngardmau,Palau
+2422,PLW.11_1,Ngatpang,Palau
+2423,PLW.12_1,Ngchesar,Palau
+2424,PLW.13_1,Ngeremlengui,Palau
+2425,PLW.14_1,Ngiwal,Palau
+2426,PLW.15_1,Peleliu,Palau
+2427,PLW.16_1,Sonsorol,Palau
+2428,PNG.1_1,Bougainville,Papua New Guinea
+2429,PNG.2_1,Central,Papua New Guinea
+2430,PNG.3_1,Chimbu,Papua New Guinea
+2431,PNG.4_1,East New Britain,Papua New Guinea
+2432,PNG.5_1,East Sepik,Papua New Guinea
+2433,PNG.6_1,Eastern Highlands,Papua New Guinea
+2434,PNG.7_1,Enga,Papua New Guinea
+2435,PNG.8_1,Gulf,Papua New Guinea
+2436,PNG.9_1,Hela,Papua New Guinea
+2437,PNG.10_1,Jiwaka,Papua New Guinea
+2438,PNG.11_1,Madang,Papua New Guinea
+2439,PNG.12_1,Manus,Papua New Guinea
+2440,PNG.13_1,Milne Bay,Papua New Guinea
+2441,PNG.14_1,Morobe,Papua New Guinea
+2442,PNG.15_1,National Capital District,Papua New Guinea
+2443,PNG.16_1,New Ireland,Papua New Guinea
+2444,PNG.17_1,Oro,Papua New Guinea
+2445,PNG.18_1,Sandaun,Papua New Guinea
+2446,PNG.19_1,Southern Highlands,Papua New Guinea
+2447,PNG.20_1,West New Britain,Papua New Guinea
+2448,PNG.22_1,Western,Papua New Guinea
+2449,PNG.21_1,Western Highlands,Papua New Guinea
+2450,POL.1_1,Dolnośląskie,Poland
+2451,POL.2_1,Kujawsko-Pomorskie,Poland
+2452,POL.3_1,Łódzkie,Poland
+2453,POL.4_1,Lubelskie,Poland
+2454,POL.5_1,Lubuskie,Poland
+2455,POL.6_1,Małopolskie,Poland
+2456,POL.7_1,Mazowieckie,Poland
+2457,POL.8_1,Opolskie,Poland
+2458,POL.9_1,Podkarpackie,Poland
+2459,POL.10_1,Podlaskie,Poland
+2460,POL.11_1,Pomorskie,Poland
+2461,POL.12_1,Śląskie,Poland
+2462,POL.13_1,Świętokrzyskie,Poland
+2463,POL.14_1,Warmińsko-Mazurskie,Poland
+2464,POL.15_1,Wielkopolskie,Poland
+2465,POL.16_1,Zachodniopomorskie,Poland
+2466,PRI.1_1,Adjuntas,Puerto Rico
+2467,PRI.2_1,Aguada,Puerto Rico
+2468,PRI.3_1,Aguadilla,Puerto Rico
+2469,PRI.4_1,Aguas Buenas,Puerto Rico
+2470,PRI.5_1,Aibonito,Puerto Rico
+2471,PRI.6_1,Añasco,Puerto Rico
+2472,PRI.7_1,Arecibo,Puerto Rico
+2473,PRI.8_1,Arroyo,Puerto Rico
+2474,PRI.9_1,Barceloneta,Puerto Rico
+2475,PRI.10_1,Barranquitas,Puerto Rico
+2476,PRI.11_1,Bayamón,Puerto Rico
+2477,PRI.12_1,Cabo Rojo,Puerto Rico
+2478,PRI.13_1,Caguas,Puerto Rico
+2479,PRI.14_1,Camuy,Puerto Rico
+2480,PRI.15_1,Canóvanas,Puerto Rico
+2481,PRI.16_1,Carolina,Puerto Rico
+2482,PRI.17_1,Cataño,Puerto Rico
+2483,PRI.18_1,Cayey,Puerto Rico
+2484,PRI.19_1,Ceiba,Puerto Rico
+2485,PRI.20_1,Ciales,Puerto Rico
+2486,PRI.21_1,Cidra,Puerto Rico
+2487,PRI.22_1,Coamo,Puerto Rico
+2488,PRI.23_1,Comerío,Puerto Rico
+2489,PRI.24_1,Corozal,Puerto Rico
+2490,PRI.25_1,Culebra,Puerto Rico
+2491,PRI.26_1,Dorado,Puerto Rico
+2492,PRI.27_1,Fajardo,Puerto Rico
+2493,PRI.28_1,Florida,Puerto Rico
+2494,PRI.29_1,Guánica,Puerto Rico
+2495,PRI.30_1,Guayama,Puerto Rico
+2496,PRI.31_1,Guayanilla,Puerto Rico
+2497,PRI.32_1,Guaynabo,Puerto Rico
+2498,PRI.33_1,Gurabo,Puerto Rico
+2499,PRI.34_1,Hatillo,Puerto Rico
+2500,PRI.35_1,Hormigueros,Puerto Rico
+2501,PRI.36_1,Humacao,Puerto Rico
+2502,PRI.37_1,Isabela,Puerto Rico
+2503,PRI.38_1,Jayuya,Puerto Rico
+2504,PRI.39_1,Juana Díaz,Puerto Rico
+2505,PRI.40_1,Juncos,Puerto Rico
+2506,PRI.41_1,Lajas,Puerto Rico
+2507,PRI.42_1,Lares,Puerto Rico
+2508,PRI.43_1,Las Marías,Puerto Rico
+2509,PRI.44_1,Las Piedras,Puerto Rico
+2510,PRI.45_1,Loíza,Puerto Rico
+2511,PRI.46_1,Luquillo,Puerto Rico
+2512,PRI.47_1,Manatí,Puerto Rico
+2513,PRI.48_1,Maricao,Puerto Rico
+2514,PRI.49_1,Maunabo,Puerto Rico
+2515,PRI.50_1,Mayagüez,Puerto Rico
+2516,PRI.51_1,Moca,Puerto Rico
+2517,PRI.52_1,Morovis,Puerto Rico
+2518,PRI.53_1,Naguabo,Puerto Rico
+2519,PRI.54_1,Naranjito,Puerto Rico
+2520,PRI.55_1,Orocovis,Puerto Rico
+2521,PRI.56_1,Patillas,Puerto Rico
+2522,PRI.57_1,Peñuelas,Puerto Rico
+2523,PRI.58_1,Ponce,Puerto Rico
+2524,PRI.59_1,Quebradillas,Puerto Rico
+2525,PRI.60_1,Rincón,Puerto Rico
+2526,PRI.61_1,Río Grande,Puerto Rico
+2527,PRI.62_1,Sabana Grande,Puerto Rico
+2528,PRI.63_1,Salinas,Puerto Rico
+2529,PRI.64_1,San Germán,Puerto Rico
+2530,PRI.65_1,San Juan,Puerto Rico
+2531,PRI.66_1,San Lorenzo,Puerto Rico
+2532,PRI.67_1,San Sebastián,Puerto Rico
+2533,PRI.68_1,Santa Isabel,Puerto Rico
+2534,PRI.69_1,Toa Alta,Puerto Rico
+2535,PRI.70_1,Toa Baja,Puerto Rico
+2536,PRI.71_1,Trujillo Alto,Puerto Rico
+2537,PRI.72_1,Utuado,Puerto Rico
+2538,PRI.73_1,Vega Alta,Puerto Rico
+2539,PRI.74_1,Vega Baja,Puerto Rico
+2540,PRI.75_1,Vieques,Puerto Rico
+2541,PRI.76_1,Villalba,Puerto Rico
+2542,PRI.77_1,Yabucoa,Puerto Rico
+2543,PRI.78_1,Yauco,Puerto Rico
+2544,PRK.1_1,Chagang-do,North Korea
+2545,PRK.2_1,Hamgyŏng-bukto,North Korea
+2546,PRK.3_1,Hamgyŏng-namdo,North Korea
+2547,PRK.4_1,Hwanghae-bukto,North Korea
+2548,PRK.5_1,Hwanghae-namdo,North Korea
+2549,PRK.6_1,Kaesŏng,North Korea
+2550,PRK.7_1,Kangwŏn-do,North Korea
+2551,PRK.8_1,Kumgangsan,North Korea
+2552,PRK.9_1,P'yŏngan-bukto,North Korea
+2553,PRK.10_1,P'yŏngan-namdo,North Korea
+2554,PRK.11_1,P'yŏngyang,North Korea
+2555,PRK.12_1,Rasŏn,North Korea
+2556,PRK.13_1,Ryanggang,North Korea
+2557,PRK.14_1,Sinŭiju,North Korea
+2558,PRT.1_1,Aveiro,Portugal
+2559,PRT.2_1,Azores,Portugal
+2560,PRT.3_1,Beja,Portugal
+2561,PRT.4_1,Braga,Portugal
+2562,PRT.5_1,Bragança,Portugal
+2563,PRT.6_1,Castelo Branco,Portugal
+2564,PRT.7_1,Coimbra,Portugal
+2565,PRT.8_1,Évora,Portugal
+2566,PRT.9_1,Faro,Portugal
+2567,PRT.10_1,Guarda,Portugal
+2568,PRT.11_1,Leiria,Portugal
+2569,PRT.12_1,Lisboa,Portugal
+2570,PRT.13_1,Madeira,Portugal
+2571,PRT.14_1,Portalegre,Portugal
+2572,PRT.15_1,Porto,Portugal
+2573,PRT.16_1,Santarém,Portugal
+2574,PRT.17_1,Setúbal,Portugal
+2575,PRT.18_1,Viana do Castelo,Portugal
+2576,PRT.19_1,Vila Real,Portugal
+2577,PRT.20_1,Viseu,Portugal
+2578,PRY.1_1,Alto Paraguay,Paraguay
+2579,PRY.2_1,Alto Paraná,Paraguay
+2580,PRY.3_1,Amambay,Paraguay
+2581,PRY.4_1,Asunción,Paraguay
+2582,PRY.5_1,Boquerón,Paraguay
+2583,PRY.6_1,Caaguazú,Paraguay
+2584,PRY.7_1,Caazapá,Paraguay
+2585,PRY.8_1,Canindeyú,Paraguay
+2586,PRY.9_1,Central,Paraguay
+2587,PRY.10_1,Concepción,Paraguay
+2588,PRY.11_1,Cordillera,Paraguay
+2589,PRY.12_1,Guairá,Paraguay
+2590,PRY.13_1,Itapúa,Paraguay
+2591,PRY.14_1,Misiones,Paraguay
+2592,PRY.15_1,Ñeembucú,Paraguay
+2593,PRY.16_1,Paraguarí,Paraguay
+2594,PRY.17_1,Presidente Hayes,Paraguay
+2595,PRY.18_1,San Pedro,Paraguay
+2596,PSE.1_1,Gaza,Palestine
+2597,PSE.2_1,West Bank,Palestine
+2598,PYF.1_1,Îles Australes,French Polynesia
+2599,PYF.2_1,Îles du Vent,French Polynesia
+2600,PYF.3_1,Îles Marquises,French Polynesia
+2601,PYF.4_1,Îles Sous-le-Vent,French Polynesia
+2602,PYF.5_1,Îles Tuamotu-Gambier,French Polynesia
+2603,QAT.1_1,Ad Dawhah,Qatar
+2604,QAT.2_1,Al Daayen,Qatar
+2605,QAT.3_1,Al Khor,Qatar
+2606,QAT.4_1,Al Wakrah,Qatar
+2607,QAT.5_1,Ar Rayyan,Qatar
+2608,QAT.6_1,Madinat ash Shamal,Qatar
+2609,QAT.7_1,Umm Salal,Qatar
+2610,REU.1_1,Saint-Benoît,Réunion
+2611,REU.2_1,Saint-Denis,Réunion
+2612,REU.3_1,Saint-Paul,Réunion
+2613,REU.4_1,Saint-Pierre,Réunion
+2614,ROU.1_1,Alba,Romania
+2615,ROU.2_1,Arad,Romania
+2616,ROU.3_1,Argeș,Romania
+2617,ROU.4_1,Bacău,Romania
+2618,ROU.5_1,Bihor,Romania
+2619,ROU.6_1,Bistrița-Năsăud,Romania
+2620,ROU.7_1,Botoșani,Romania
+2621,ROU.9_1,Brăila,Romania
+2622,ROU.8_1,Brașov,Romania
+2623,ROU.10_1,Bucharest,Romania
+2624,ROU.11_1,Buzău,Romania
+2625,ROU.12_1,Călărași,Romania
+2626,ROU.13_1,Caraș-Severin,Romania
+2627,ROU.14_1,Cluj,Romania
+2628,ROU.15_1,Constanța,Romania
+2629,ROU.16_1,Covasna,Romania
+2630,ROU.17_1,Dâmbovița,Romania
+2631,ROU.18_1,Dolj,Romania
+2632,ROU.19_1,Galați,Romania
+2633,ROU.20_1,Giurgiu,Romania
+2634,ROU.21_1,Gorj,Romania
+2635,ROU.22_1,Harghita,Romania
+2636,ROU.23_1,Hunedoara,Romania
+2637,ROU.25_1,Ialomița,Romania
+2638,ROU.24_1,Iași,Romania
+2639,ROU.26_1,Ilfov,Romania
+2640,ROU.27_1,Maramureș,Romania
+2641,ROU.28_1,Mehedinți,Romania
+2642,ROU.29_1,Mureș,Romania
+2643,ROU.30_1,Neamț,Romania
+2644,ROU.31_1,Olt,Romania
+2645,ROU.32_1,Prahova,Romania
+2646,ROU.33_1,Sălaj,Romania
+2647,ROU.34_1,Satu Mare,Romania
+2648,ROU.35_1,Sibiu,Romania
+2649,ROU.36_1,Suceava,Romania
+2650,ROU.37_1,Teleorman,Romania
+2651,ROU.38_1,Timiș,Romania
+2652,ROU.39_1,Tulcea,Romania
+2653,ROU.40_1,Vâlcea,Romania
+2654,ROU.41_1,Vaslui,Romania
+2655,ROU.42_1,Vrancea,Romania
+2656,RUS.1_1,Adygey,Russia
+2657,RUS.2_1,Altay,Russia
+2658,RUS.3_1,Amur,Russia
+2659,RUS.4_1,Arkhangel'sk,Russia
+2660,RUS.5_1,Astrakhan',Russia
+2661,RUS.6_1,Bashkortostan,Russia
+2662,RUS.7_1,Belgorod,Russia
+2663,RUS.8_1,Bryansk,Russia
+2664,RUS.9_1,Buryat,Russia
+2665,RUS.10_1,Chechnya,Russia
+2666,RUS.11_1,Chelyabinsk,Russia
+2667,RUS.12_1,Chukot,Russia
+2668,RUS.13_1,Chuvash,Russia
+2669,RUS.14_1,City of St. Petersburg,Russia
+2670,RUS.15_1,Dagestan,Russia
+2671,RUS.16_1,Gorno-Altay,Russia
+2672,RUS.17_1,Ingush,Russia
+2673,RUS.18_1,Irkutsk,Russia
+2674,RUS.19_1,Ivanovo,Russia
+2675,RUS.20_1,Kabardin-Balkar,Russia
+2676,RUS.21_1,Kaliningrad,Russia
+2677,RUS.22_1,Kalmyk,Russia
+2678,RUS.23_1,Kaluga,Russia
+2679,RUS.24_1,Kamchatka,Russia
+2680,RUS.25_1,Karachay-Cherkess,Russia
+2681,RUS.26_1,Karelia,Russia
+2682,RUS.27_1,Kemerovo,Russia
+2683,RUS.28_1,Khabarovsk,Russia
+2684,RUS.29_1,Khakass,Russia
+2685,RUS.30_1,Khanty-Mansiy,Russia
+2686,RUS.31_1,Kirov,Russia
+2687,RUS.32_1,Komi,Russia
+2688,RUS.33_1,Kostroma,Russia
+2689,RUS.34_1,Krasnodar,Russia
+2690,RUS.35_1,Krasnoyarsk,Russia
+2691,RUS.36_1,Kurgan,Russia
+2692,RUS.37_1,Kursk,Russia
+2693,RUS.38_1,Leningrad,Russia
+2694,RUS.39_1,Lipetsk,Russia
+2695,RUS.40_1,Magadan,Russia
+2696,RUS.41_1,Mariy-El,Russia
+2697,RUS.42_1,Mordovia,Russia
+2698,RUS.43_1,Moscow City,Russia
+2699,RUS.44_1,Moskva,Russia
+2700,RUS.45_1,Murmansk,Russia
+2701,RUS.46_1,Nenets,Russia
+2702,RUS.47_1,Nizhegorod,Russia
+2703,RUS.48_1,North Ossetia,Russia
+2704,RUS.49_1,Novgorod,Russia
+2705,RUS.50_1,Novosibirsk,Russia
+2706,RUS.51_1,Omsk,Russia
+2707,RUS.52_1,Orel,Russia
+2708,RUS.53_1,Orenburg,Russia
+2709,RUS.54_1,Penza,Russia
+2710,RUS.55_1,Perm',Russia
+2711,RUS.56_1,Primor'ye,Russia
+2712,RUS.57_1,Pskov,Russia
+2713,RUS.58_1,Rostov,Russia
+2714,RUS.59_1,Ryazan',Russia
+2715,RUS.60_1,Sakha,Russia
+2716,RUS.61_1,Sakhalin,Russia
+2717,RUS.62_1,Samara,Russia
+2718,RUS.63_1,Saratov,Russia
+2719,RUS.64_1,Smolensk,Russia
+2720,RUS.65_1,Stavropol',Russia
+2721,RUS.66_1,Sverdlovsk,Russia
+2722,RUS.67_1,Tambov,Russia
+2723,RUS.68_1,Tatarstan,Russia
+2724,RUS.69_1,Tomsk,Russia
+2725,RUS.70_1,Tula,Russia
+2726,RUS.71_1,Tuva,Russia
+2727,RUS.72_1,Tver',Russia
+2728,RUS.73_1,Tyumen',Russia
+2729,RUS.74_1,Udmurt,Russia
+2730,RUS.75_1,Ul'yanovsk,Russia
+2731,RUS.76_1,Vladimir,Russia
+2732,RUS.77_1,Volgograd,Russia
+2733,RUS.78_1,Vologda,Russia
+2734,RUS.79_1,Voronezh,Russia
+2735,RUS.80_1,Yamal-Nenets,Russia
+2736,RUS.81_1,Yaroslavl',Russia
+2737,RUS.82_1,Yevrey,Russia
+2738,RUS.83_1,Zabaykal'ye,Russia
+2739,RWA.1_1,Amajyaruguru,Rwanda
+2740,RWA.2_1,Amajyepfo,Rwanda
+2741,RWA.3_1,Iburasirazuba,Rwanda
+2742,RWA.4_1,Iburengerazuba,Rwanda
+2743,RWA.5_1,Umujyi wa Kigali,Rwanda
+2744,SAU.1_1,'Asir,Saudi Arabia
+2745,SAU.2_1,Al Bahah,Saudi Arabia
+2746,SAU.3_1,Al Hudud ash Shamaliyah,Saudi Arabia
+2747,SAU.4_1,Al Jawf,Saudi Arabia
+2748,SAU.5_1,Al Madinah,Saudi Arabia
+2749,SAU.6_1,Al Qassim,Saudi Arabia
+2750,SAU.7_1,Ar Riyad,Saudi Arabia
+2751,SAU.8_1,Ash-Sharqīyah,Saudi Arabia
+2752,SAU.9_1,Ḥaʼil,Saudi Arabia
+2753,SAU.10_1,Jizan,Saudi Arabia
+2754,SAU.11_1,Makkah,Saudi Arabia
+2755,SAU.12_1,Najran,Saudi Arabia
+2756,SAU.13_1,Tabuk,Saudi Arabia
+2757,SDN.1_1,Al Jazirah,Sudan
+2758,SDN.2_1,Al Qadarif,Sudan
+2759,SDN.3_1,Blue Nile,Sudan
+2760,SDN.4_1,Central Darfur,Sudan
+2761,SDN.5_1,East Darfur,Sudan
+2762,SDN.6_1,Kassala,Sudan
+2763,SDN.7_1,Khartoum,Sudan
+2764,SDN.8_1,North Darfur,Sudan
+2765,SDN.9_1,North Kurdufan,Sudan
+2766,SDN.10_1,Northern,Sudan
+2767,SDN.11_1,Red Sea,Sudan
+2768,SDN.12_1,River Nile,Sudan
+2769,SDN.13_1,Sennar,Sudan
+2770,SDN.14_1,South Darfur,Sudan
+2771,SDN.15_1,South Kurdufan,Sudan
+2772,SDN.16_1,West Darfur,Sudan
+2773,SDN.17_1,West Kurdufan,Sudan
+2774,SDN.18_1,White Nile,Sudan
+2775,SEN.1_1,Dakar,Senegal
+2776,SEN.2_1,Diourbel,Senegal
+2777,SEN.3_1,Fatick,Senegal
+2778,SEN.4_1,Kaffrine,Senegal
+2779,SEN.5_1,Kaolack,Senegal
+2780,SEN.6_1,Kédougou,Senegal
+2781,SEN.7_1,Kolda,Senegal
+2782,SEN.8_1,Louga,Senegal
+2783,SEN.9_1,Matam,Senegal
+2784,SEN.10_1,Saint-Louis,Senegal
+2785,SEN.11_1,Sédhiou,Senegal
+2786,SEN.12_1,Tambacounda,Senegal
+2787,SEN.13_1,Thiès,Senegal
+2788,SEN.14_1,Ziguinchor,Senegal
+2789,SGP.1_1,Central,Singapore
+2790,SGP.2_1,East,Singapore
+2791,SGP.3_1,North,Singapore
+2792,SGP.4_1,North-East,Singapore
+2793,SGP.5_1,West,Singapore
+2794,SHN.1_1,Ascension,"Saint Helena, Ascension and Tristan da Cunha"
+2795,SHN.2_1,Saint Helena,"Saint Helena, Ascension and Tristan da Cunha"
+2796,SHN.3_1,Tristan da Cunha,"Saint Helena, Ascension and Tristan da Cunha"
+2797,SJM.1_1,Jan Mayen,Svalbard and Jan Mayen
+2798,SJM.2_1,Svalbard,Svalbard and Jan Mayen
+2799,SLB.1_1,Central,Solomon Islands
+2800,SLB.2_1,Choiseul,Solomon Islands
+2801,SLB.3_1,Guadalcanal,Solomon Islands
+2802,SLB.4_1,Honiara,Solomon Islands
+2803,SLB.5_1,Isabel,Solomon Islands
+2804,SLB.6_1,Makira Ulawa,Solomon Islands
+2805,SLB.7_1,Malaita,Solomon Islands
+2806,SLB.8_1,Rennell and Bellona,Solomon Islands
+2807,SLB.9_1,Temotu,Solomon Islands
+2808,SLB.10_1,Western,Solomon Islands
+2809,SLE.1_1,Eastern,Sierra Leone
+2810,SLE.2_1,Northern,Sierra Leone
+2811,SLE.3_1,Southern,Sierra Leone
+2812,SLE.4_1,Western,Sierra Leone
+2813,SLV.1_1,Ahuachapán,El Salvador
+2814,SLV.2_1,Cabañas,El Salvador
+2815,SLV.3_1,Chalatenango,El Salvador
+2816,SLV.4_1,Cuscatlán,El Salvador
+2817,SLV.5_1,La Libertad,El Salvador
+2818,SLV.6_1,La Paz,El Salvador
+2819,SLV.7_1,La Unión,El Salvador
+2820,SLV.8_1,Morazán,El Salvador
+2821,SLV.9_1,San Miguel,El Salvador
+2822,SLV.10_1,San Salvador,El Salvador
+2823,SLV.11_1,San Vicente,El Salvador
+2824,SLV.12_1,Santa Ana,El Salvador
+2825,SLV.13_1,Sonsonate,El Salvador
+2826,SLV.14_1,Usulután,El Salvador
+2827,SMR.1_1,Acquaviva,San Marino
+2828,SMR.2_1,Borgo Maggiore,San Marino
+2829,SMR.3_1,Chiesanuova,San Marino
+2830,SMR.4_1,Domagnano,San Marino
+2831,SMR.5_1,Faetano,San Marino
+2832,SMR.6_1,Fiorentino,San Marino
+2833,SMR.7_1,Montegiardino,San Marino
+2834,SMR.8_1,San Marino,San Marino
+2835,SMR.9_1,Serravalle,San Marino
+2836,SOM.1_1,Awdal,Somalia
+2837,SOM.2_1,Bakool,Somalia
+2838,SOM.3_1,Banaadir,Somalia
+2839,SOM.4_1,Bari,Somalia
+2840,SOM.5_1,Bay,Somalia
+2841,SOM.6_1,Galguduud,Somalia
+2842,SOM.7_1,Gedo,Somalia
+2843,SOM.8_1,Hiiraan,Somalia
+2844,SOM.9_1,Jubbada Dhexe,Somalia
+2845,SOM.10_1,Jubbada Hoose,Somalia
+2846,SOM.11_1,Mudug,Somalia
+2847,SOM.12_1,Nugaal,Somalia
+2848,SOM.13_1,Sanaag,Somalia
+2849,SOM.14_1,Shabeellaha Dhexe,Somalia
+2850,SOM.15_1,Shabeellaha Hoose,Somalia
+2851,SOM.16_1,Sool,Somalia
+2852,SOM.17_1,Togdheer,Somalia
+2853,SOM.18_1,Woqooyi Galbeed,Somalia
+2854,SPM.1_1,Miquelon-Langlade,Saint Pierre and Miquelon
+2855,SPM.2_1,Saint-Pierre,Saint Pierre and Miquelon
+2856,SRB.1_1,Borski,Serbia
+2857,SRB.2_1,Braničevski,Serbia
+2858,SRB.3_1,Grad Beograd,Serbia
+2859,SRB.4_1,Jablanički,Serbia
+2860,SRB.5_1,Južno-Bački,Serbia
+2861,SRB.6_1,Južno-Banatski,Serbia
+2862,SRB.7_1,Kolubarski,Serbia
+2863,SRB.8_1,Mačvanski,Serbia
+2864,SRB.9_1,Moravički,Serbia
+2865,SRB.10_1,Nišavski,Serbia
+2866,SRB.11_1,Pčinjski,Serbia
+2867,SRB.12_1,Pirotski,Serbia
+2868,SRB.13_1,Podunavski,Serbia
+2869,SRB.14_1,Pomoravski,Serbia
+2870,SRB.15_1,Rasinski,Serbia
+2871,SRB.16_1,Raški,Serbia
+2872,SRB.17_1,Severno-Bački,Serbia
+2873,SRB.18_1,Severno-Banatski,Serbia
+2874,SRB.19_1,Srednje-Banatski,Serbia
+2875,SRB.20_1,Sremski,Serbia
+2876,SRB.21_1,Šumadijski,Serbia
+2877,SRB.22_1,Toplički,Serbia
+2878,SRB.23_1,Zaječarski,Serbia
+2879,SRB.24_1,Zapadno-Bački,Serbia
+2880,SRB.25_1,Zlatiborski,Serbia
+2881,SSD.1_1,Central Equatoria,South Sudan
+2882,SSD.2_1,Eastern Equatoria,South Sudan
+2883,SSD.3_1,Jungoli,South Sudan
+2884,SSD.4_1,Lakes,South Sudan
+2885,SSD.5_1,North Bahr-al-Ghazal,South Sudan
+2886,SSD.6_1,Unity,South Sudan
+2887,SSD.7_1,Upper Nile,South Sudan
+2888,SSD.8_1,Warap,South Sudan
+2889,SSD.9_1,West Bahr-al-Ghazal,South Sudan
+2890,SSD.10_1,West Equatoria,South Sudan
+2891,STP.1_1,Príncipe,São Tomé and Príncipe
+2892,STP.2_1,São Tomé,São Tomé and Príncipe
+2893,SUR.1_1,Brokopondo,Suriname
+2894,SUR.2_1,Commewijne,Suriname
+2895,SUR.3_1,Coronie,Suriname
+2896,SUR.4_1,Marowijne,Suriname
+2897,SUR.5_1,Nickerie,Suriname
+2898,SUR.6_1,Para,Suriname
+2899,SUR.7_1,Paramaribo,Suriname
+2900,SUR.8_1,Saramacca,Suriname
+2901,SUR.9_1,Sipaliwini,Suriname
+2902,SUR.10_1,Wanica,Suriname
+2903,SVK.1_1,Banskobystrický,Slovakia
+2904,SVK.2_1,Bratislavský,Slovakia
+2905,SVK.3_1,Košický,Slovakia
+2906,SVK.4_1,Nitriansky,Slovakia
+2907,SVK.5_1,Prešovský,Slovakia
+2908,SVK.6_1,Trenčiansky,Slovakia
+2909,SVK.7_1,Trnavský,Slovakia
+2910,SVK.8_1,Žilinský,Slovakia
+2911,SVN.1_1,Gorenjska,Slovenia
+2912,SVN.2_1,Goriška,Slovenia
+2913,SVN.3_1,Jugovzhodna Slovenija,Slovenia
+2914,SVN.4_1,Koroška,Slovenia
+2915,SVN.5_1,Notranjsko-kraška,Slovenia
+2916,SVN.6_1,Obalno-kraška,Slovenia
+2917,SVN.7_1,Osrednjeslovenska,Slovenia
+2918,SVN.8_1,Podravska,Slovenia
+2919,SVN.9_1,Pomurska,Slovenia
+2920,SVN.10_1,Savinjska,Slovenia
+2921,SVN.11_1,Spodnjeposavska,Slovenia
+2922,SVN.12_1,Zasavska,Slovenia
+2923,SWE.1_1,Blekinge,Sweden
+2924,SWE.2_1,Dalarna,Sweden
+2925,SWE.3_1,Gävleborg,Sweden
+2926,SWE.4_1,Gotland,Sweden
+2927,SWE.5_1,Halland,Sweden
+2928,SWE.6_1,Jämtland,Sweden
+2929,SWE.7_1,Jönköping,Sweden
+2930,SWE.8_1,Kalmar,Sweden
+2931,SWE.9_1,Kronoberg,Sweden
+2932,SWE.10_1,Norrbotten,Sweden
+2933,SWE.11_1,Orebro,Sweden
+2934,SWE.12_1,Östergötland,Sweden
+2935,SWE.13_1,Skåne,Sweden
+2936,SWE.14_1,Södermanland,Sweden
+2937,SWE.15_1,Stockholm,Sweden
+2938,SWE.16_1,Uppsala,Sweden
+2939,SWE.17_1,Värmland,Sweden
+2940,SWE.18_1,Västerbotten,Sweden
+2941,SWE.19_1,Västernorrland,Sweden
+2942,SWE.20_1,Västmanland,Sweden
+2943,SWE.21_1,Västra Götaland,Sweden
+2944,SWZ.1_1,Hhohho,Swaziland
+2945,SWZ.2_1,Lubombo,Swaziland
+2946,SWZ.3_1,Manzini,Swaziland
+2947,SWZ.4_1,Shiselweni,Swaziland
+2948,SYC.1_1,Anse aux Pins,Seychelles
+2949,SYC.2_1,Anse Boileau,Seychelles
+2950,SYC.3_1,Anse Étoile,Seychelles
+2951,SYC.4_1,Anse Royale,Seychelles
+2952,SYC.5_1,Au Cap,Seychelles
+2953,SYC.6_1,Baie Lazare,Seychelles
+2954,SYC.7_1,Baie Sainte Anne,Seychelles
+2955,SYC.8_1,Beau Vallon,Seychelles
+2956,SYC.9_1,Bel Air,Seychelles
+2957,SYC.10_1,Belombre,Seychelles
+2958,SYC.11_1,Cascade,Seychelles
+2959,SYC.12_1,English River,Seychelles
+2960,SYC.13_1,Glacis,Seychelles
+2961,SYC.14_1,Grand' Anse,Seychelles
+2962,SYC.15_1,Grand'Anse Praslin,Seychelles
+2963,SYC.16_1,La Digue and Inner Islands,Seychelles
+2964,SYC.17_1,Les Mamelles,Seychelles
+2965,SYC.18_1,Mont Buxton,Seychelles
+2966,SYC.19_1,Mont Fleuri,Seychelles
+2967,SYC.20_1,Outer Islands,Seychelles
+2968,SYC.21_1,Plaisance,Seychelles
+2969,SYC.22_1,Pointe La Rue,Seychelles
+2970,SYC.23_1,Port Glaud,Seychelles
+2971,SYC.24_1,Roche Caïman,Seychelles
+2972,SYC.25_1,Saint Louis,Seychelles
+2973,SYC.26_1,Takamaka,Seychelles
+2974,SYR.1_1,Al Ḥasakah,Syria
+2975,SYR.2_1,Aleppo,Syria
+2976,SYR.3_1,Ar Raqqah,Syria
+2977,SYR.4_1,As Suwayda',Syria
+2978,SYR.5_1,Damascus,Syria
+2979,SYR.6_1,Dar`a,Syria
+2980,SYR.7_1,Dayr Az Zawr,Syria
+2981,SYR.8_1,Hamah,Syria
+2982,SYR.9_1,Hims,Syria
+2983,SYR.10_1,Idlib,Syria
+2984,SYR.11_1,Lattakia,Syria
+2985,SYR.12_1,Quneitra,Syria
+2986,SYR.13_1,Rif Dimashq,Syria
+2987,SYR.14_1,Tartus,Syria
+2988,TCA.1_1,Grand Turk,Turks and Caicos Islands
+2989,TCA.2_1,Middle Caicos,Turks and Caicos Islands
+2990,TCA.3_1,North Caicos,Turks and Caicos Islands
+2991,TCA.4_1,Providenciales and West Caicos,Turks and Caicos Islands
+2992,TCA.5_1,Salt Cay,Turks and Caicos Islands
+2993,TCA.6_1,South Caicos and East Caicos,Turks and Caicos Islands
+2994,TCD.1_1,Barh el Ghazel,Chad
+2995,TCD.2_1,Batha,Chad
+2996,TCD.3_1,Borkou,Chad
+2997,TCD.4_1,Chari-Baguirmi,Chad
+2998,TCD.5_1,Ennedi Est,Chad
+2999,TCD.6_1,Ennedi Ouest,Chad
+3000,TCD.7_1,Guéra,Chad
+3001,TCD.8_1,Hadjer-Lamis,Chad
+3002,TCD.9_1,Kanem,Chad
+3003,TCD.10_1,Lac,Chad
+3004,TCD.11_1,Logone Occidental,Chad
+3005,TCD.12_1,Logone Oriental,Chad
+3006,TCD.13_1,Mandoul,Chad
+3007,TCD.14_1,Mayo-Kebbi Est,Chad
+3008,TCD.15_1,Mayo-Kebbi Ouest,Chad
+3009,TCD.16_1,Moyen-Chari,Chad
+3010,TCD.17_1,Ouaddaï,Chad
+3011,TCD.18_1,Salamat,Chad
+3012,TCD.19_1,Sila,Chad
+3013,TCD.20_1,Tandjilé,Chad
+3014,TCD.21_1,Tibesti,Chad
+3015,TCD.22_1,Ville de N'Djamena,Chad
+3016,TCD.23_1,Wadi Fira,Chad
+3017,TGO.1_1,Centre,Togo
+3018,TGO.2_1,Kara,Togo
+3019,TGO.3_1,Maritime,Togo
+3020,TGO.4_1,Plateaux,Togo
+3021,TGO.5_1,Savanes,Togo
+3022,THA.1_1,Amnat Charoen,Thailand
+3023,THA.2_1,Ang Thong,Thailand
+3024,THA.3_1,Bangkok Metropolis,Thailand
+3025,THA.4_1,Bueng Kan,Thailand
+3026,THA.5_1,Buri Ram,Thailand
+3027,THA.6_1,Chachoengsao,Thailand
+3028,THA.7_1,Chai Nat,Thailand
+3029,THA.8_1,Chaiyaphum,Thailand
+3030,THA.9_1,Chanthaburi,Thailand
+3031,THA.10_1,Chiang Mai,Thailand
+3032,THA.11_1,Chiang Rai,Thailand
+3033,THA.12_1,Chon Buri,Thailand
+3034,THA.13_1,Chumphon,Thailand
+3035,THA.14_1,Kalasin,Thailand
+3036,THA.15_1,Kamphaeng Phet,Thailand
+3037,THA.16_1,Kanchanaburi,Thailand
+3038,THA.17_1,Khon Kaen,Thailand
+3039,THA.18_1,Krabi,Thailand
+3040,THA.19_1,Lampang,Thailand
+3041,THA.20_1,Lamphun,Thailand
+3042,THA.21_1,Loei,Thailand
+3043,THA.22_1,Lop Buri,Thailand
+3044,THA.23_1,Mae Hong Son,Thailand
+3045,THA.24_1,Maha Sarakham,Thailand
+3046,THA.25_1,Mukdahan,Thailand
+3047,THA.26_1,Nakhon Nayok,Thailand
+3048,THA.27_1,Nakhon Pathom,Thailand
+3049,THA.28_1,Nakhon Phanom,Thailand
+3050,THA.29_1,Nakhon Ratchasima,Thailand
+3051,THA.30_1,Nakhon Sawan,Thailand
+3052,THA.31_1,Nakhon Si Thammarat,Thailand
+3053,THA.32_1,Nan,Thailand
+3054,THA.33_1,Narathiwat,Thailand
+3055,THA.34_1,Nong Bua Lam Phu,Thailand
+3056,THA.35_1,Nong Khai,Thailand
+3057,THA.36_1,Nonthaburi,Thailand
+3058,THA.37_1,Pathum Thani,Thailand
+3059,THA.38_1,Pattani,Thailand
+3060,THA.39_1,Phangnga,Thailand
+3061,THA.40_1,Phatthalung,Thailand
+3062,THA.41_1,Phayao,Thailand
+3063,THA.42_1,Phetchabun,Thailand
+3064,THA.43_1,Phetchaburi,Thailand
+3065,THA.44_1,Phichit,Thailand
+3066,THA.45_1,Phitsanulok,Thailand
+3067,THA.46_1,Phra Nakhon Si Ayutthaya,Thailand
+3068,THA.47_1,Phrae,Thailand
+3069,THA.48_1,Phuket,Thailand
+3070,THA.49_1,Prachin Buri,Thailand
+3071,THA.50_1,Prachuap Khiri Khan,Thailand
+3072,THA.51_1,Ranong,Thailand
+3073,THA.52_1,Ratchaburi,Thailand
+3074,THA.53_1,Rayong,Thailand
+3075,THA.54_1,Roi Et,Thailand
+3076,THA.55_1,Sa Kaeo,Thailand
+3077,THA.56_1,Sakon Nakhon,Thailand
+3078,THA.57_1,Samut Prakan,Thailand
+3079,THA.58_1,Samut Sakhon,Thailand
+3080,THA.59_1,Samut Songkhram,Thailand
+3081,THA.60_1,Saraburi,Thailand
+3082,THA.61_1,Satun,Thailand
+3083,THA.62_1,Si Sa Ket,Thailand
+3084,THA.63_1,Sing Buri,Thailand
+3085,THA.64_1,Songkhla,Thailand
+3086,THA.65_1,Sukhothai,Thailand
+3087,THA.66_1,Suphan Buri,Thailand
+3088,THA.67_1,Surat Thani,Thailand
+3089,THA.68_1,Surin,Thailand
+3090,THA.69_1,Tak,Thailand
+3091,THA.70_1,Trang,Thailand
+3092,THA.71_1,Trat,Thailand
+3093,THA.72_1,Ubon Ratchathani,Thailand
+3094,THA.73_1,Udon Thani,Thailand
+3095,THA.74_1,Uthai Thani,Thailand
+3096,THA.75_1,Uttaradit,Thailand
+3097,THA.76_1,Yala,Thailand
+3098,THA.77_1,Yasothon,Thailand
+3099,TJK.5_1,Districts of Republican Subordination,Tajikistan
+3100,TJK.1_1,Dushanbe,Tajikistan
+3101,TJK.2_1,Gorno-Badakhshan,Tajikistan
+3102,TJK.3_1,Khatlon,Tajikistan
+3103,TJK.4_1,Sughd,Tajikistan
+3104,TKL.1_1,Anafu,Tokelau
+3105,TKL.2_1,Fakaofo,Tokelau
+3106,TKL.3_1,Nukunonu,Tokelau
+3107,TKM.1_1,Ahal,Turkmenistan
+3108,TKM.2_1,Aşgabat,Turkmenistan
+3109,TKM.3_1,Balkan,Turkmenistan
+3110,TKM.6_1,Daşoguz,Turkmenistan
+3111,TKM.4_1,Lebap,Turkmenistan
+3112,TKM.5_1,Mary,Turkmenistan
+3113,TLS.1_1,Aileu,Timor-Leste
+3114,TLS.2_1,Ainaro,Timor-Leste
+3115,TLS.3_1,Ambeno,Timor-Leste
+3116,TLS.4_1,Baucau,Timor-Leste
+3117,TLS.5_1,Bobonaro,Timor-Leste
+3118,TLS.6_1,Covalima,Timor-Leste
+3119,TLS.7_1,Dili,Timor-Leste
+3120,TLS.8_1,Ermera,Timor-Leste
+3121,TLS.9_1,Lautém,Timor-Leste
+3122,TLS.10_1,Liquiçá,Timor-Leste
+3123,TLS.11_1,Manatuto,Timor-Leste
+3124,TLS.12_1,Manufahi,Timor-Leste
+3125,TLS.13_1,Viqueque,Timor-Leste
+3126,TON.1_1,'Eua,Tonga
+3127,TON.2_1,Ha'apai,Tonga
+3128,TON.3_1,Niuas,Tonga
+3129,TON.4_1,Tongatapu,Tonga
+3130,TON.5_1,Vava'u,Tonga
+3131,TTO.1_1,Arima,Trinidad and Tobago
+3132,TTO.2_1,Chaguanas,Trinidad and Tobago
+3133,TTO.3_1,Couva-Tabaquite-Talparo,Trinidad and Tobago
+3134,TTO.4_1,Diego Martin,Trinidad and Tobago
+3135,TTO.5_1,Mayaro/Rio Claro,Trinidad and Tobago
+3136,TTO.6_1,Penal-Debe,Trinidad and Tobago
+3137,TTO.7_1,Point Fortin,Trinidad and Tobago
+3138,TTO.8_1,Port of Spain,Trinidad and Tobago
+3139,TTO.9_1,Princes Town,Trinidad and Tobago
+3140,TTO.10_1,San Fernando,Trinidad and Tobago
+3141,TTO.11_1,San Juan-Laventille,Trinidad and Tobago
+3142,TTO.12_1,Sangre Grande,Trinidad and Tobago
+3143,TTO.13_1,Siparia,Trinidad and Tobago
+3144,TTO.14_1,Tobago,Trinidad and Tobago
+3145,TTO.15_1,Tunapuna/Piarco,Trinidad and Tobago
+3146,TUN.1_1,Ariana,Tunisia
+3147,TUN.2_1,Béja,Tunisia
+3148,TUN.3_1,Ben Arous (Tunis Sud),Tunisia
+3149,TUN.4_1,Bizerte,Tunisia
+3150,TUN.5_1,Gabès,Tunisia
+3151,TUN.6_1,Gafsa,Tunisia
+3152,TUN.7_1,Jendouba,Tunisia
+3153,TUN.8_1,Kairouan,Tunisia
+3154,TUN.9_1,Kassérine,Tunisia
+3155,TUN.10_1,Kebili,Tunisia
+3156,TUN.11_1,Le Kef,Tunisia
+3157,TUN.12_1,Mahdia,Tunisia
+3158,TUN.13_1,Manubah,Tunisia
+3159,TUN.14_1,Médenine,Tunisia
+3160,TUN.15_1,Monastir,Tunisia
+3161,TUN.16_1,Nabeul,Tunisia
+3162,TUN.17_1,Sfax,Tunisia
+3163,TUN.18_1,Sidi Bou Zid,Tunisia
+3164,TUN.19_1,Siliana,Tunisia
+3165,TUN.20_1,Sousse,Tunisia
+3166,TUN.21_1,Tataouine,Tunisia
+3167,TUN.22_1,Tozeur,Tunisia
+3168,TUN.23_1,Tunis,Tunisia
+3169,TUN.24_1,Zaghouan,Tunisia
+3170,TUR.1_1,Adana,Turkey
+3171,TUR.2_1,Adiyaman,Turkey
+3172,TUR.3_1,Afyon,Turkey
+3173,TUR.4_1,Agri,Turkey
+3174,TUR.5_1,Aksaray,Turkey
+3175,TUR.6_1,Amasya,Turkey
+3176,TUR.7_1,Ankara,Turkey
+3177,TUR.8_1,Antalya,Turkey
+3178,TUR.9_1,Ardahan,Turkey
+3179,TUR.10_1,Artvin,Turkey
+3180,TUR.11_1,Aydin,Turkey
+3181,TUR.12_1,Balikesir,Turkey
+3182,TUR.13_1,Bartın,Turkey
+3183,TUR.14_1,Batman,Turkey
+3184,TUR.15_1,Bayburt,Turkey
+3185,TUR.16_1,Bilecik,Turkey
+3186,TUR.17_1,Bingöl,Turkey
+3187,TUR.18_1,Bitlis,Turkey
+3188,TUR.19_1,Bolu,Turkey
+3189,TUR.20_1,Burdur,Turkey
+3190,TUR.21_1,Bursa,Turkey
+3191,TUR.22_1,Çanakkale,Turkey
+3192,TUR.23_1,Çankiri,Turkey
+3193,TUR.24_1,Çorum,Turkey
+3194,TUR.25_1,Denizli,Turkey
+3195,TUR.26_1,Diyarbakir,Turkey
+3196,TUR.27_1,Düzce,Turkey
+3197,TUR.28_1,Edirne,Turkey
+3198,TUR.29_1,Elazığ,Turkey
+3199,TUR.30_1,Erzincan,Turkey
+3200,TUR.31_1,Erzurum,Turkey
+3201,TUR.32_1,Eskisehir,Turkey
+3202,TUR.33_1,Gaziantep,Turkey
+3203,TUR.34_1,Giresun,Turkey
+3204,TUR.35_1,Gümüshane,Turkey
+3205,TUR.36_1,Hakkari,Turkey
+3206,TUR.37_1,Hatay,Turkey
+3207,TUR.38_1,Iğdır,Turkey
+3208,TUR.39_1,Isparta,Turkey
+3209,TUR.40_1,Istanbul,Turkey
+3210,TUR.41_1,Izmir,Turkey
+3211,TUR.42_1,K. Maras,Turkey
+3212,TUR.43_1,Karabük,Turkey
+3213,TUR.44_1,Karaman,Turkey
+3214,TUR.45_1,Kars,Turkey
+3215,TUR.46_1,Kastamonu,Turkey
+3216,TUR.47_1,Kayseri,Turkey
+3217,TUR.48_1,Kilis,Turkey
+3218,TUR.49_1,Kinkkale,Turkey
+3219,TUR.50_1,Kirklareli,Turkey
+3220,TUR.51_1,Kirsehir,Turkey
+3221,TUR.52_1,Kocaeli,Turkey
+3222,TUR.53_1,Konya,Turkey
+3223,TUR.54_1,Kütahya,Turkey
+3224,TUR.55_1,Malatya,Turkey
+3225,TUR.56_1,Manisa,Turkey
+3226,TUR.57_1,Mardin,Turkey
+3227,TUR.58_1,Mersin,Turkey
+3228,TUR.59_1,Mugla,Turkey
+3229,TUR.60_1,Mus,Turkey
+3230,TUR.61_1,Nevsehir,Turkey
+3231,TUR.62_1,Nigde,Turkey
+3232,TUR.63_1,Ordu,Turkey
+3233,TUR.64_1,Osmaniye,Turkey
+3234,TUR.65_1,Rize,Turkey
+3235,TUR.66_1,Sakarya,Turkey
+3236,TUR.67_1,Samsun,Turkey
+3237,TUR.68_1,Sanliurfa,Turkey
+3238,TUR.69_1,Siirt,Turkey
+3239,TUR.70_1,Sinop,Turkey
+3240,TUR.71_1,Sirnak,Turkey
+3241,TUR.72_1,Sivas,Turkey
+3242,TUR.73_1,Tekirdag,Turkey
+3243,TUR.74_1,Tokat,Turkey
+3244,TUR.75_1,Trabzon,Turkey
+3245,TUR.76_1,Tunceli,Turkey
+3246,TUR.77_1,Usak,Turkey
+3247,TUR.78_1,Van,Turkey
+3248,TUR.79_1,Yalova,Turkey
+3249,TUR.80_1,Yozgat,Turkey
+3250,TUR.81_1,Zinguldak,Turkey
+3251,TUV.1_1,Funafuti,Tuvalu
+3252,TUV.2_1,Nanumanga,Tuvalu
+3253,TUV.3_1,Nanumea,Tuvalu
+3254,TUV.4_1,Niulakita,Tuvalu
+3255,TUV.5_1,Niutao,Tuvalu
+3256,TUV.6_1,Nui,Tuvalu
+3257,TUV.7_1,Nukufetau,Tuvalu
+3258,TUV.8_1,Nukulaelae,Tuvalu
+3259,TUV.9_1,Vaitupu,Tuvalu
+3260,TWN.1_1,Fujian,Taiwan
+3261,TWN.2_1,Kaohsiung,Taiwan
+3262,TWN.3_1,New Taipei,Taiwan
+3263,TWN.4_1,Taichung,Taiwan
+3264,TWN.5_1,Tainan,Taiwan
+3265,TWN.6_1,Taipei,Taiwan
+3266,TWN.7_1,Taiwan,Taiwan
+3267,TZA.1_1,Arusha,Tanzania
+3268,TZA.2_1,Dar es Salaam,Tanzania
+3269,TZA.3_1,Dodoma,Tanzania
+3270,TZA.4_1,Geita,Tanzania
+3271,TZA.5_1,Iringa,Tanzania
+3272,TZA.6_1,Kagera,Tanzania
+3273,TZA.18_1,Kaskazini Pemba,Tanzania
+3274,TZA.28_1,Kaskazini Unguja,Tanzania
+3275,TZA.7_1,Katavi,Tanzania
+3276,TZA.8_1,Kigoma,Tanzania
+3277,TZA.9_1,Kilimanjaro,Tanzania
+3278,TZA.19_1,Kusini Pemba,Tanzania
+3279,TZA.29_1,Kusini Unguja,Tanzania
+3280,TZA.10_1,Lindi,Tanzania
+3281,TZA.11_1,Manyara,Tanzania
+3282,TZA.12_1,Mara,Tanzania
+3283,TZA.13_1,Mbeya,Tanzania
+3284,TZA.30_1,Mjini Magharibi,Tanzania
+3285,TZA.14_1,Morogoro,Tanzania
+3286,TZA.15_1,Mtwara,Tanzania
+3287,TZA.16_1,Mwanza,Tanzania
+3288,TZA.17_1,Njombe,Tanzania
+3289,TZA.20_1,Pwani,Tanzania
+3290,TZA.21_1,Rukwa,Tanzania
+3291,TZA.22_1,Ruvuma,Tanzania
+3292,TZA.23_1,Shinyanga,Tanzania
+3293,TZA.24_1,Simiyu,Tanzania
+3294,TZA.25_1,Singida,Tanzania
+3295,TZA.31_1,Songwe,Tanzania
+3296,TZA.26_1,Tabora,Tanzania
+3297,TZA.27_1,Tanga,Tanzania
+3298,UGA.1_1,Adjumani,Uganda
+3299,UGA.2_1,Apac,Uganda
+3300,UGA.3_1,Arua,Uganda
+3301,UGA.4_1,Bugiri,Uganda
+3302,UGA.5_1,Bundibugyo,Uganda
+3303,UGA.6_1,Bushenyi,Uganda
+3304,UGA.7_1,Busia,Uganda
+3305,UGA.8_1,Gulu,Uganda
+3306,UGA.9_1,Hoima,Uganda
+3307,UGA.10_1,Iganga,Uganda
+3308,UGA.11_1,Jinja,Uganda
+3309,UGA.12_1,Kabale,Uganda
+3310,UGA.13_1,Kabarole,Uganda
+3311,UGA.14_1,Kaberamaido,Uganda
+3312,UGA.15_1,Kalangala,Uganda
+3313,UGA.16_1,Kampala,Uganda
+3314,UGA.17_1,Kamuli,Uganda
+3315,UGA.18_1,Kamwenge,Uganda
+3316,UGA.19_1,Kanungu,Uganda
+3317,UGA.20_1,Kapchorwa,Uganda
+3318,UGA.21_1,Kasese,Uganda
+3319,UGA.22_1,Katakwi,Uganda
+3320,UGA.23_1,Kayunga,Uganda
+3321,UGA.24_1,Kibale,Uganda
+3322,UGA.25_1,Kiboga,Uganda
+3323,UGA.26_1,Kisoro,Uganda
+3324,UGA.27_1,Kitgum,Uganda
+3325,UGA.28_1,Kotido,Uganda
+3326,UGA.29_1,Kumi,Uganda
+3327,UGA.30_1,Kyenjojo,Uganda
+3328,UGA.31_1,Lake Albert,Uganda
+3329,UGA.32_1,Lake Victoria,Uganda
+3330,UGA.33_1,Lira,Uganda
+3331,UGA.34_1,Luwero,Uganda
+3332,UGA.35_1,Masaka,Uganda
+3333,UGA.36_1,Masindi,Uganda
+3334,UGA.37_1,Mayuge,Uganda
+3335,UGA.38_1,Mbale,Uganda
+3336,UGA.39_1,Mbarara,Uganda
+3337,UGA.40_1,Moroto,Uganda
+3338,UGA.41_1,Moyo,Uganda
+3339,UGA.42_1,Mpigi,Uganda
+3340,UGA.43_1,Mubende,Uganda
+3341,UGA.44_1,Mukono,Uganda
+3342,UGA.45_1,Nakapiripirit,Uganda
+3343,UGA.46_1,Nakasongola,Uganda
+3344,UGA.47_1,Nebbi,Uganda
+3345,UGA.48_1,Ntungamo,Uganda
+3346,UGA.49_1,Pader,Uganda
+3347,UGA.50_1,Pallisa,Uganda
+3348,UGA.51_1,Rakai,Uganda
+3349,UGA.52_1,Rukungiri,Uganda
+3350,UGA.53_1,Sembabule,Uganda
+3351,UGA.54_1,Sironko,Uganda
+3352,UGA.55_1,Soroti,Uganda
+3353,UGA.56_1,Tororo,Uganda
+3354,UGA.57_1,Wakiso,Uganda
+3355,UGA.58_1,Yumbe,Uganda
+3356,?,Unnamed region (?),Ukraine
+3357,UKR.1_1,Cherkasy,Ukraine
+3358,UKR.2_1,Chernihiv,Ukraine
+3359,UKR.3_1,Chernivtsi,Ukraine
+3360,UKR.4_1,Crimea,Ukraine
+3361,UKR.5_1,Dnipropetrovs'k,Ukraine
+3362,UKR.6_1,Donets'k,Ukraine
+3363,UKR.7_1,Ivano-Frankivs'k,Ukraine
+3364,UKR.8_1,Kharkiv,Ukraine
+3365,UKR.9_1,Kherson,Ukraine
+3366,UKR.10_1,Khmel'nyts'kyy,Ukraine
+3367,UKR.12_1,Kiev,Ukraine
+3368,UKR.11_1,Kiev City,Ukraine
+3369,UKR.13_1,Kirovohrad,Ukraine
+3370,UKR.14_1,L'viv,Ukraine
+3371,UKR.15_1,Luhans'k,Ukraine
+3372,UKR.16_1,Mykolayiv,Ukraine
+3373,UKR.17_1,Odessa,Ukraine
+3374,UKR.18_1,Poltava,Ukraine
+3375,UKR.19_1,Rivne,Ukraine
+3376,UKR.20_1,Sevastopol',Ukraine
+3377,UKR.21_1,Sumy,Ukraine
+3378,UKR.22_1,Ternopil',Ukraine
+3379,UKR.24_1,Vinnytsya,Ukraine
+3380,UKR.25_1,Volyn,Ukraine
+3381,UKR.23_1,Zakarpattia,Ukraine
+3382,UKR.26_1,Zaporizhia,Ukraine
+3383,UKR.27_1,Zhytomyr,Ukraine
+3384,UMI.1_1,Baker,United States Minor Outlying Islands
+3385,UMI.2_1,Howland,United States Minor Outlying Islands
+3386,UMI.3_1,Jarvis island,United States Minor Outlying Islands
+3387,UMI.4_1,Johnston,United States Minor Outlying Islands
+3388,UMI.5_1,Kingman Reef,United States Minor Outlying Islands
+3389,UMI.6_1,Midway,United States Minor Outlying Islands
+3390,UMI.7_1,Navassa,United States Minor Outlying Islands
+3391,UMI.8_1,Palmyra,United States Minor Outlying Islands
+3392,UMI.9_1,Wake,United States Minor Outlying Islands
+3393,URY.1_2,Artigas,Uruguay
+3394,URY.2_2,Canelones,Uruguay
+3395,URY.3_2,Cerro Largo,Uruguay
+3396,URY.4_2,Colonia,Uruguay
+3397,URY.5_2,Durazno,Uruguay
+3398,URY.6_2,Flores,Uruguay
+3399,URY.7_2,Florida,Uruguay
+3400,URY.8_2,Lavalleja,Uruguay
+3401,URY.9_2,Maldonado,Uruguay
+3402,URY.10_2,Montevideo,Uruguay
+3403,URY.11_2,Paysandú,Uruguay
+3404,URY.12_2,Río Negro,Uruguay
+3405,URY.13_2,Rivera,Uruguay
+3406,URY.14_2,Rocha,Uruguay
+3407,URY.15_2,Salto,Uruguay
+3408,URY.16_2,San José,Uruguay
+3409,URY.17_2,Soriano,Uruguay
+3410,URY.18_2,Tacuarembó,Uruguay
+3411,URY.19_2,Treinta y Tres,Uruguay
+3412,USA.1_1,Alabama,United States
+3413,USA.2_1,Alaska,United States
+3414,USA.3_1,Arizona,United States
+3415,USA.4_1,Arkansas,United States
+3416,USA.5_1,California,United States
+3417,USA.6_1,Colorado,United States
+3418,USA.7_1,Connecticut,United States
+3419,USA.8_1,Delaware,United States
+3420,USA.9_1,District of Columbia,United States
+3421,USA.10_1,Florida,United States
+3422,USA.11_1,Georgia,United States
+3423,USA.12_1,Hawaii,United States
+3424,USA.13_1,Idaho,United States
+3425,USA.14_1,Illinois,United States
+3426,USA.15_1,Indiana,United States
+3427,USA.16_1,Iowa,United States
+3428,USA.17_1,Kansas,United States
+3429,USA.18_1,Kentucky,United States
+3430,USA.19_1,Louisiana,United States
+3431,USA.20_1,Maine,United States
+3432,USA.21_1,Maryland,United States
+3433,USA.22_1,Massachusetts,United States
+3434,USA.23_1,Michigan,United States
+3435,USA.24_1,Minnesota,United States
+3436,USA.25_1,Mississippi,United States
+3437,USA.26_1,Missouri,United States
+3438,USA.27_1,Montana,United States
+3439,USA.28_1,Nebraska,United States
+3440,USA.29_1,Nevada,United States
+3441,USA.30_1,New Hampshire,United States
+3442,USA.31_1,New Jersey,United States
+3443,USA.32_1,New Mexico,United States
+3444,USA.33_1,New York,United States
+3445,USA.34_1,North Carolina,United States
+3446,USA.35_1,North Dakota,United States
+3447,USA.36_1,Ohio,United States
+3448,USA.37_1,Oklahoma,United States
+3449,USA.38_1,Oregon,United States
+3450,USA.39_1,Pennsylvania,United States
+3451,USA.40_1,Rhode Island,United States
+3452,USA.41_1,South Carolina,United States
+3453,USA.42_1,South Dakota,United States
+3454,USA.43_1,Tennessee,United States
+3455,USA.44_1,Texas,United States
+3456,USA.45_1,Utah,United States
+3457,USA.46_1,Vermont,United States
+3458,USA.47_1,Virginia,United States
+3459,USA.48_1,Washington,United States
+3460,USA.49_1,West Virginia,United States
+3461,USA.50_1,Wisconsin,United States
+3462,USA.51_1,Wyoming,United States
+3463,UZB.1_1,Andijon,Uzbekistan
+3464,UZB.2_1,Buxoro,Uzbekistan
+3465,UZB.3_1,Farg'ona,Uzbekistan
+3466,UZB.4_1,Jizzax,Uzbekistan
+3467,UZB.8_1,Namangan,Uzbekistan
+3468,UZB.9_1,Navoiy,Uzbekistan
+3469,UZB.5_1,Qaraqalpaqstan,Uzbekistan
+3470,UZB.6_1,Qashqadaryo,Uzbekistan
+3471,UZB.10_1,Samarqand',Uzbekistan
+3472,UZB.11_1,Sirdaryo,Uzbekistan
+3473,UZB.12_1,Surxondaryo,Uzbekistan
+3474,UZB.14_1,Toshkent,Uzbekistan
+3475,UZB.13_1,Toshkent Shahri,Uzbekistan
+3476,UZB.7_1,Xorazm,Uzbekistan
+3477,VCT.1_1,Charlotte,Saint Vincent and the Grenadines
+3478,VCT.2_1,Grenadines,Saint Vincent and the Grenadines
+3479,VCT.3_1,Saint Andrew,Saint Vincent and the Grenadines
+3480,VCT.4_1,Saint David,Saint Vincent and the Grenadines
+3481,VCT.5_1,Saint George,Saint Vincent and the Grenadines
+3482,VCT.6_1,Saint Patrick,Saint Vincent and the Grenadines
+3483,VEN.1_1,Amazonas,Venezuela
+3484,VEN.2_1,Anzoátegui,Venezuela
+3485,VEN.3_1,Apure,Venezuela
+3486,VEN.4_1,Aragua,Venezuela
+3487,VEN.5_1,Barinas,Venezuela
+3488,VEN.6_1,Bolívar,Venezuela
+3489,VEN.7_1,Carabobo,Venezuela
+3490,VEN.8_1,Cojedes,Venezuela
+3491,VEN.9_1,Delta Amacuro,Venezuela
+3492,VEN.10_1,Dependencias Federales,Venezuela
+3493,VEN.11_1,Distrito Capital,Venezuela
+3494,VEN.12_1,Falcón,Venezuela
+3495,VEN.13_1,Guárico,Venezuela
+3496,VEN.14_1,Lara,Venezuela
+3497,VEN.15_1,Mérida,Venezuela
+3498,VEN.16_1,Miranda,Venezuela
+3499,VEN.17_1,Monagas,Venezuela
+3500,VEN.18_1,Nueva Esparta,Venezuela
+3501,VEN.19_1,Portuguesa,Venezuela
+3502,VEN.20_1,Sucre,Venezuela
+3503,VEN.21_1,Táchira,Venezuela
+3504,VEN.22_1,Trujillo,Venezuela
+3505,VEN.23_1,Vargas,Venezuela
+3506,VEN.24_1,Yaracuy,Venezuela
+3507,VEN.25_1,Zulia,Venezuela
+3508,VGB.1_1,Anegada,British Virgin Islands
+3509,VGB.2_1,Jost Van Dyke,British Virgin Islands
+3510,VGB.3_1,Other Islands,British Virgin Islands
+3511,VGB.4_1,Tortola,British Virgin Islands
+3512,VGB.5_1,Virgin Gorda,British Virgin Islands
+3513,VIR.1_1,Saint Croix,"Virgin Islands, U.S."
+3514,VIR.2_1,Saint John,"Virgin Islands, U.S."
+3515,VIR.3_1,Saint Thomas,"Virgin Islands, U.S."
+3516,VNM.1_1,An Giang,Vietnam
+3517,VNM.7_1,Bà Rịa - Vũng Tàu,Vietnam
+3518,VNM.3_1,Bắc Giang,Vietnam
+3519,VNM.4_1,Bắc Kạn,Vietnam
+3520,VNM.2_1,Bạc Liêu,Vietnam
+3521,VNM.5_1,Bắc Ninh,Vietnam
+3522,VNM.6_1,Bến Tre,Vietnam
+3523,VNM.8_1,Bình Định,Vietnam
+3524,VNM.9_1,Bình Dương,Vietnam
+3525,VNM.10_1,Bình Phước,Vietnam
+3526,VNM.11_1,Bình Thuận,Vietnam
+3527,VNM.13_1,Cà Mau,Vietnam
+3528,VNM.12_1,Cần Thơ,Vietnam
+3529,VNM.14_1,Cao Bằng,Vietnam
+3530,VNM.19_1,Đà Nẵng,Vietnam
+3531,VNM.15_1,Đắk Lắk,Vietnam
+3532,VNM.16_1,Đắk Nông,Vietnam
+3533,VNM.20_1,Điện Biên,Vietnam
+3534,VNM.17_1,Đồng Nai,Vietnam
+3535,VNM.18_1,Đồng Tháp,Vietnam
+3536,VNM.21_1,Gia Lai,Vietnam
+3537,VNM.26_1,Hà Giang,Vietnam
+3538,VNM.28_1,Hà Nam,Vietnam
+3539,VNM.27_1,Hà Nội,Vietnam
+3540,VNM.29_1,Hà Tĩnh,Vietnam
+3541,VNM.22_1,Hải Dương,Vietnam
+3542,VNM.23_1,Hải Phòng,Vietnam
+3543,VNM.24_1,Hậu Giang,Vietnam
+3544,VNM.25_1,Hồ Chí Minh,Vietnam
+3545,VNM.30_1,Hoà Bình,Vietnam
+3546,VNM.31_1,Hưng Yên,Vietnam
+3547,VNM.32_1,Khánh Hòa,Vietnam
+3548,VNM.33_1,Kiên Giang,Vietnam
+3549,VNM.34_1,Kon Tum,Vietnam
+3550,VNM.36_1,Lai Châu,Vietnam
+3551,VNM.37_1,Lâm Đồng,Vietnam
+3552,VNM.35_1,Lạng Sơn,Vietnam
+3553,VNM.38_1,Lào Cai,Vietnam
+3554,VNM.39_1,Long An,Vietnam
+3555,VNM.40_1,Nam Định,Vietnam
+3556,VNM.41_1,Nghệ An,Vietnam
+3557,VNM.42_1,Ninh Bình,Vietnam
+3558,VNM.43_1,Ninh Thuận,Vietnam
+3559,VNM.44_1,Phú Thọ,Vietnam
+3560,VNM.45_1,Phú Yên,Vietnam
+3561,VNM.46_1,Quảng Bình,Vietnam
+3562,VNM.47_1,Quảng Nam,Vietnam
+3563,VNM.48_1,Quảng Ngãi,Vietnam
+3564,VNM.49_1,Quảng Ninh,Vietnam
+3565,VNM.50_1,Quảng Trị,Vietnam
+3566,VNM.51_1,Sóc Trăng,Vietnam
+3567,VNM.52_1,Sơn La,Vietnam
+3568,VNM.53_1,Tây Ninh,Vietnam
+3569,VNM.55_1,Thái Bình,Vietnam
+3570,VNM.56_1,Thái Nguyên,Vietnam
+3571,VNM.57_1,Thanh Hóa,Vietnam
+3572,VNM.54_1,Thừa Thiên Huế,Vietnam
+3573,VNM.58_1,Tiền Giang,Vietnam
+3574,VNM.59_1,Trà Vinh,Vietnam
+3575,VNM.60_1,Tuyên Quang,Vietnam
+3576,VNM.61_1,Vĩnh Long,Vietnam
+3577,VNM.62_1,Vĩnh Phúc,Vietnam
+3578,VNM.63_1,Yên Bái,Vietnam
+3579,VUT.1_1,Malampa,Vanuatu
+3580,VUT.2_1,Penama,Vanuatu
+3581,VUT.3_1,Sanma,Vanuatu
+3582,VUT.4_1,Shefa,Vanuatu
+3583,VUT.5_1,Tafea,Vanuatu
+3584,VUT.6_1,Torba,Vanuatu
+3585,WLF.1_1,Alo,Wallis and Futuna
+3586,WLF.2_1,Singave,Wallis and Futuna
+3587,WLF.3_1,Uvéa,Wallis and Futuna
+3588,WSM.1_1,A'ana,Samoa
+3589,WSM.2_1,Aiga-i-le-Tai,Samoa
+3590,WSM.3_1,Atua,Samoa
+3591,WSM.4_1,Fa'asaleleaga,Samoa
+3592,WSM.5_1,Gaga'emauga,Samoa
+3593,WSM.6_1,Gagaifomauga,Samoa
+3594,WSM.7_1,Palauli,Samoa
+3595,WSM.8_1,Satupa'itea,Samoa
+3596,WSM.9_1,Tuamasaga,Samoa
+3597,WSM.10_1,Va'a-o-Fonoti,Samoa
+3598,WSM.11_1,Vaisigano,Samoa
+3599,XAD.1_1,Akrotiri,Akrotiri and Dhekelia
+3600,XAD.2_1,Dhekelia,Akrotiri and Dhekelia
+3601,XKO.1_1,Đakovica,Kosovo
+3602,XKO.2_1,Gnjilane,Kosovo
+3603,XKO.3_1,Kosovska Mitrovica,Kosovo
+3604,XKO.4_1,Pećki,Kosovo
+3605,XKO.5_1,Pristina,Kosovo
+3606,XKO.6_1,Prizren,Kosovo
+3607,XKO.7_1,Uroševac,Kosovo
+3608,YEM.1_1,`Adan,Yemen
+3609,YEM.2_1,Abyan,Yemen
+3610,YEM.3_1,Al Bayda',Yemen
+3611,YEM.4_1,Al Dali',Yemen
+3612,YEM.5_1,Al Hudaydah,Yemen
+3613,YEM.6_1,Al Jawf,Yemen
+3614,YEM.7_1,Al Mahrah,Yemen
+3615,YEM.8_1,Al Mahwit,Yemen
+3616,YEM.9_1,Amanat Al Asimah,Yemen
+3617,YEM.10_1,Amran,Yemen
+3618,YEM.11_1,Dhamar,Yemen
+3619,YEM.12_1,Hadramawt,Yemen
+3620,YEM.13_1,Hajjah,Yemen
+3621,YEM.14_1,Ibb,Yemen
+3622,YEM.15_1,Lahij,Yemen
+3623,YEM.16_1,Ma'rib,Yemen
+3624,YEM.17_1,Raymah,Yemen
+3625,YEM.18_1,Sa`dah,Yemen
+3626,YEM.19_1,San`a',Yemen
+3627,YEM.20_1,Shabwah,Yemen
+3628,YEM.21_1,Ta`izz,Yemen
+3629,ZAF.1_1,Eastern Cape,South Africa
+3630,ZAF.2_1,Free State,South Africa
+3631,ZAF.3_1,Gauteng,South Africa
+3632,ZAF.4_1,KwaZulu-Natal,South Africa
+3633,ZAF.5_1,Limpopo,South Africa
+3634,ZAF.6_1,Mpumalanga,South Africa
+3635,ZAF.7_1,North West,South Africa
+3636,ZAF.8_1,Northern Cape,South Africa
+3637,ZAF.9_1,Western Cape,South Africa
+3638,ZMB.1_1,Central,Zambia
+3639,ZMB.2_1,Copperbelt,Zambia
+3640,ZMB.3_1,Eastern,Zambia
+3641,ZMB.4_1,Luapula,Zambia
+3642,ZMB.5_1,Lusaka,Zambia
+3643,ZMB.6_1,Muchinga,Zambia
+3644,ZMB.7_1,North-Western,Zambia
+3645,ZMB.8_1,Northern,Zambia
+3646,ZMB.9_1,Southern,Zambia
+3647,ZMB.10_1,Western,Zambia
+3648,ZNC.1_1,Gazimağusa,Northern Cyprus
+3649,ZNC.2_1,Girne,Northern Cyprus
+3650,ZNC.3_1,Güzelyurt,Northern Cyprus
+3651,ZNC.4_1,Iskele,Northern Cyprus
+3652,ZNC.5_1,Nicosia,Northern Cyprus
+3653,ZWE.1_1,Bulawayo,Zimbabwe
+3654,ZWE.2_1,Harare,Zimbabwe
+3655,ZWE.3_1,Manicaland,Zimbabwe
+3656,ZWE.4_1,Mashonaland Central,Zimbabwe
+3657,ZWE.5_1,Mashonaland East,Zimbabwe
+3658,ZWE.6_1,Mashonaland West,Zimbabwe
+3659,ZWE.7_1,Masvingo,Zimbabwe
+3660,ZWE.8_1,Matabeleland North,Zimbabwe
+3661,ZWE.9_1,Matabeleland South,Zimbabwe
+3662,ZWE.10_1,Midlands,Zimbabwe
