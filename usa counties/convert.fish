@@ -7,10 +7,10 @@
 # so "counties" has every version of the counties that changed. Each of those says which vintages
 # have it, in its properties:
 #
-# - firstVintage: 2019 for Alaska's Chugach (02063) and Copper River (02066), and 2022 for
-#                 Connecticut's planning regions (09110–09190)
-# - lastVintage:  2018 for Valdez-Cordova (02261), and 2021 for Connecticut's eight counties
-#                 (09001–09015)
+# - since: the first vintage with the county. 2019 for Alaska's Chugach (02063) and Copper River
+#          (02066), and 2022 for Connecticut's planning regions (09110–09190)
+# - until: the last vintage with the county. 2018 for Valdez-Cordova (02261), and 2021 for
+#          Connecticut's eight counties (09001–09015)
 #
 # A county with neither is in every vintage since 2017. The map also has states and nation.
 #
@@ -66,11 +66,11 @@ geo2topo -n pieces=temp/replaced-pieces.ndjson |
     topo2geo replaced=- |
     ndjson-split d.features >temp/replaced.ndjson
 
-# Each change: the first vintage with the new counties, which counties are new (among the 2025
+# Each change: the first vintage with the new counties (since), which counties are new (among the 2025
 # counties), and which ones they replaced (among the replaced counties built above).
 set changes '[
-    {firstVintage: 2019, isNew: (g) => ["02063", "02066"].includes(g.id), isReplaced: (g) => g.id === "02261"},
-    {firstVintage: 2022, isNew: (g) => g.id.startsWith("09"), isReplaced: (g) => g.id.startsWith("09")},
+    {since: 2019, isNew: (g) => ["02063", "02066"].includes(g.id), isReplaced: (g) => g.id === "02261"},
+    {since: 2022, isNew: (g) => g.id.startsWith("09"), isReplaced: (g) => g.id.startsWith("09")},
 ]'
 
 # Simplified before the state and nation outlines are built: -f drops only tiny islands that no
@@ -79,9 +79,9 @@ set changes '[
 geo2topo -n all=temp/all.ndjson replaced=temp/replaced.ndjson |
     toposimplify -p 0.25 -f |
     ndjson-map "
-        ($changes).forEach(({firstVintage, isNew, isReplaced}) => {
-            d.objects.all.geometries.filter(isNew).forEach((g) => g.properties = {firstVintage})
-            d.objects.replaced.geometries.filter(isReplaced).forEach((g) => g.properties = {lastVintage: firstVintage - 1})
+        ($changes).forEach(({since, isNew, isReplaced}) => {
+            d.objects.all.geometries.filter(isNew).forEach((g) => g.properties = {since})
+            d.objects.replaced.geometries.filter(isReplaced).forEach((g) => g.properties = {until: since - 1})
         }),
         d.objects.counties = {type: 'GeometryCollection', geometries: [...d.objects.all.geometries, ...d.objects.replaced.geometries]},
         delete d.objects.replaced,

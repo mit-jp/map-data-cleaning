@@ -15,12 +15,12 @@ Counties change from one Census vintage to the next, and data keeps the ids of i
 | counties | properties |
 |---|---|
 | the 3,214 that haven't changed since 2017 | none |
-| Valdez-Cordova (02261) | `{"lastVintage": 2018}` |
-| Chugach (02063) and Copper River (02066), which it split into | `{"firstVintage": 2019}` |
-| Connecticut's 8 counties (09001–09015) | `{"lastVintage": 2021}` |
-| Connecticut's 9 planning regions (09110–09190), which replaced them | `{"firstVintage": 2022}` |
+| Valdez-Cordova (02261) | `{"until": 2018}` |
+| Chugach (02063) and Copper River (02066), which it split into | `{"since": 2019}` |
+| Connecticut's 8 counties (09001–09015) | `{"until": 2021}` |
+| Connecticut's 9 planning regions (09110–09190), which replaced them | `{"since": 2022}` |
 
-A county without `firstVintage` or `lastVintage` has no limit on that side. climate-risk-map's `geo_id` table has the same two values in `first_vintage` and `last_vintage`. Its frontend works out which vintages the data's ids can be from and draws the counties of the newest one. So data from the 2019–2021 vintages, with Chugach and Copper River but Connecticut's counties, draws too.
+`since` is the first vintage that has the county and `until` the last, both inclusive. A county without one has no limit on that side. climate-risk-map's `geo_id` table has the same two values in its `since` and `until` columns. Its frontend works out which vintages the data's ids can be from and draws the counties of the newest one. So data from the 2019–2021 vintages, with Chugach and Copper River but Connecticut's counties, draws too.
 
 To add a change, add a line to `changes` in `convert.fish` and build the counties it replaced into `temp/replaced.ndjson`.
 
