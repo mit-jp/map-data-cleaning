@@ -1,6 +1,10 @@
 # World ADM1 regions
 
-First-level subdivisions (states, provinces, regions…) of every country: 3,662 regions in 231 countries. The source is a GADM-based `ADM1.geojson` / `ADM1_shape` in WGS84, whose `NAME_1` column was overwritten with each region's `fid`. The `fid` is the region's id everywhere: in the topojson, the `geo_id` table and uploaded data.
+First-level subdivisions (states, provinces, regions…) of every country: 3,662 regions in 231 countries. The source is the `ADM_1` layer of [GADM 4.1](https://gadm.org/download_world.html), exported from QGIS to `ADM1.geojson` and `ADM1_shape/ADM1.shp` in WGS84, with its `NAME_1` column overwritten by each region's `fid`. The `fid` is the region's id everywhere: in the topojson, the `geo_id` table and uploaded data.
+
+## Source data
+
+The source files are 1.4 GB (`ADM1.geojson`) and 700 MB (`ADM1_shape/`), so they aren't committed: `.gitignore` leaves them out. To get them, download GADM 4.1 [as six layers in one GeoPackage](https://geodata.ucdavis.edu/gadm/gadm4.1/gadm_410-levels.zip) (2.7 GB zip), open its `ADM_1` layer in QGIS and export it as GeoJSON and as a shapefile. QGIS keeps each feature's GeoPackage `fid` as a property. GADM's data is free for academic and other non-commercial use; see its [license](https://gadm.org/license.html).
 
 ## Geometry
 
