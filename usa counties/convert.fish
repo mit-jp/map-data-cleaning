@@ -4,14 +4,15 @@
 #
 # Writes usa.json, the US county map, from the Census Bureau's 2025 cartographic boundary files.
 # Counties change from one Census vintage to the next, and data keeps the ids of its own vintage,
-# so the map has each version of the counties that changed:
+# so "counties" has every version of the counties that changed. Each of those says which vintages
+# have it, in its properties:
 #
-# - counties:     every county that hasn't changed since the 2018 vintage
-# - ak2019:       Alaska's Chugach (02063) and Copper River (02066), new in the 2019 vintage
-# - akBefore2019: Valdez-Cordova (02261), which they replaced
-# - ct2022:       Connecticut's planning regions (09110–09190), new in the 2022 vintage
-# - ctBefore2022: Connecticut's eight counties (09001–09015), which they replaced
-# - states, nation
+# - firstVintage: 2019 for Alaska's Chugach (02063) and Copper River (02066), and 2022 for
+#                 Connecticut's planning regions (09110–09190)
+# - lastVintage:  2018 for Valdez-Cordova (02261), and 2021 for Connecticut's eight counties
+#                 (09001–09015)
+#
+# A county with neither is in every vintage since 2017. The map also has states and nation.
 #
 # The replaced counties are built from the 2025 shapes, so both versions share their outlines exactly:
 # Valdez-Cordova is Chugach and Copper River merged, and each earlier Connecticut county is its towns
@@ -65,30 +66,26 @@ geo2topo -n pieces=temp/replaced-pieces.ndjson |
     topo2geo replaced=- |
     ndjson-split d.features >temp/replaced.ndjson
 
-# The counties of each change, named after their state and the first vintage that has them. The
-# counties they replaced go in an object of the same name with "Before" in it (akBefore2019), and
-# the rest of the counties in "counties".
-set changes '{
-    ak2019: (g) => ["02063", "02066"].includes(g.id),
-    ct2022: (g) => g.id.startsWith("09"),
-}'
+# Each change: the first vintage with the new counties, which counties are new (among the 2025
+# counties), and which ones they replaced (among the replaced counties built above).
+set changes '[
+    {firstVintage: 2019, isNew: (g) => ["02063", "02066"].includes(g.id), isReplaced: (g) => g.id === "02261"},
+    {firstVintage: 2022, isNew: (g) => g.id.startsWith("09"), isReplaced: (g) => g.id.startsWith("09")},
+]'
 
 # Simplified before the state and nation outlines are built: -f drops only tiny islands that no
 # other object uses, so it keeps all of them once they're also part of states and nation.
 # -p 0.25 is the threshold of us-atlas's counties-albers-10m, which the previous usa.json came from.
-geo2topo -n all=temp/all.ndjson before=temp/replaced.ndjson |
+geo2topo -n all=temp/all.ndjson replaced=temp/replaced.ndjson |
     toposimplify -p 0.25 -f |
     ndjson-map "
-        ((changes, pick) => (
-            Object.entries(changes).forEach(([name, isNew]) => {
-                d.objects[name] = pick(d.objects.all, isNew)
-                const state = d.objects[name].geometries[0].id.slice(0, 2)
-                d.objects[name.replace(/\\d+/, 'Before\$&')] = pick(d.objects.before, (g) => g.id.startsWith(state))
-            }),
-            d.objects.counties = pick(d.objects.all, (g) => !Object.values(changes).some((isNew) => isNew(g))),
-            delete d.objects.before,
-            d
-        ))($changes, (object, keep) => ({type: 'GeometryCollection', geometries: object.geometries.filter(keep)}))" |
+        ($changes).forEach(({firstVintage, isNew, isReplaced}) => {
+            d.objects.all.geometries.filter(isNew).forEach((g) => g.properties = {firstVintage})
+            d.objects.replaced.geometries.filter(isReplaced).forEach((g) => g.properties = {lastVintage: firstVintage - 1})
+        }),
+        d.objects.counties = {type: 'GeometryCollection', geometries: [...d.objects.all.geometries, ...d.objects.replaced.geometries]},
+        delete d.objects.replaced,
+        d" |
     topomerge states=all -k 'd.id.slice(0, 2)' |
     topomerge nation=states |
     ndjson-map 'delete d.objects.all, d' |

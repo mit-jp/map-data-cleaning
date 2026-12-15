@@ -10,20 +10,19 @@ The script downloads its sources into `source/` (about 12 MB; `.gitignore` leave
 
 ## Counties that change
 
-Counties change from one Census vintage to the next, and data keeps the ids of its own vintage. So `usa.json` has every version of the counties that changed, one object per change, named after the state and the first vintage with the new counties. The counties they replaced are in an object of the same name with `Before` in it:
+Counties change from one Census vintage to the next, and data keeps the ids of its own vintage. So `counties` has every version of the counties that changed, and each of those says which vintages have it, in its `properties`:
 
-| object | what | vintages |
-|---|---|---|
-| `counties` | the 3,214 counties that haven't changed | 2017 (the previous map) to 2025 |
-| `akBefore2019` | Valdez-Cordova (02261) | through 2018 |
-| `ak2019` | Chugach (02063) and Copper River (02066), which Valdez-Cordova split into | from 2019 |
-| `ctBefore2022` | Connecticut's 8 counties (09001–09015) | through 2021 |
-| `ct2022` | Connecticut's 9 planning regions (09110–09190) | from 2022 |
-| `states`, `nation` | as before | |
+| counties | properties |
+|---|---|
+| the 3,214 that haven't changed since 2017 | none |
+| Valdez-Cordova (02261) | `{"lastVintage": 2018}` |
+| Chugach (02063) and Copper River (02066), which it split into | `{"firstVintage": 2019}` |
+| Connecticut's 8 counties (09001–09015) | `{"lastVintage": 2021}` |
+| Connecticut's 9 planning regions (09110–09190), which replaced them | `{"firstVintage": 2022}` |
 
-The frontend finds the versions by these names, and for each state draws the one that the data's ids belong to. So data from the 2019–2021 vintages, with Chugach and Copper River but Connecticut's counties, draws too.
+A county without `firstVintage` or `lastVintage` has no limit on that side. climate-risk-map's `geo_id` table has the same two values in `first_vintage` and `last_vintage`. Its frontend works out which vintages the data's ids can be from and draws the counties of the newest one. So data from the 2019–2021 vintages, with Chugach and Copper River but Connecticut's counties, draws too.
 
-To add a change, add a line to `changes` in `convert.fish` (say `ak2030`) and build the counties it replaced into `temp/replaced.ndjson`. If the state already has a change, the new object holds all of that state's counties that have ever changed, as they are from that vintage on, and there's no new `Before` object: the state's versions are then `akBefore2019`, `ak2019` and `ak2030`.
+To add a change, add a line to `changes` in `convert.fish` and build the counties it replaced into `temp/replaced.ndjson`.
 
 The replaced counties are built from the 2025 shapes: Valdez-Cordova is Chugach and Copper River merged, and each earlier CT county is its towns merged. So both versions use the same lines for Connecticut's state line and for the outline around Valdez-Cordova (its coast and its borders with neighboring Alaska counties), and inside Connecticut they share every stretch where a county line and a planning-region line follow the same town boundary. Only the remaining interior lines differ: 12 lines that only the earlier CT counties use, and the planning-region lines and the Chugach–Copper River line that only the newer counties use. Census town codes didn't change in 2022, so the 2021 town file says which county each 2025 town was in before then. The towns come from the same 500k release as the counties, whose borders they share vertex for vertex. Mixing years doesn't work: the 2021 and 2025 county files were generalized separately, and only 84 counties have the same vertices in both.
 
