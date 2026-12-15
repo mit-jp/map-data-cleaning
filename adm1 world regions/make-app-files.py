@@ -14,7 +14,10 @@ import re
 import sys
 
 regions_csv, country_codes_csv, topojson, repo, timestamp = sys.argv[1:6]
-rows = list(csv.DictReader(open(regions_csv)))
+# GADM gives one region, fid 974, no country and no name: it's a sliver of Shetland, already part
+# of Scotland, that simplification shrinks to a zero-area point. Leave it out, so every region
+# has a country.
+rows = [row for row in csv.DictReader(open(regions_csv)) if row["fid"] != "974"]
 assert len({row["fid"] for row in rows}) == len(rows), "duplicate fids"
 countries = list(csv.DictReader(open(country_codes_csv)))
 id_by_code = {country["code"]: int(country["iso_numeric"]) for country in countries}
@@ -22,7 +25,7 @@ id_by_name = {country["name"]: int(country["iso_numeric"]) for country in countr
 
 
 def country_id(row):
-    """The geo_id of a region's country, or None for the one region with no country.
+    """The geo_id of a region's country.
 
     GADM's disputed areas (Z01-Z09) have no country code, so they're matched on the country
     GADM puts them in, as is the one region whose GID_1 is "?".
@@ -30,15 +33,11 @@ def country_id(row):
     match = re.match(r"[A-Z]{3}", row["gid_1"])  # same as make-country-codes.py
     if match and not row["gid_1"].startswith("Z0"):
         return id_by_code[match.group()]
-    return id_by_name[row["country"]] if row["country"] else None
+    return id_by_name[row["country"]]
 
 
 def sql_string(s):
     return "'" + s.replace("'", "''") + "'"
-
-
-def sql_int(n):
-    return "NULL" if n is None else str(n)
 
 
 with open(f"{repo}/backend/migrations/{timestamp}_add-world-adm1-geography-type.sql", "w") as f:
@@ -66,14 +65,14 @@ with open(f"{repo}/backend/migrations/{timestamp}_add-world-adm1-geography-type.
         "INSERT INTO\n"
         "    geo_id (geography_type, id, name, parent_geography_type, parent_id)\n"
         "SELECT\n    adm1.id,\n    region.id,\n    region.name,\n"
-        "    CASE WHEN region.country IS NULL THEN NULL ELSE country.id END,\n"
+        "    country.id,\n"
         "    region.country\n"
         "FROM\n    geography_type AS adm1,\n    geography_type AS country,\n"
         "    (\n        VALUES\n"
     )
     f.write(
         ",\n".join(
-            f"            ({int(row['fid'])}, {sql_string(row['name'])}, {sql_int(country_id(row))})"
+            f"            ({int(row['fid'])}, {sql_string(row['name'])}, {country_id(row)})"
             for row in rows
         )
     )
@@ -85,8 +84,9 @@ with open(f"{repo}/backend/migrations/{timestamp}_add-world-adm1-geography-type.
 country_by_fid = {int(row["fid"]): country_id(row) for row in rows}
 with open(topojson) as f:
     topology = json.load(f)
-for geometry in topology["objects"]["regions"]["geometries"]:
-    country = country_by_fid[int(geometry["id"])]
-    geometry["properties"] = {} if country is None else {"country": country}
+regions = topology["objects"]["regions"]
+regions["geometries"] = [g for g in regions["geometries"] if int(g["id"]) in country_by_fid]
+for geometry in regions["geometries"]:
+    geometry["properties"] = {"country": country_by_fid[int(geometry["id"])]}
 with open(f"{repo}/frontend/public/adm1-topo.json", "w") as f:
     json.dump(topology, f, separators=(",", ":"))
