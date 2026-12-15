@@ -1,14 +1,19 @@
-"""Write the climate-risk-map migration that adds every ADM1 region to the geo_id table, with
-its country as its parent geography.
+"""Write the climate-risk-map files for the ADM1 regions:
 
-Usage: python3 make-app-files.py regions.csv country-codes.csv path/to/climate-risk-map migration-timestamp
+- the migration that adds every region to the geo_id table, with its country as its parent
+  geography;
+- frontend/public/adm1-topo.json, a copy of adm1-topo.json that gives each region its country's
+  id as the property "country", so the map can zoom to a region's country.
+
+Usage: python3 make-app-files.py regions.csv country-codes.csv adm1-topo.json path/to/climate-risk-map migration-timestamp
 """
 
 import csv
+import json
 import re
 import sys
 
-regions_csv, country_codes_csv, repo, timestamp = sys.argv[1:5]
+regions_csv, country_codes_csv, topojson, repo, timestamp = sys.argv[1:6]
 rows = list(csv.DictReader(open(regions_csv)))
 assert len({row["fid"] for row in rows}) == len(rows), "duplicate fids"
 countries = list(csv.DictReader(open(country_codes_csv)))
@@ -76,3 +81,12 @@ with open(f"{repo}/backend/migrations/{timestamp}_add-world-adm1-geography-type.
         "\n    ) AS region (id, name, country)\n"
         "WHERE\n    adm1.name = 'world-adm1'\n    AND country.name = 'country';\n"
     )
+
+country_by_fid = {int(row["fid"]): country_id(row) for row in rows}
+with open(topojson) as f:
+    topology = json.load(f)
+for geometry in topology["objects"]["regions"]["geometries"]:
+    country = country_by_fid[int(geometry["id"])]
+    geometry["properties"] = {} if country is None else {"country": country}
+with open(f"{repo}/frontend/public/adm1-topo.json", "w") as f:
+    json.dump(topology, f, separators=(",", ":"))
