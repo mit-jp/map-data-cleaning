@@ -7,8 +7,8 @@
 #
 # - counties:     every county that is the same in both vintages
 # - counties2018: Connecticut's eight counties (09001–09015), and Alaska's Valdez-Cordova (02261)
-# - counties2025: Connecticut's planning regions (09110–09190), and Alaska's Chugach (02063) and
-#                 Copper River (02066)
+# - counties2022: Connecticut's planning regions (09110–09190), and Alaska's Chugach (02063) and
+#                 Copper River (02066), named after the first vintage that has them all
 # - states, nation
 #
 # The 2018 counties are built from the 2025 shapes, so both vintages share their outlines exactly:
@@ -45,7 +45,7 @@ shp2json -n --encoding utf-8 source/$counties/$counties.shp |
 
 set changed 'd.id.startsWith("09") || ["02063", "02066"].includes(d.id)'
 ndjson-filter "!($changed)" <temp/all.ndjson >temp/counties.ndjson
-ndjson-filter $changed <temp/all.ndjson >temp/counties-2025.ndjson
+ndjson-filter $changed <temp/all.ndjson >temp/counties-2022.ndjson
 
 # Each Connecticut town's county before 2022, from the 2021 towns. Town codes didn't change in 2022.
 shp2json -n --encoding utf-8 source/$towns2021/$towns2021.shp |
@@ -70,7 +70,7 @@ geo2topo -n pieces=temp/counties-2018-pieces.ndjson |
 geo2topo -n \
     counties=temp/counties.ndjson \
     counties2018=temp/counties-2018.ndjson \
-    counties2025=temp/counties-2025.ndjson \
+    counties2022=temp/counties-2022.ndjson \
     all=temp/all.ndjson |
     topomerge states=all -k 'd.id.slice(0, 2)' |
     topomerge nation=states |
