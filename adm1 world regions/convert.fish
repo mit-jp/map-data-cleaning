@@ -20,7 +20,8 @@ grep '^{ *"type": *"Feature"' $argv[1] |
     node $here/drop-tiny-islands.js 0.5 >temp-map.ndjson
 
 # The source has tens of millions of points, more than the default node heap can hold.
-# -q quantizes the points before building the topology, which merges near-duplicate points.
-# No `toposimplify -f`: it deletes island regions (Tuvalu, the Cook Islands, ...) entirely.
-NODE_OPTIONS=--max-old-space-size=24000 geo2topo -n -q 1e5 regions=temp-map.ndjson |
-    toposimplify -p 1 >adm1-topo.json
+set -x NODE_OPTIONS --max-old-space-size=24000
+# Same as `geo2topo -n regions=temp-map.ndjson | toposimplify -p 1 -f | topoquantize 1e5`, like
+# the other maps, but in one process: piped, geo2topo can't write a topology this big.
+# `-f` drops island regions that are all under 1 px² (Tuvalu, the Cook Islands, ...).
+NODE_PATH=(npm root -g) node $here/topology.cjs regions=temp-map.ndjson 1 1e5 >adm1-topo.json

@@ -2,8 +2,7 @@
 
 - the migration that adds every region to the geo_id table, with its country as its parent
   geography;
-- frontend/public/adm1-topo.json, a copy of adm1-topo.json that gives each region its country's
-  id as the property "country", so the map can zoom to a region's country.
+- frontend/public/adm1-topo.json, a copy of adm1-topo.json without the regions left out below.
 
 Usage: python3 make-app-files.py regions.csv country-codes.csv adm1-topo.json path/to/climate-risk-map migration-timestamp
 """
@@ -81,12 +80,10 @@ with open(f"{repo}/backend/migrations/{timestamp}_add-world-adm1-geography-type.
         "WHERE\n    adm1.name = 'world-adm1'\n    AND country.name = 'country';\n"
     )
 
-country_by_fid = {int(row["fid"]): country_id(row) for row in rows}
+fids = {int(row["fid"]) for row in rows}
 with open(topojson) as f:
     topology = json.load(f)
 regions = topology["objects"]["regions"]
-regions["geometries"] = [g for g in regions["geometries"] if int(g["id"]) in country_by_fid]
-for geometry in regions["geometries"]:
-    geometry["properties"] = {"country": country_by_fid[int(geometry["id"])]}
+regions["geometries"] = [g for g in regions["geometries"] if int(g["id"]) in fids]
 with open(f"{repo}/frontend/public/adm1-topo.json", "w") as f:
     json.dump(topology, f, separators=(",", ":"))

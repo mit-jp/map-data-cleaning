@@ -8,10 +8,11 @@ First-level subdivisions (states, provinces, regions…) of every country: 3,662
 ./convert.fish path/to/ADM1.geojson
 ```
 
-This writes `adm1-topo.json`, about 3 MB, with one object, `regions`. It's projected with `d3.geoNaturalEarth2()` like `../maps/world.json`, and simplified for a 960 px wide world map. Copy it to `climate-risk-map/frontend/public/`.
+This writes `adm1-topo.json`, about 1 MB, with one object, `regions`. It's projected with `d3.geoNaturalEarth2()` like `../maps/world.json`, and simplified for a 960 px wide world map. `make-app-files.py` copies it to climate-risk-map.
 
 - It reads the geojson, not the shapefile: `shp2json` stops after 536 of the 3,662 shapes.
-- It doesn't use `toposimplify -f`, which deletes 108 island regions (Tuvalu, the Cook Islands…) outright. Instead `drop-tiny-islands.js` drops islands under 0.5 px² but always keeps each region's largest polygon.
+- `topology.cjs` does `geo2topo -n | toposimplify -p 1 -f | topoquantize 1e5`, like the other maps, in one process. Piped, `geo2topo` fails with "Invalid string length": the topology is too big to write as one string.
+- `-f` leaves out 220 island regions whose islands are all under 1 px² (Tuvalu, the Cook Islands, the Azores…). They're still in the `geo_id` table, so data for them can be uploaded and downloaded; the map can show them as dots later.
 - `temp-map.ndjson` is about 1.3 GB. Don't commit it.
 
 ## Names
@@ -30,4 +31,4 @@ python3 make-app-files.py regions.csv country-codes.csv adm1-topo.json path/to/c
 
 `make-country-codes.py` gives each country its ISO 3166 numeric code, which is its id in climate-risk-map's `geo_id` table. It reads them from ICU, through the copy of its library that ships with macOS. Kosovo, Northern Cyprus, and Akrotiri and Dhekelia have no ISO numeric code, so they get user-assigned codes from ISO's 900–999 range: 900, 901 and 902.
 
-`make-app-files.py` copies `adm1-topo.json` to climate-risk-map's `frontend/public/`, giving each region its country's id as the property `country` so the map can zoom to a region's country. It also writes the climate-risk-map migration that adds the regions to `geo_id`. Each region's name is stored without its country ("Manitoba"), with the country as its parent geography. The migration also adds the countries that aren't in `geo_id` yet; the ones that are keep their names. Each region's country is the prefix of its `GID_1`. GADM's disputed areas (`Z01`–`Z09`) and the region with `GID_1` "?" take the country GADM lists them under. `make-app-files.py` leaves out fid 974, which has no country: it's a sliver of Shetland, already part of Scotland, that simplification shrinks to a zero-area point.
+`make-app-files.py` copies `adm1-topo.json` to climate-risk-map's `frontend/public/`. It also writes the climate-risk-map migration that adds the regions to `geo_id`. Each region's name is stored without its country ("Manitoba"), with the country as its parent geography. The migration also adds the countries that aren't in `geo_id` yet; the ones that are keep their names. Each region's country is the prefix of its `GID_1`. GADM's disputed areas (`Z01`–`Z09`) and the region with `GID_1` "?" take the country GADM lists them under. `make-app-files.py` leaves out fid 974, which has no country: it's a sliver of Shetland, already part of Scotland, that simplification shrinks to a zero-area point.

@@ -2,9 +2,7 @@
 
 // Reads projected newline-delimited GeoJSON features on stdin and drops polygons smaller than
 // MIN_AREA square pixels, except each feature's largest polygon. Tiny islands are invisible at the
-// map's scale but each one costs several points in the topojson. Unlike `toposimplify -f`, this
-// never removes a region entirely: island regions (Tuvalu, the Cook Islands, ...) keep their
-// largest island so they can still show data.
+// map's scale, and dropping them first leaves fewer points for building the topology.
 
 import { createInterface } from 'readline'
 
