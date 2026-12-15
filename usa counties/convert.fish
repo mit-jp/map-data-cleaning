@@ -43,10 +43,6 @@ shp2json -n --encoding utf-8 source/$counties/$counties.shp |
     ndjson-map 'd.id = d.properties.GEOID, delete d.properties, d' |
     project >temp/all.ndjson
 
-set changed 'd.id.startsWith("09") || ["02063", "02066"].includes(d.id)'
-ndjson-filter "!($changed)" <temp/all.ndjson >temp/counties.ndjson
-ndjson-filter $changed <temp/all.ndjson >temp/counties-2022.ndjson
-
 # Each Connecticut town's county before 2022, from the 2021 towns. Town codes didn't change in 2022.
 shp2json -n --encoding utf-8 source/$towns2021/$towns2021.shp |
     ndjson-map '{town: d.properties.COUSUBFP, county: d.properties.STATEFP + d.properties.COUNTYFP}' >temp/county-of-town-2021.ndjson
@@ -67,16 +63,20 @@ geo2topo -n pieces=temp/counties-2018-pieces.ndjson |
     topo2geo counties2018=- |
     ndjson-split d.features >temp/counties-2018.ndjson
 
-geo2topo -n \
-    counties=temp/counties.ndjson \
-    counties2018=temp/counties-2018.ndjson \
-    counties2022=temp/counties-2022.ndjson \
-    all=temp/all.ndjson |
+# The counties that changed after the 2018 vintage: all of Connecticut, and Alaska's Chugach and
+# Copper River. They make up counties2022; the rest make up counties.
+set changed '(g) => g.id.startsWith("09") || ["02063", "02066"].includes(g.id)'
+
+# Simplified before the state and nation outlines are built: -f drops only tiny islands that no
+# other object uses, so it keeps all of them once they're also part of states and nation.
+# -p 0.25 is the threshold of us-atlas's counties-albers-10m, which the previous usa.json came from.
+geo2topo -n all=temp/all.ndjson counties2018=temp/counties-2018.ndjson |
+    toposimplify -p 0.25 -f |
+    ndjson-map "
+        d.objects.counties = {type: 'GeometryCollection', geometries: d.objects.all.geometries.filter((g) => !($changed)(g))},
+        d.objects.counties2022 = {type: 'GeometryCollection', geometries: d.objects.all.geometries.filter($changed)},
+        d" |
     topomerge states=all -k 'd.id.slice(0, 2)' |
     topomerge nation=states |
     ndjson-map 'delete d.objects.all, d' |
-    # -p 0.5 rather than the usual 1: these 500k shapes have more detail to lose than the 2017
-    # us-atlas file the previous usa.json came from, and at 1 a state zoomed to fill the map looks
-    # visibly coarser than before. At 0.5 it gzips to the same size as the previous usa.json.
-    toposimplify -p 0.5 -f |
     topoquantize 1e5 >usa.json
