@@ -28,6 +28,16 @@ The frontend picks a version for each of the two states on its own: the 2022 cou
 
 The 2018 counties are built from the 2025 shapes: Valdez-Cordova is Chugach and Copper River merged, and each 2018 CT county is its towns merged. So both vintages use the same lines for Connecticut's state line and for the outline around Valdez-Cordova (its coast and its borders with neighboring Alaska counties), and inside Connecticut they share every stretch where a county line and a planning-region line follow the same town boundary. Only the remaining interior lines differ: 12 lines that only the 2018 CT counties use, and the planning-region lines and the Chugach–Copper River line that only the 2022 counties use. Census town codes didn't change in 2022, so the 2021 town file says which county each 2025 town was in before then. The towns come from the same 500k release as the counties, whose borders they share vertex for vertex. Mixing years doesn't work: the 2021 and 2025 county files were generalized separately, and only 84 counties have the same vertices in both.
 
+## When the Census changes counties again
+
+`county-ids.tsv` lists the 3,235 counties of the 2025 county file, the ones the map is built from (including the three territories the projection leaves out).
+
+```
+./check-county-ids.fish [county shapefile]
+```
+
+compares a Census county file (by default the 2025 one in `source/`) with that list. It prints every county the file adds or removes and exits 1 if there are any. Run it before building the map from a newer Census vintage: `convert.fish` gives each changed county a second version by hand, so a change it doesn't know about would drop the old counties from the map, and data that uses their ids would stop drawing. Add the change to `convert.fish` first, then update the list with `./check-county-ids.fish --update`.
+
 ## Projection and simplification
 
 It's projected with `../maps/geoAlbersUsaPr.js` (`geoAlbersUsa` plus a Puerto Rico inset) at `.scale(1300).translate([487.5, 305])`, as the previous map was, so the climate-risk-map overlays still line up. American Samoa, Guam and the Northern Mariana Islands fall outside the projection and are left out, as before.
